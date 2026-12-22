@@ -27,6 +27,12 @@ Es una **demo jugable**: el Acto I completo, desde la tormenta hasta el faro. La
 
 Windows puede avisar que protegió tu PC porque el programa no está firmado. Para abrirlo, elige **Más información** y luego **Ejecutar de todas formas**.
 
+Para comprobar que el archivo es el original, su SHA-256 es:
+
+```
+8ec81f6712ed93ad3ccb9dcd7439350a71e3e3ff8553748b7327abf302337a18
+```
+
 | Tecla | Acción |
 |---|---|
 | WASD | Caminar |
