@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/diario.gd" id="1_rnfto"]
+[ext_resource type="ArrayMesh" path="res://modelos/historia/cuaderno_hojas.res" id="2_fwgi8"]
+[ext_resource type="ArrayMesh" path="res://modelos/historia/cuaderno_tapas.res" id="3_d4ktf"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_3xfro"]
+radius = 0.28
+
+[node name="Cuaderno" type="Area3D" unique_id=2088001226]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_rnfto")
+texto = "Leer diario"
+gesto = ""
+
+[node name="Hojas" type="MeshInstance3D" parent="." unique_id=880949860]
+mesh = ExtResource("2_fwgi8")
+
+[node name="Tapas" type="MeshInstance3D" parent="." unique_id=447577518]
+mesh = ExtResource("3_d4ktf")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=2718758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
+shape = SubResource("SphereShape3D_3xfro")
+
+[node name="Brillo" type="OmniLight3D" parent="." unique_id=1269496297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+light_color = Color(1, 0.85, 0.55, 1)
+light_energy = 0.5
+distance_fade_enabled = true
+omni_range = 1.8

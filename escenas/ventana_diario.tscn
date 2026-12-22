@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://escenas/ventana.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/ventana_diario.gd" id="2"]
+
+[node name="Diario" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Papel" parent="." index="1"]
+offset_left = -575.0
+offset_top = -490.0
+offset_right = 575.0
+offset_bottom = 490.0
+
+[node name="Titulo" parent="Papel/Margen/Columna" index="0"]
+text = ""
+
+[node name="Texto" type="RichTextLabel" parent="Papel/Margen/Columna"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_type_variation = &"Manuscrito"
+bbcode_enabled = true
+
+[node name="Pie" type="Label" parent="Papel/Margen/Columna"]
+layout_mode = 2
+theme_type_variation = &"Tinta"
+text = "[E] o [Esc] para cerrar"
+horizontal_alignment = 2

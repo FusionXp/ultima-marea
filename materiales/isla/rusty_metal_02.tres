@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/rusty_metal_02_color.jpg" id="1_oaikc"]
+[ext_resource type="Texture2D" path="res://texturas/isla/rusty_metal_02_normal.jpg" id="2_omtw1"]
+[ext_resource type="Texture2D" path="res://texturas/isla/rusty_metal_02_orm.jpg" id="3_j20gv"]
+
+[resource]
+resource_name = "rusty_metal_02"
+albedo_texture = ExtResource("1_oaikc")
+orm_texture = ExtResource("3_j20gv")
+normal_enabled = true
+normal_texture = ExtResource("2_omtw1")

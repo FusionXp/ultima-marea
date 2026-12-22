@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/casco_pintado_color.jpg" id="1_demjr"]
+[ext_resource type="Texture2D" path="res://texturas/isla/casco_pintado_normal.jpg" id="2_n1xjq"]
+
+[resource]
+resource_name = "casco_pintado"
+albedo_texture = ExtResource("1_demjr")
+roughness = 0.9
+normal_enabled = true
+normal_texture = ExtResource("2_n1xjq")

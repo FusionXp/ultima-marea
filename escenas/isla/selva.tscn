@@ -1,0 +1,4096 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://escenas/arboles/arbol_chico.tscn" id="1_k0a1p"]
+[ext_resource type="Script" path="res://scripts/arbol.gd" id="2_h4i5r"]
+[ext_resource type="PackedScene" path="res://escenas/arboles/arbol_grande.tscn" id="3_wqvj2"]
+[ext_resource type="PackedScene" path="res://escenas/arboles/arbol_torcido.tscn" id="4_cuvge"]
+[ext_resource type="PackedScene" path="res://escenas/arboles/arbol_ancho.tscn" id="5_a1j5p"]
+[ext_resource type="PackedScene" path="res://escenas/arboles/pachira.tscn" id="6_22ras"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/tronco_caido.tscn" id="7_tjl3f"]
+
+[sub_resource type="FogMaterial" id="FogMaterial_ivy4v"]
+density = 0.03
+albedo = Color(0.72, 0.8, 0.68, 1)
+height_falloff = 0.12
+edge_fade = 0.6
+
+[node name="Selva" type="Node3D" unique_id=161250140]
+
+[node name="SelvaSuelta" type="Node3D" parent="." unique_id=863328449]
+
+[node name="ArbolChico" type="StaticBody3D" parent="SelvaSuelta" unique_id=169453833 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.020059442, 0, 0.79483783, 0, 0.7950909, 0, -0.79483783, 0, 0.020059442, 82.370224, 10.131432, -201.7898)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande" type="StaticBody3D" parent="SelvaSuelta" unique_id=1628577660 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.2370735, 0, -0.5259302, 0, 1.3442297, 0, 0.5259302, 0, 1.2370735, -192.6492, 7.3275037, 42.80339)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande2" type="StaticBody3D" parent="SelvaSuelta" unique_id=1600327284 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.6949061, 0, 0.91680133, 0, 1.1503996, 0, -0.91680133, 0, -0.6949061, 6.0488305, 4.952687, 9.806032)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido" type="StaticBody3D" parent="SelvaSuelta" unique_id=1142440087 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.52543646, 0, 0.58191025, 0, 0.78403, 0, -0.58191025, 0, -0.52543646, -181.4131, 14.592375, -148.40532)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho" type="StaticBody3D" parent="SelvaSuelta" unique_id=894018577 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(0.41411686, 0, 1.4393543, 0, 1.4977429, 0, -1.4393543, 0, 0.41411686, 178.44487, 6.041615, 53.08191)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico2" type="StaticBody3D" parent="SelvaSuelta" unique_id=572739728 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.32609597, 0, -0.90346885, 0, 0.9605178, 0, 0.90346885, 0, 0.32609597, -123.80745, 6.8628206, -14.347302)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande3" type="StaticBody3D" parent="SelvaSuelta" unique_id=646988427 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.6084234, 0, 1.4949874, 0, 1.6140528, 0, -1.4949874, 0, 0.6084234, -96.23461, 8.075411, 2.3818939)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 5
+nombre = "árbol"
+
+[node name="Pachira" type="StaticBody3D" parent="SelvaSuelta" unique_id=482729889 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.8112466, 0, -1.0404153, 0, 1.3193123, 0, 1.0404153, 0, -0.8112466, -67.30821, 16.080791, -121.14032)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho2" type="StaticBody3D" parent="SelvaSuelta" unique_id=759805582 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.3801523, 0, -0.1584895, 0, 1.3892226, 0, 0.1584895, 0, -1.3801523, 81.10768, 5.7985053, 1.3137363)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolAncho3" type="StaticBody3D" parent="SelvaSuelta" unique_id=391853211 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(0.0041112825, 0, 1.406081, 0, 1.406087, 0, -1.406081, 0, 0.0041112825, 170.58385, 6.9988394, -92.45669)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira2" type="StaticBody3D" parent="SelvaSuelta" unique_id=1382079202 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.64980495, 0, -1.1236224, 0, 1.2979884, 0, 1.1236224, 0, 0.64980495, 65.94125, 6.622541, 4.7805514)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira3" type="StaticBody3D" parent="SelvaSuelta" unique_id=2099551575 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.2321821, 0, -0.8003662, 0, 1.4693056, 0, 0.8003662, 0, 1.2321821, 127.38333, 5.826867, 49.98786)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande4" type="StaticBody3D" parent="SelvaSuelta" unique_id=839891878 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.21693455, 0, 1.4328666, 0, 1.4491954, 0, -1.4328666, 0, -0.21693455, 173.01028, 7.1593666, 45.92043)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico3" type="StaticBody3D" parent="SelvaSuelta" unique_id=1683649654 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.5747294, 0, 0.92342144, 0, 1.0876677, 0, -0.92342144, 0, -0.5747294, -52.85295, 16.870344, -90.59101)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira4" type="StaticBody3D" parent="SelvaSuelta" unique_id=858898565 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.82094765, 0, -1.3001522, 0, 1.5376446, 0, 1.3001522, 0, -0.82094765, -114.62029, 9.899673, 7.700412)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho4" type="StaticBody3D" parent="SelvaSuelta" unique_id=1818034434 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.5106741, 0, -0.7171228, 0, 1.6722444, 0, 0.7171228, 0, -1.5106741, 168.89545, 7.966216, 37.085293)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande5" type="StaticBody3D" parent="SelvaSuelta" unique_id=686542313 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.15720947, 0, -1.4969857, 0, 1.5052179, 0, 1.4969857, 0, 0.15720947, -24.704834, 16.70004, -185.26517)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande6" type="StaticBody3D" parent="SelvaSuelta" unique_id=791144851 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.5978057, 0, 0.06507252, 0, 1.5991303, 0, -0.06507252, 0, 1.5978057, -162.31482, 7.246796, 107.74195)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira5" type="StaticBody3D" parent="SelvaSuelta" unique_id=188939463 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.58638555, 0, 0.9441594, 0, 1.1114337, 0, -0.9441594, 0, 0.58638555, -31.219727, 16.832775, -169.64182)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico4" type="StaticBody3D" parent="SelvaSuelta" unique_id=2108947479 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.39431015, 0, 0.90582365, 0, 0.9879256, 0, -0.90582365, 0, 0.39431015, 153.25592, 10.15808, -111.368065)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira6" type="StaticBody3D" parent="SelvaSuelta" unique_id=769491179 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.92658573, 0, -0.2810103, 0, 0.9682603, 0, 0.2810103, 0, 0.92658573, 130.45676, 4.5518446, 132.4739)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolChico5" type="StaticBody3D" parent="SelvaSuelta" unique_id=2147438977 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.45981717, 0, 0.48774305, 0, 0.6703172, 0, -0.48774305, 0, -0.45981717, 185.56982, 6.681389, 24.133078)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="Pachira7" type="StaticBody3D" parent="SelvaSuelta" unique_id=1677419930 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.14037344, 0, -0.950703, 0, 0.9610104, 0, 0.950703, 0, -0.14037344, -38.695606, 6.218996, 78.160545)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolGrande7" type="StaticBody3D" parent="SelvaSuelta" unique_id=1704359638 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.1306139, 0, 0.4471626, 0, 1.2158298, 0, -0.4471626, 0, -1.1306139, -208.21198, 4.330955, -97.24378)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="Pachira8" type="StaticBody3D" parent="SelvaSuelta" unique_id=1093845948 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.76102173, 0, 1.20821, 0, 1.4279095, 0, -1.20821, 0, 0.76102173, -134.86626, 6.537008, -34.819557)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho5" type="StaticBody3D" parent="SelvaSuelta" unique_id=1765181812 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.565998, 0, 0.34326947, 0, 1.6031791, 0, -0.34326947, 0, 1.565998, -92.28103, 6.8244033, -6.226686)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolTorcido2" type="StaticBody3D" parent="SelvaSuelta" unique_id=1134622090 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.5811983, 0, -0.80354655, 0, 0.9917048, 0, 0.80354655, 0, -0.5811983, 9.68648, 19.901548, -175.40433)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico6" type="StaticBody3D" parent="SelvaSuelta" unique_id=270970865 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.864543, 0, -0.1408498, 0, 0.8759414, 0, 0.1408498, 0, 0.864543, 73.52709, 6.482311, 0.83953065)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico7" type="StaticBody3D" parent="SelvaSuelta" unique_id=1093548504 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.3021606, 0, 1.0089614, 0, 1.053235, 0, -1.0089614, 0, -0.3021606, 96.52246, 14.067594, -43.974842)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande8" type="StaticBody3D" parent="SelvaSuelta" unique_id=489172598 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.7717208, 0, -0.84163487, 0, 1.1418854, 0, 0.84163487, 0, 0.7717208, 46.4527, 6.4413867, 11.224152)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolAncho6" type="StaticBody3D" parent="SelvaSuelta" unique_id=1904727660 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.0201313, 0, -1.055371, 0, 1.4678134, 0, 1.055371, 0, -1.0201313, -168.32048, 11.087813, -96.69356)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande9" type="StaticBody3D" parent="SelvaSuelta" unique_id=1365977689 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.0360192, 0, 0.37879172, 0, 1.1030952, 0, -0.37879172, 0, -1.0360192, -14.51434, 19.01494, -21.359646)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido3" type="StaticBody3D" parent="SelvaSuelta" unique_id=1544504238 instance=ExtResource("4_cuvge")]
+transform = Transform3D(1.0962052, 0, 0.21770234, 0, 1.1176137, 0, -0.21770234, 0, 1.0962052, 130.6511, 10.403342, -52.586926)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande10" type="StaticBody3D" parent="SelvaSuelta" unique_id=1751851576 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.034868963, 0, -1.6519345, 0, 1.6523025, 0, 1.6519345, 0, 0.034868963, -126.23915, 8.302935, -59.801933)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolTorcido4" type="StaticBody3D" parent="SelvaSuelta" unique_id=1755240135 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.21929523, 0, 0.8257839, 0, 0.8544059, 0, -0.8257839, 0, 0.21929523, 129.31596, 15.883058, -118.90798)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande11" type="StaticBody3D" parent="SelvaSuelta" unique_id=1382819480 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.58239156, 0, -1.2517186, 0, 1.3805722, 0, 1.2517186, 0, 0.58239156, 87.66458, 11.22694, -183.38585)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido5" type="StaticBody3D" parent="SelvaSuelta" unique_id=909423462 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.14387862, 0, 1.0904875, 0, 1.0999382, 0, -1.0904875, 0, 0.14387862, 105.61268, 4.0921197, -197.3522)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido6" type="StaticBody3D" parent="SelvaSuelta" unique_id=1016499980 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.5354693, 0, 0.8483608, 0, 1.0032165, 0, -0.8483608, 0, -0.5354693, 111.65777, 17.779356, -70.291046)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico8" type="StaticBody3D" parent="SelvaSuelta" unique_id=1437209268 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.66198206, 0, 0.5904645, 0, 0.8870561, 0, -0.5904645, 0, 0.66198206, -196.56044, 9.546222, -114.409195)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira9" type="StaticBody3D" parent="SelvaSuelta" unique_id=332325113 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.5041735, 0, 1.0474359, 0, 1.1624599, 0, -1.0474359, 0, -0.5041735, 179.85933, 6.3129063, -68.26659)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira10" type="StaticBody3D" parent="SelvaSuelta" unique_id=790478423 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.24684879, 0, -1.0875489, 0, 1.1152116, 0, 1.0875489, 0, 0.24684879, 159.98154, 4.8225217, -137.57115)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande12" type="StaticBody3D" parent="SelvaSuelta" unique_id=193940950 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.1172653, 0, 0.0823438, 0, 1.1202956, 0, -0.0823438, 0, 1.1172653, 174.87317, 5.204216, 73.206764)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande13" type="StaticBody3D" parent="SelvaSuelta" unique_id=1587493472 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.0720395, 0, -0.5538948, 0, 1.2066765, 0, 0.5538948, 0, -1.0720395, 172.22801, 7.6359935, 39.16014)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolAncho7" type="StaticBody3D" parent="SelvaSuelta" unique_id=2044330836 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.0635375, 0, 0.81054157, 0, 1.3371947, 0, -0.81054157, 0, -1.0635375, 126.283485, 6.630984, -14.575864)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande14" type="StaticBody3D" parent="SelvaSuelta" unique_id=1966281064 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.0299428, 0, -0.49734235, 0, 1.1437358, 0, 0.49734235, 0, 1.0299428, -79.67366, 15.829575, -194.61598)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande15" type="StaticBody3D" parent="SelvaSuelta" unique_id=1611965477 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.0674529, 0, 1.1420702, 0, 1.5632595, 0, -1.1420702, 0, 1.0674529, -73.79229, 15.98083, -104.35146)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico9" type="StaticBody3D" parent="SelvaSuelta" unique_id=1192730220 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.81705034, 0, -0.39291462, 0, 0.90661633, 0, 0.39291462, 0, -0.81705034, 187.63983, 4.181765, -83.905655)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho8" type="StaticBody3D" parent="SelvaSuelta" unique_id=755741452 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.2775828, 0, 0.7538056, 0, 1.4833882, 0, -0.7538056, 0, -1.2775828, 83.961395, 4.7136407, 177.57152)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico10" type="StaticBody3D" parent="SelvaSuelta" unique_id=944385525 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.36433664, 0, -0.9170262, 0, 0.9867514, 0, 0.9170262, 0, 0.36433664, 70.77171, 6.4884624, 5.5727615)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande16" type="StaticBody3D" parent="SelvaSuelta" unique_id=2125427743 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.7189041, 0, -0.11658534, 0, 1.7228533, 0, 0.11658534, 0, 1.7189041, -92.99418, 7.3671594, -0.17740285)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolTorcido7" type="StaticBody3D" parent="SelvaSuelta" unique_id=1056786507 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.648787, 0, 0.60539854, 0, 0.8873736, 0, -0.60539854, 0, -0.648787, -13.756296, 5.197491, 91.60621)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido8" type="StaticBody3D" parent="SelvaSuelta" unique_id=164169271 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.3299415, 0, -0.95177805, 0, 1.0073445, 0, 0.95177805, 0, 0.3299415, -131.67229, 16.46776, -117.6618)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho9" type="StaticBody3D" parent="SelvaSuelta" unique_id=925124518 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(0.11486114, 0, 1.4870553, 0, 1.4914848, 0, -1.4870553, 0, 0.11486114, -91.89867, 15.484736, -196.3704)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira11" type="StaticBody3D" parent="SelvaSuelta" unique_id=1187777246 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.25002018, 0, 1.3061479, 0, 1.3298619, 0, -1.3061479, 0, 0.25002018, -62.136032, 15.804793, -169.30058)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande17" type="StaticBody3D" parent="SelvaSuelta" unique_id=1979012617 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.2464082, 0, -0.60707855, 0, 1.3863902, 0, 0.60707855, 0, -1.2464082, -28.1954, 15.106665, -224.3604)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico11" type="StaticBody3D" parent="SelvaSuelta" unique_id=629809661 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.6962994, 0, -0.498739, 0, 0.856489, 0, 0.498739, 0, 0.6962994, -86.22802, 16.075974, -177.39943)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande18" type="StaticBody3D" parent="SelvaSuelta" unique_id=2047629653 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.4742109, 0, 0.51055646, 0, 1.5601172, 0, -0.51055646, 0, 1.4742109, -45.557472, 16.429749, -148.27698)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolAncho10" type="StaticBody3D" parent="SelvaSuelta" unique_id=1777911175 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-0.82794654, 0, -0.86982244, 0, 1.2008691, 0, 0.86982244, 0, -0.82794654, -165.42891, 10.838518, 41.673416)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido9" type="StaticBody3D" parent="SelvaSuelta" unique_id=1707879192 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.7280236, 0, 0.23532543, 0, 0.765112, 0, -0.23532543, 0, 0.7280236, 77.775314, 16.808811, -48.608536)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="Pachira12" type="StaticBody3D" parent="SelvaSuelta" unique_id=1116102467 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.17029658, 0, -1.5182031, 0, 1.5277243, 0, 1.5182031, 0, -0.17029658, 63.11072, 5.042563, 28.325346)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande19" type="StaticBody3D" parent="SelvaSuelta" unique_id=1246186827 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.7279994, 0, -0.06296604, 0, 1.7291462, 0, 0.06296604, 0, -1.7279994, -177.11078, 7.576122, 2.0278742)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolTorcido10" type="StaticBody3D" parent="SelvaSuelta" unique_id=1979978479 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.5146769, 0, 0.87398714, 0, 1.0142711, 0, -0.87398714, 0, -0.5146769, 50.401768, 4.061723, 40.67681)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande20" type="StaticBody3D" parent="SelvaSuelta" unique_id=400098039 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.39329976, 0, -1.1461973, 0, 1.2117975, 0, 1.1461973, 0, -0.39329976, 189.02245, 5.0932484, -40.506683)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande21" type="StaticBody3D" parent="SelvaSuelta" unique_id=141452297 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.4157033, 0, -0.9408888, 0, 1.6998492, 0, 0.9408888, 0, -1.4157033, 164.86797, 8.222913, 20.282146)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolChico12" type="StaticBody3D" parent="SelvaSuelta" unique_id=643847516 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(1.1561401, 0, 0.14248325, 0, 1.1648868, 0, -0.14248325, 0, 1.1561401, 117.8626, 4.635139, 66.030106)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho11" type="StaticBody3D" parent="SelvaSuelta" unique_id=576590251 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.132326, 0, -0.00684062, 0, 1.1323466, 0, 0.00684062, 0, -1.132326, 49.560005, 5.8163924, 17.231937)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande22" type="StaticBody3D" parent="SelvaSuelta" unique_id=2140288469 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.2930019, 0, -0.12118013, 0, 1.298668, 0, 0.12118013, 0, 1.2930019, -76.63291, 16.013254, -88.55361)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolAncho12" type="StaticBody3D" parent="SelvaSuelta" unique_id=1485968342 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(0.89097166, 0, -0.6556419, 0, 1.1062083, 0, 0.6556419, 0, 0.89097166, 158.67567, 7.7723823, -0.67238855)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolChico13" type="StaticBody3D" parent="SelvaSuelta" unique_id=416185161 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.71647847, 0, -0.32270074, 0, 0.7857971, 0, 0.32270074, 0, 0.71647847, -40.22849, 16.084229, -197.374)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido11" type="StaticBody3D" parent="SelvaSuelta" unique_id=508007574 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-1.0227187, 0, 0.27886894, 0, 1.0600573, 0, -0.27886894, 0, -1.0227187, 168.02887, 7.6273365, -70.620705)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido12" type="StaticBody3D" parent="SelvaSuelta" unique_id=1758032481 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.03662753, 0, -0.72677857, 0, 0.72770095, 0, 0.72677857, 0, 0.03662753, -164.29457, 9.838302, 11.457578)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolAncho13" type="StaticBody3D" parent="SelvaSuelta" unique_id=57334680 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-0.025555054, 0, -1.0746859, 0, 1.0749897, 0, 1.0746859, 0, -0.025555054, 134.47546, 5.143715, 61.9008)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolAncho14" type="StaticBody3D" parent="SelvaSuelta" unique_id=665480883 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.2983284, 0, -0.4249031, 0, 1.366089, 0, 0.4249031, 0, -1.2983284, -33.214405, 18.983574, -48.308712)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira13" type="StaticBody3D" parent="SelvaSuelta" unique_id=1634972408 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.7856715, 0, -0.6112526, 0, 0.9954443, 0, 0.6112526, 0, -0.7856715, -33.66165, 16.301424, -187.11357)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolGrande23" type="StaticBody3D" parent="SelvaSuelta" unique_id=596050113 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.81661856, 0, -1.0262254, 0, 1.3114895, 0, 1.0262254, 0, -0.81661856, 116.653305, 6.130216, -6.0514627)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico14" type="StaticBody3D" parent="SelvaSuelta" unique_id=1171648914 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.22796717, 0, 0.6770006, 0, 0.714352, 0, -0.6770006, 0, 0.22796717, 179.54277, 6.7743454, 36.518555)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolTorcido13" type="StaticBody3D" parent="SelvaSuelta" unique_id=960174215 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.92762136, 0, -0.018583043, 0, 0.9278075, 0, 0.018583043, 0, 0.92762136, -34.85713, 16.29848, -178.23752)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande24" type="StaticBody3D" parent="SelvaSuelta" unique_id=1830341824 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.0785983, 0, 0.5517552, 0, 1.2115313, 0, -0.5517552, 0, 1.0785983, -177.92354, 14.654171, -135.614)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolAncho15" type="StaticBody3D" parent="SelvaSuelta" unique_id=237193597 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(0.41733384, 0, 1.6323086, 0, 1.6848142, 0, -1.6323086, 0, 0.41733384, 66.47775, 8.371302, -12.732955)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolAncho16" type="StaticBody3D" parent="SelvaSuelta" unique_id=1559794565 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.3146068, 0, -0.31183553, 0, 1.3510857, 0, 0.31183553, 0, -1.3146068, 53.092113, 14.456332, -219.82289)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolAncho17" type="StaticBody3D" parent="SelvaSuelta" unique_id=1772535285 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.207504, 0, -0.43982774, 0, 1.2851126, 0, 0.43982774, 0, 1.207504, 66.77807, 14.67701, -196.24869)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico15" type="StaticBody3D" parent="SelvaSuelta" unique_id=424006678 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.21385846, 0, 0.78237003, 0, 0.8110723, 0, -0.78237003, 0, 0.21385846, 83.43757, 10.736121, -193.08652)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido14" type="StaticBody3D" parent="SelvaSuelta" unique_id=947764764 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.7981534, 0, -0.36295542, 0, 0.8768041, 0, 0.36295542, 0, 0.7981534, 168.75656, 6.4691377, -111.19329)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico16" type="StaticBody3D" parent="SelvaSuelta" unique_id=840004050 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.46176252, 0, -1.0171709, 0, 1.1170771, 0, 1.0171709, 0, -0.46176252, -108.760254, 15.526168, -190.11896)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido15" type="StaticBody3D" parent="SelvaSuelta" unique_id=1185241299 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.018276557, 0, 0.71592236, 0, 0.7161556, 0, -0.71592236, 0, 0.018276557, 61.427567, 19.515276, -174.8488)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolAncho18" type="StaticBody3D" parent="SelvaSuelta" unique_id=2077832758 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.433906, 0, 0.18797432, 0, 1.4461745, 0, -0.18797432, 0, 1.433906, -24.310781, 16.806843, -168.79472)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande25" type="StaticBody3D" parent="SelvaSuelta" unique_id=356880995 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.3483804, 0, -1.0617788, 0, 1.1174717, 0, 1.0617788, 0, -0.3483804, -78.92014, 15.892723, -81.97135)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="Pachira14" type="StaticBody3D" parent="SelvaSuelta" unique_id=1094521634 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.2017097, 0, -0.4922784, 0, 1.2986317, 0, 0.4922784, 0, 1.2017097, 89.3817, 5.112962, 27.366074)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande26" type="StaticBody3D" parent="SelvaSuelta" unique_id=857105418 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.4950453, 0, -0.074162155, 0, 1.4968836, 0, 0.074162155, 0, 1.4950453, 95.611374, 16.135769, -153.42151)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande27" type="StaticBody3D" parent="SelvaSuelta" unique_id=1472768006 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.1962842, 0, 0.1683145, 0, 1.2080668, 0, -0.1683145, 0, 1.1962842, 149.20291, 4.0043097, 100.899994)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolChico17" type="StaticBody3D" parent="SelvaSuelta" unique_id=584836044 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.16800791, 0, -0.8283392, 0, 0.8452056, 0, 0.8283392, 0, 0.16800791, 122.148056, 12.726901, -144.75058)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira15" type="StaticBody3D" parent="SelvaSuelta" unique_id=1346291624 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.7963982, 0, 1.0540643, 0, 1.3210987, 0, -1.0540643, 0, -0.7963982, -78.41466, 15.985533, -92.75511)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira16" type="StaticBody3D" parent="SelvaSuelta" unique_id=277889343 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.5279327, 0, -1.3187916, 0, 1.4205366, 0, 1.3187916, 0, 0.5279327, 181.61635, 6.5666685, 2.0864806)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido16" type="StaticBody3D" parent="SelvaSuelta" unique_id=1002760919 instance=ExtResource("4_cuvge")]
+transform = Transform3D(1.0281895, 0, -0.1984596, 0, 1.0471675, 0, 0.1984596, 0, 1.0281895, 138.65945, 8.301092, -42.590275)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido17" type="StaticBody3D" parent="SelvaSuelta" unique_id=441550116 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.770115, 0, 0.3139801, 0, 0.8316614, 0, -0.3139801, 0, 0.770115, 173.42328, 6.6964703, 52.011)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira17" type="StaticBody3D" parent="SelvaSuelta" unique_id=799473289 instance=ExtResource("6_22ras")]
+transform = Transform3D(-1.4533509, 0, -0.31898442, 0, 1.4879448, 0, 0.31898442, 0, -1.4533509, -95.49369, 16.030603, -178.48456)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico18" type="StaticBody3D" parent="SelvaSuelta" unique_id=826680539 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.014233845, 0, 1.1660087, 0, 1.1660956, 0, -1.1660087, 0, -0.014233845, 9.46346, 15.525265, -222.45543)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande28" type="StaticBody3D" parent="SelvaSuelta" unique_id=1726236942 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.13747133, 0, 1.0784515, 0, 1.087178, 0, -1.0784515, 0, 0.13747133, 175.613, 6.3795056, -41.923748)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolChico19" type="StaticBody3D" parent="SelvaSuelta" unique_id=1616119905 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.32781428, 0, -0.6508472, 0, 0.7287416, 0, 0.6508472, 0, 0.32781428, -51.6455, 16.737103, -98.28444)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolGrande29" type="StaticBody3D" parent="SelvaSuelta" unique_id=422078121 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.1988573, 0, -0.9255849, 0, 1.5145845, 0, 0.9255849, 0, 1.1988573, -149.80162, 8.228492, -16.499449)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido18" type="StaticBody3D" parent="SelvaSuelta" unique_id=789151480 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.36851776, 0, -0.8040275, 0, 0.88445777, 0, 0.8040275, 0, -0.36851776, -186.22804, 13.545166, -132.80318)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho19" type="StaticBody3D" parent="SelvaSuelta" unique_id=491369084 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.4550824, 0, -0.22121722, 0, 1.4718022, 0, 0.22121722, 0, 1.4550824, -194.46803, 5.4356112, 21.777657)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolAncho20" type="StaticBody3D" parent="SelvaSuelta" unique_id=340201187 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.1789227, 0, 0.78953767, 0, 1.4188827, 0, -0.78953767, 0, 1.1789227, -194.1014, 9.419335, -111.60724)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande30" type="StaticBody3D" parent="SelvaSuelta" unique_id=620237234 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.3244839, 0, -0.47919273, 0, 1.4085039, 0, 0.47919273, 0, -1.3244839, -158.6737, 4.469787, 144.66103)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico20" type="StaticBody3D" parent="SelvaSuelta" unique_id=940706068 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.2959694, 0, 0.82857484, 0, 0.8798489, 0, -0.82857484, 0, 0.2959694, 11.360971, 4.729725, 18.402342)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande31" type="StaticBody3D" parent="SelvaSuelta" unique_id=1583438102 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.1233469, 0, 0.8123102, 0, 1.3862742, 0, -0.8123102, 0, 1.1233469, 125.32447, 10.952757, -147.64917)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande32" type="StaticBody3D" parent="SelvaSuelta" unique_id=1409713414 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.0557692, 0, -1.3632821, 0, 1.7242931, 0, 1.3632821, 0, -1.0557692, 29.759655, 8.617006, -8.288416)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande33" type="StaticBody3D" parent="SelvaSuelta" unique_id=22040420 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.037716284, 0, 1.5589011, 0, 1.5593573, 0, -1.5589011, 0, 0.037716284, -21.733297, 19.639091, -109.3342)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande34" type="StaticBody3D" parent="SelvaSuelta" unique_id=1575425880 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.506955, 0, 0.45041996, 0, 1.5728291, 0, -0.45041996, 0, -1.506955, 58.245354, 7.0701127, -0.63366836)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande35" type="StaticBody3D" parent="SelvaSuelta" unique_id=1125516410 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.31103307, 0, -1.4521123, 0, 1.4850494, 0, 1.4521123, 0, -0.31103307, 81.883385, 15.537254, -168.86575)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira18" type="StaticBody3D" parent="SelvaSuelta" unique_id=2080085225 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.2028154, 0, 0.5362283, 0, 1.3169304, 0, -0.5362283, 0, 1.2028154, 149.27048, 6.0904026, -142.74599)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho21" type="StaticBody3D" parent="SelvaSuelta" unique_id=587509623 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.0346988, 0, -0.62155586, 0, 1.207035, 0, 0.62155586, 0, -1.0346988, -98.063225, 15.811659, -97.374985)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido19" type="StaticBody3D" parent="SelvaSuelta" unique_id=1468433326 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.0006570327, 0, -0.8371313, 0, 0.83713156, 0, 0.8371313, 0, -0.0006570327, 191.60547, 5.755504, -3.7573607)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido20" type="StaticBody3D" parent="SelvaSuelta" unique_id=252188508 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.38511452, 0, -0.6291981, 0, 0.7377015, 0, 0.6291981, 0, 0.38511452, 64.18745, 14.19512, -205.36975)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolChico21" type="StaticBody3D" parent="SelvaSuelta" unique_id=228294404 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.15707515, 0, 0.9017287, 0, 0.91530716, 0, -0.9017287, 0, 0.15707515, -103.03032, 12.100885, 135.4564)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira19" type="StaticBody3D" parent="SelvaSuelta" unique_id=1523444528 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.35196504, 0, 0.83286375, 0, 0.90418, 0, -0.83286375, 0, 0.35196504, 19.008993, 7.53405, -2.3856)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolTorcido21" type="StaticBody3D" parent="SelvaSuelta" unique_id=1945769746 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.21814306, 0, 1.045473, 0, 1.0679888, 0, -1.045473, 0, 0.21814306, -150.22122, 6.215753, 113.38575)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido22" type="StaticBody3D" parent="SelvaSuelta" unique_id=437400423 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.7899191, 0, 0.7804146, 0, 1.1104139, 0, -0.7804146, 0, -0.7899191, -106.55928, 5.903596, -17.691124)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico22" type="StaticBody3D" parent="SelvaSuelta" unique_id=2067034010 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.6151798, 0, 0.4232237, 0, 0.7467024, 0, -0.4232237, 0, 0.6151798, 161.81505, 8.224984, 21.629757)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolTorcido23" type="StaticBody3D" parent="SelvaSuelta" unique_id=1406813536 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.3947665, 0, 0.77284044, 0, 0.8678266, 0, -0.77284044, 0, 0.3947665, -168.10744, 7.284795, -24.75823)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande36" type="StaticBody3D" parent="SelvaSuelta" unique_id=247819303 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.0961689, 0, 0.22006035, 0, 1.1180397, 0, -0.22006035, 0, -1.0961689, 197.1243, 5.1926465, 23.752228)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolChico23" type="StaticBody3D" parent="SelvaSuelta" unique_id=995766584 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.74845105, 0, -0.4028278, 0, 0.84997016, 0, 0.4028278, 0, -0.74845105, -161.63779, 11.102386, -90.83428)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande37" type="StaticBody3D" parent="SelvaSuelta" unique_id=630738565 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.598161, 0, -1.2812465, 0, 1.4139977, 0, 1.2812465, 0, 0.598161, 46.21781, 8.002285, -3.3945858)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido24" type="StaticBody3D" parent="SelvaSuelta" unique_id=1207163705 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.22104153, 0, 1.0313632, 0, 1.054784, 0, -1.0313632, 0, -0.22104153, 119.14499, 10.112716, -41.76015)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande38" type="StaticBody3D" parent="SelvaSuelta" unique_id=2082455285 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.1680292, 0, -0.20369808, 0, 1.1856581, 0, 0.20369808, 0, 1.1680292, -117.693436, 17.17853, 116.84254)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="Pachira20" type="StaticBody3D" parent="SelvaSuelta" unique_id=395109877 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.23441735, 0, -1.2155796, 0, 1.2379763, 0, 1.2155796, 0, 0.23441735, 27.24745, 15.519245, -222.84683)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho22" type="StaticBody3D" parent="SelvaSuelta" unique_id=1179812279 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(0.041697294, 0, 1.1844156, 0, 1.1851493, 0, -1.1844156, 0, 0.041697294, 134.19232, 3.9516618, 85.84826)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolChico24" type="StaticBody3D" parent="SelvaSuelta" unique_id=1625940428 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.3622515, 0, -0.5650901, 0, 0.67123246, 0, 0.5650901, 0, -0.3622515, -128.33627, 6.373631, -36.982117)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolGrande39" type="StaticBody3D" parent="SelvaSuelta" unique_id=168564218 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.5935297, 0, -0.43324462, 0, 1.6513745, 0, 0.43324462, 0, 1.5935297, 175.11394, 6.2524977, 54.485165)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande40" type="StaticBody3D" parent="SelvaSuelta" unique_id=1972267917 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.5214656, 0, 1.285552, 0, 1.3872888, 0, -1.285552, 0, -0.5214656, -146.95059, 16.610222, -131.3058)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico25" type="StaticBody3D" parent="SelvaSuelta" unique_id=1740180853 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.59215033, 0, -0.5660252, 0, 0.8191621, 0, 0.5660252, 0, 0.59215033, 155.65962, 4.20867, 103.57307)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira21" type="StaticBody3D" parent="SelvaSuelta" unique_id=201188982 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.8827668, 0, -0.9594634, 0, 1.3037819, 0, 0.9594634, 0, 0.8827668, 173.36249, 6.994071, -67.364624)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido25" type="StaticBody3D" parent="SelvaSuelta" unique_id=207166203 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.70875037, 0, -0.20942953, 0, 0.7390452, 0, 0.20942953, 0, 0.70875037, -100.57117, 8.469959, 163.65683)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolGrande41" type="StaticBody3D" parent="SelvaSuelta" unique_id=1651747451 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.6623772, 0, -0.46327883, 0, 1.7257246, 0, 0.46327883, 0, -1.6623772, -67.11257, 15.871667, -185.17816)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande42" type="StaticBody3D" parent="SelvaSuelta" unique_id=1892623523 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.87503797, 0, -1.1928989, 0, 1.4794253, 0, 1.1928989, 0, 0.87503797, 125.42814, 4.9917965, 58.731625)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido26" type="StaticBody3D" parent="SelvaSuelta" unique_id=968409901 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-1.0210483, 0, 0.59550804, 0, 1.1820192, 0, -0.59550804, 0, -1.0210483, 191.28796, 4.9503126, -23.43612)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho23" type="StaticBody3D" parent="SelvaSuelta" unique_id=92956476 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-0.9361901, 0, -0.9599477, 0, 1.3408772, 0, 0.9599477, 0, -0.9361901, -135.37196, 16.693678, -144.08327)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande43" type="StaticBody3D" parent="SelvaSuelta" unique_id=1670235739 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.1741761, 0, 0.6037134, 0, 1.3202876, 0, -0.6037134, 0, -1.1741761, -27.914198, 16.83952, -190.79288)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolAncho24" type="StaticBody3D" parent="SelvaSuelta" unique_id=763721264 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-0.77044904, 0, 0.74850327, 0, 1.0741736, 0, -0.74850327, 0, -0.77044904, -125.05032, 17.130062, -130.00195)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="Pachira22" type="StaticBody3D" parent="SelvaSuelta" unique_id=584345525 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.042190082, 0, -1.5611161, 0, 1.5616862, 0, 1.5611161, 0, -0.042190082, 129.19019, 4.8401475, 62.41627)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido27" type="StaticBody3D" parent="SelvaSuelta" unique_id=1865782570 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.36668235, 0, 0.9633631, 0, 1.0307883, 0, -0.9633631, 0, -0.36668235, -46.723248, 16.45579, -152.06018)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho25" type="StaticBody3D" parent="SelvaSuelta" unique_id=1268089796 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-0.89148986, 0, 0.82504505, 0, 1.2146825, 0, -0.82504505, 0, -0.89148986, -34.395565, 16.304796, -195.40207)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido28" type="StaticBody3D" parent="SelvaSuelta" unique_id=1913035029 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.4307976, 0, 1.0644096, 0, 1.1482832, 0, -1.0644096, 0, -0.4307976, 39.46646, 9.850978, -14.024466)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico26" type="StaticBody3D" parent="SelvaSuelta" unique_id=1605797643 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.73112917, 0, 0.06423484, 0, 0.7339455, 0, -0.06423484, 0, 0.73112917, 30.650402, 14.313096, -34.54373)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolGrande44" type="StaticBody3D" parent="SelvaSuelta" unique_id=1032862545 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.9378815, 0, 1.253015, 0, 1.5651417, 0, -1.253015, 0, 0.9378815, 32.045715, 8.984723, -10.210722)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande45" type="StaticBody3D" parent="SelvaSuelta" unique_id=1574204085 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.6351155, 0, 0.118914895, 0, 1.6394339, 0, -0.118914895, 0, 1.6351155, -171.90105, 14.75941, -150.25197)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolChico27" type="StaticBody3D" parent="SelvaSuelta" unique_id=1417095257 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.024370471, 0, -0.78966916, 0, 0.79004514, 0, 0.78966916, 0, -0.024370471, -102.176895, 11.43172, -56.32101)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira23" type="StaticBody3D" parent="SelvaSuelta" unique_id=1396196557 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.4089644, 0, 0.011760023, 0, 1.4090134, 0, -0.011760023, 0, 1.4089644, 149.99048, 6.0205827, 59.2215)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande46" type="StaticBody3D" parent="SelvaSuelta" unique_id=893103731 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.1015972, 0, -0.056556974, 0, 1.1030481, 0, 0.056556974, 0, -1.1015972, -12.497609, 17.188505, -191.41553)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande47" type="StaticBody3D" parent="SelvaSuelta" unique_id=1352378607 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.0488024, 0, -0.9950855, 0, 1.4457461, 0, 0.9950855, 0, -1.0488024, 104.29114, 4.00131, 72.34922)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico28" type="StaticBody3D" parent="SelvaSuelta" unique_id=1660535997 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.7058093, 0, -0.8941421, 0, 1.1391474, 0, 0.8941421, 0, 0.7058093, -204.33934, 3.9333718, -4.434712)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande48" type="StaticBody3D" parent="SelvaSuelta" unique_id=248561319 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.0833501, 0, 0.38686848, 0, 1.150354, 0, -0.38686848, 0, -1.0833501, 148.00969, 8.296192, -47.337463)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande49" type="StaticBody3D" parent="SelvaSuelta" unique_id=947608415 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.6455546, 0, -1.0417931, 0, 1.2255912, 0, 1.0417931, 0, 0.6455546, -78.73974, 16.043415, -174.5622)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande50" type="StaticBody3D" parent="SelvaSuelta" unique_id=1259589960 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.0043662, 0, -0.5812406, 0, 1.1604275, 0, 0.5812406, 0, 1.0043662, -187.3929, 12.449429, -124.1849)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="Pachira24" type="StaticBody3D" parent="SelvaSuelta" unique_id=1501470312 instance=ExtResource("6_22ras")]
+transform = Transform3D(-1.0986727, 0, -0.27832183, 0, 1.1333777, 0, 0.27832183, 0, -1.0986727, 132.72899, 4.102097, -168.4965)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico29" type="StaticBody3D" parent="SelvaSuelta" unique_id=669243741 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.082195014, 0, 0.93142045, 0, 0.9350401, 0, -0.93142045, 0, -0.082195014, -2.8475149, 4.251886, 91.0733)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande51" type="StaticBody3D" parent="SelvaSuelta" unique_id=232761467 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.6188917, 0, -0.5346298, 0, 1.7048869, 0, 0.5346298, 0, -1.6188917, -200.78816, 4.456849, 60.964684)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolChico30" type="StaticBody3D" parent="SelvaSuelta" unique_id=1604684229 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.27699813, 0, -0.76946634, 0, 0.8178058, 0, 0.76946634, 0, 0.27699813, 153.21017, 4.1792088, 106.31115)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande52" type="StaticBody3D" parent="SelvaSuelta" unique_id=776081214 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.63870907, 0, 1.2970595, 0, 1.4457914, 0, -1.2970595, 0, 0.63870907, 86.70078, 5.417154, 12.045998)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolAncho26" type="StaticBody3D" parent="SelvaSuelta" unique_id=9933080 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.0498122, 0, -1.1226346, 0, 1.5370147, 0, 1.1226346, 0, 1.0498122, 154.62146, 7.139109, -26.802608)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira25" type="StaticBody3D" parent="SelvaSuelta" unique_id=571189434 instance=ExtResource("6_22ras")]
+transform = Transform3D(-1.190581, 0, -0.36509752, 0, 1.2453028, 0, 0.36509752, 0, -1.190581, 33.77902, 15.55029, -38.803783)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira26" type="StaticBody3D" parent="SelvaSuelta" unique_id=186491099 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.13596284, 0, 1.4291828, 0, 1.4356354, 0, -1.4291828, 0, -0.13596284, -144.48062, 7.589088, -63.616764)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande53" type="StaticBody3D" parent="SelvaSuelta" unique_id=1743730372 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.43074358, 0, -1.6406232, 0, 1.6962265, 0, 1.6406232, 0, 0.43074358, 100.11174, 5.1084175, 164.95609)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande54" type="StaticBody3D" parent="SelvaSuelta" unique_id=615161759 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.347898, 0, 0.55247885, 0, 1.4567299, 0, -0.55247885, 0, -1.347898, -19.948454, 18.324656, -140.80035)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira27" type="StaticBody3D" parent="SelvaSuelta" unique_id=1460810551 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.1949862, 0, 1.4630202, 0, 1.4759566, 0, -1.4630202, 0, -0.1949862, -56.48691, 16.547417, -57.291748)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico31" type="StaticBody3D" parent="SelvaSuelta" unique_id=204492800 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.7904336, 0, 0.50117713, 0, 0.93592936, 0, -0.50117713, 0, -0.7904336, 100.91568, 4.0853996, 67.24619)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico32" type="StaticBody3D" parent="SelvaSuelta" unique_id=921596977 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.46150476, 0, -0.98442066, 0, 1.0872307, 0, 0.98442066, 0, -0.46150476, 47.97747, 5.2253118, 23.414743)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande55" type="StaticBody3D" parent="SelvaSuelta" unique_id=465133308 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.5527965, 0, -0.794365, 0, 1.7441883, 0, 0.794365, 0, -1.5527965, -58.277397, 6.412582, -23.090162)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="Pachira28" type="StaticBody3D" parent="SelvaSuelta" unique_id=2024428465 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.4958408, 0, -0.0031937773, 0, 1.4958441, 0, 0.0031937773, 0, 1.4958408, -90.41625, 16.19361, -181.24294)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho27" type="StaticBody3D" parent="SelvaSuelta" unique_id=641995458 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.171147, 0, -0.29941663, 0, 1.2088158, 0, 0.29941663, 0, -1.171147, 91.975914, 8.991021, -188.70561)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande56" type="StaticBody3D" parent="SelvaSuelta" unique_id=831416366 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.8540191, 0, -0.8012299, 0, 1.1710329, 0, 0.8012299, 0, 0.8540191, 68.0811, 4.9590225, 29.362118)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande57" type="StaticBody3D" parent="SelvaSuelta" unique_id=1330445962 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.8290651, 0, 0.6867532, 0, 1.0765588, 0, -0.6867532, 0, 0.8290651, 182.94421, 6.469006, -8.195813)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="Pachira29" type="StaticBody3D" parent="SelvaSuelta" unique_id=1137553987 instance=ExtResource("6_22ras")]
+transform = Transform3D(-1.1557715, 0, 0.26627055, 0, 1.1860471, 0, -0.26627055, 0, -1.1557715, 134.46158, 4.4371886, 134.73474)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande58" type="StaticBody3D" parent="SelvaSuelta" unique_id=2104323494 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.5232143, 0, -0.71292466, 0, 1.6817977, 0, 0.71292466, 0, 1.5232143, -52.695667, 14.445346, -228.40836)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="Pachira30" type="StaticBody3D" parent="SelvaSuelta" unique_id=1087524672 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.95816827, 0, 1.0708376, 0, 1.4369341, 0, -1.0708376, 0, -0.95816827, -32.202503, 17.70166, -110.08773)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira31" type="StaticBody3D" parent="SelvaSuelta" unique_id=1972848578 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.3191937, 0, -0.80482346, 0, 1.5453197, 0, 0.80482346, 0, 1.3191937, -27.631508, 17.8342, -137.54984)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico33" type="StaticBody3D" parent="SelvaSuelta" unique_id=621449197 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.761447, 0, 0.5876854, 0, 0.9618605, 0, -0.5876854, 0, -0.761447, -167.60233, 15.351382, -137.81119)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho28" type="StaticBody3D" parent="SelvaSuelta" unique_id=319337452 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-0.28734398, 0, 1.3233279, 0, 1.3541651, 0, -1.3233279, 0, -0.28734398, -178.36333, 8.178712, -85.34627)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande59" type="StaticBody3D" parent="SelvaSuelta" unique_id=245131380 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.8072971, 0, -1.5472596, 0, 1.7452052, 0, 1.5472596, 0, -0.8072971, -173.21452, 6.4448457, 117.656876)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolTorcido29" type="StaticBody3D" parent="SelvaSuelta" unique_id=622462350 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.67445564, 0, -0.8590064, 0, 1.0921458, 0, 0.8590064, 0, -0.67445564, -175.95238, 6.7574854, -19.71057)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido30" type="StaticBody3D" parent="SelvaSuelta" unique_id=931201694 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.25046813, 0, 0.8784067, 0, 0.9134181, 0, -0.8784067, 0, 0.25046813, 72.342094, 11.255238, -28.912188)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande60" type="StaticBody3D" parent="SelvaSuelta" unique_id=1743095535 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.8679507, 0, -0.921021, 0, 1.2655505, 0, 0.921021, 0, 0.8679507, 12.94521, 15.168163, -229.09787)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande61" type="StaticBody3D" parent="SelvaSuelta" unique_id=1574271608 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.7193549, 0, 0.38952067, 0, 1.7629257, 0, -0.38952067, 0, 1.7193549, -188.68391, 4.075019, 76.9045)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolTorcido31" type="StaticBody3D" parent="SelvaSuelta" unique_id=421908160 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.37918118, 0, 0.8282828, 0, 0.9109504, 0, -0.8282828, 0, -0.37918118, 123.86888, 7.0546126, -24.525587)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho29" type="StaticBody3D" parent="SelvaSuelta" unique_id=1124336314 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-0.46695477, 0, -1.5502136, 0, 1.6190147, 0, 1.5502136, 0, -0.46695477, 129.97778, 6.31534, -3.2315066)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolTorcido32" type="StaticBody3D" parent="SelvaSuelta" unique_id=1118617080 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.2860481, 0, -0.68114364, 0, 0.73876935, 0, 0.68114364, 0, 0.2860481, 136.64777, 13.530717, -123.49034)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolChico34" type="StaticBody3D" parent="SelvaSuelta" unique_id=1515515973 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.35491878, 0, -0.67054576, 0, 0.75868237, 0, 0.67054576, 0, -0.35491878, -142.33116, 16.38035, -120.38035)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido33" type="StaticBody3D" parent="SelvaSuelta" unique_id=949352395 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.35187337, 0, -0.9204301, 0, 0.9853966, 0, 0.9204301, 0, 0.35187337, -173.8162, 10.880578, -97.96745)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido34" type="StaticBody3D" parent="SelvaSuelta" unique_id=2016717715 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-1.1260266, 0, -0.34033433, 0, 1.1763347, 0, 0.34033433, 0, -1.1260266, 172.85579, 6.9704943, -71.352036)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico35" type="StaticBody3D" parent="SelvaSuelta" unique_id=886017236 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.71031773, 0, 0.024397364, 0, 0.7107366, 0, -0.024397364, 0, -0.71031773, -131.9121, 16.95856, -125.888695)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolChico36" type="StaticBody3D" parent="SelvaSuelta" unique_id=594210286 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.20316361, 0, -0.64760584, 0, 0.67872584, 0, 0.64760584, 0, -0.20316361, -53.824837, 17.129063, -70.248474)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolChico37" type="StaticBody3D" parent="SelvaSuelta" unique_id=809386718 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.55610067, 0, 0.593876, 0, 0.8135949, 0, -0.593876, 0, 0.55610067, 141.37881, 12.155242, -122.584854)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido35" type="StaticBody3D" parent="SelvaSuelta" unique_id=1383525754 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-1.0331725, 0, -0.29316828, 0, 1.0739614, 0, 0.29316828, 0, -1.0331725, 100.65123, 9.969768, -172.1101)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido36" type="StaticBody3D" parent="SelvaSuelta" unique_id=1960407024 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.8588863, 0, -0.43086782, 0, 0.96090204, 0, 0.43086782, 0, 0.8588863, -177.52863, 14.1645, -125.38759)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido37" type="StaticBody3D" parent="SelvaSuelta" unique_id=564165871 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.3880273, 0, -0.71695143, 0, 0.81522053, 0, 0.71695143, 0, 0.3880273, -137.96895, 6.8243017, -29.562807)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho30" type="StaticBody3D" parent="SelvaSuelta" unique_id=531547643 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-0.966303, 0, 0.8675227, 0, 1.2985904, 0, -0.8675227, 0, -0.966303, 189.4358, 5.0732913, -21.3106)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira32" type="StaticBody3D" parent="SelvaSuelta" unique_id=1495771180 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.8070535, 0, -0.6833215, 0, 1.0574799, 0, 0.6833215, 0, 0.8070535, -185.02695, 6.0970764, -12.122602)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico38" type="StaticBody3D" parent="SelvaSuelta" unique_id=232818863 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.32110527, 0, -1.0514455, 0, 1.0993844, 0, 1.0514455, 0, -0.32110527, -175.61766, 8.352971, -83.551155)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido38" type="StaticBody3D" parent="SelvaSuelta" unique_id=905473656 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.18226874, 0, -0.68132526, 0, 0.70528436, 0, 0.68132526, 0, -0.18226874, 136.86848, 5.958414, 53.28825)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolTorcido39" type="StaticBody3D" parent="SelvaSuelta" unique_id=1279463941 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.21289092, 0, -1.0580088, 0, 1.079215, 0, 1.0580088, 0, -0.21289092, 113.45738, 5.1504183, 49.714302)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico39" type="StaticBody3D" parent="SelvaSuelta" unique_id=545843735 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-1.038165, 0, -0.078125075, 0, 1.0411004, 0, 0.078125075, 0, -1.038165, 127.31712, 7.0018096, -23.971634)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande62" type="StaticBody3D" parent="SelvaSuelta" unique_id=1236864927 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.76380146, 0, 0.85833, 0, 1.1489661, 0, -0.85833, 0, -0.76380146, 11.457631, 6.8956447, -4.8924522)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande63" type="StaticBody3D" parent="SelvaSuelta" unique_id=468474205 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.1910422, 0, 0.54248047, 0, 1.3087653, 0, -0.54248047, 0, 1.1910422, -183.302, 6.19697, -0.19331269)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande64" type="StaticBody3D" parent="SelvaSuelta" unique_id=1550453542 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.2118994, 0, 1.0850579, 0, 1.6266686, 0, -1.0850579, 0, -1.2118994, -69.7416, 14.977926, -212.94136)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande65" type="StaticBody3D" parent="SelvaSuelta" unique_id=2016375977 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.3400977, 0, 1.0348458, 0, 1.6931531, 0, -1.0348458, 0, -1.3400977, 167.23889, 7.8496027, -83.33337)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolAncho31" type="StaticBody3D" parent="SelvaSuelta" unique_id=421977232 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(0.5623684, 0, 1.2701786, 0, 1.3891046, 0, -1.2701786, 0, 0.5623684, 48.957905, 18.11344, -45.665585)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolAncho32" type="StaticBody3D" parent="SelvaSuelta" unique_id=1365398838 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-0.09469735, 0, -1.5160953, 0, 1.5190499, 0, 1.5160953, 0, -0.09469735, 77.16296, 6.398402, -2.3530033)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido40" type="StaticBody3D" parent="SelvaSuelta" unique_id=1078742494 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.84276444, 0, 0.16395868, 0, 0.8585653, 0, -0.16395868, 0, 0.84276444, 85.10511, 5.1881323, 15.724896)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho33" type="StaticBody3D" parent="SelvaSuelta" unique_id=1773994415 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.4189082, 0, -0.17528342, 0, 1.4296939, 0, 0.17528342, 0, -1.4189082, 6.9644294, 6.464747, -4.2725554)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolAncho34" type="StaticBody3D" parent="SelvaSuelta" unique_id=1331793620 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.2131621, 0, 0.4144054, 0, 1.2819883, 0, -0.4144054, 0, 1.2131621, 179.17168, 5.8008137, -40.450233)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico40" type="StaticBody3D" parent="SelvaSuelta" unique_id=911019652 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(1.0377352, 0, 0.07032069, 0, 1.0401151, 0, -0.07032069, 0, 1.0377352, -151.93103, 16.042576, -122.93283)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande66" type="StaticBody3D" parent="SelvaSuelta" unique_id=1236545940 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.1958276, 0, -0.33559093, 0, 1.2420245, 0, 0.33559093, 0, -1.1958276, 171.57248, 6.3977675, 56.611214)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande67" type="StaticBody3D" parent="SelvaSuelta" unique_id=868617933 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.0873342, 0, 1.0745233, 0, 1.5286909, 0, -1.0745233, 0, 1.0873342, 75.472336, 5.143732, 20.113895)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido41" type="StaticBody3D" parent="SelvaSuelta" unique_id=1011002568 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-1.0928638, 0, 0.47223046, 0, 1.1905262, 0, -0.47223046, 0, -1.0928638, 138.46391, 9.766756, -139.66951)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande68" type="StaticBody3D" parent="SelvaSuelta" unique_id=758627005 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.064585276, 0, -1.5834061, 0, 1.5847228, 0, 1.5834061, 0, -0.064585276, 164.96764, 4.0215435, -133.90933)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido42" type="StaticBody3D" parent="SelvaSuelta" unique_id=335720804 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.870423, 0, 0.2145717, 0, 0.89648044, 0, -0.2145717, 0, -0.870423, -122.013084, 13.439461, -76.87634)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico41" type="StaticBody3D" parent="SelvaSuelta" unique_id=1226807718 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.6964004, 0, -0.58791167, 0, 0.91138005, 0, 0.58791167, 0, -0.6964004, 102.523315, 5.1484003, 30.768164)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico42" type="StaticBody3D" parent="SelvaSuelta" unique_id=1044470100 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.8489005, 0, 0.029110102, 0, 0.8493995, 0, -0.029110102, 0, 0.8489005, -86.93228, 6.8836737, -5.0687532)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande69" type="StaticBody3D" parent="SelvaSuelta" unique_id=1244309335 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.4357955, 0, -0.25545847, 0, 1.4583442, 0, 0.25545847, 0, -1.4357955, 162.6905, 7.305355, -12.266163)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico43" type="StaticBody3D" parent="SelvaSuelta" unique_id=1877135205 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.013471145, 0, 1.1384288, 0, 1.1385084, 0, -1.1384288, 0, 0.013471145, 136.06485, 9.081138, -145.12485)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira33" type="StaticBody3D" parent="SelvaSuelta" unique_id=1745974193 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.79250693, 0, -1.0996822, 0, 1.3554956, 0, 1.0996822, 0, 0.79250693, 118.71537, 4.1155868, 115.0941)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande70" type="StaticBody3D" parent="SelvaSuelta" unique_id=854662676 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.012777, 0, -1.2546669, 0, 1.6124226, 0, 1.2546669, 0, -1.012777, -162.4879, 5.489154, 127.02545)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande71" type="StaticBody3D" parent="SelvaSuelta" unique_id=1834427267 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.3078692, 0, 1.1569177, 0, 1.1971809, 0, -1.1569177, 0, -0.3078692, 186.42578, 6.2188206, -3.702298)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido43" type="StaticBody3D" parent="SelvaSuelta" unique_id=1660834860 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.5947907, 0, -0.52919894, 0, 0.7961328, 0, 0.52919894, 0, -0.5947907, -21.63388, 17.776003, -152.71953)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido44" type="StaticBody3D" parent="SelvaSuelta" unique_id=1228937382 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.7493192, 0, -0.35354316, 0, 0.8285361, 0, 0.35354316, 0, -0.7493192, 27.316381, 16.771036, -210.2368)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico44" type="StaticBody3D" parent="SelvaSuelta" unique_id=353854118 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.84341234, 0, 0.7791346, 0, 1.1482139, 0, -0.7791346, 0, -0.84341234, -71.26101, 15.837134, -176.8669)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande72" type="StaticBody3D" parent="SelvaSuelta" unique_id=688107247 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.85253227, 0, 1.4110068, 0, 1.6485604, 0, -1.4110068, 0, 0.85253227, 115.06043, 17.804678, -129.62816)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolChico45" type="StaticBody3D" parent="SelvaSuelta" unique_id=109356740 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.6847967, 0, 0.87785184, 0, 1.1133599, 0, -0.87785184, 0, 0.6847967, 109.44709, 4.8141837, 53.434464)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande73" type="StaticBody3D" parent="SelvaSuelta" unique_id=791278143 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.7247761, 0, 0.00608879, 0, 1.724787, 0, -0.00608879, 0, -1.7247761, 90.11594, 11.43024, -178.64876)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande74" type="StaticBody3D" parent="SelvaSuelta" unique_id=1736402788 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.2979212, 0, 1.0678991, 0, 1.680776, 0, -1.0678991, 0, 1.2979212, 190.90297, 5.6151547, 43.106728)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="Pachira34" type="StaticBody3D" parent="SelvaSuelta" unique_id=1071564136 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.9137684, 0, -1.1892177, 0, 1.4997371, 0, 1.1892177, 0, 0.9137684, -72.807686, 15.428698, -204.68399)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande75" type="StaticBody3D" parent="SelvaSuelta" unique_id=134233199 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.5196326, 0, -0.77783626, 0, 1.7071358, 0, 0.77783626, 0, 1.5196326, 156.75972, 9.3015, -78.010124)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande76" type="StaticBody3D" parent="SelvaSuelta" unique_id=196600860 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.12233709, 0, -1.2896487, 0, 1.2954382, 0, 1.2896487, 0, -0.12233709, -9.157504, 4.26743, 59.845577)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande77" type="StaticBody3D" parent="SelvaSuelta" unique_id=1198856129 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.10056506, 0, 1.646667, 0, 1.649735, 0, -1.646667, 0, 0.10056506, -68.368774, 9.04933, -42.650757)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande78" type="StaticBody3D" parent="SelvaSuelta" unique_id=1283524327 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.064733446, 0, 1.1319774, 0, 1.1338269, 0, -1.1319774, 0, -0.064733446, 89.77354, 6.800455, -8.470235)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolChico46" type="StaticBody3D" parent="SelvaSuelta" unique_id=1674728739 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.9361079, 0, -0.16863614, 0, 0.95117617, 0, 0.16863614, 0, 0.9361079, 7.3915257, 4.3613997, 113.03313)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande79" type="StaticBody3D" parent="SelvaSuelta" unique_id=372170342 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.3694743, 0, -0.8012966, 0, 1.5866746, 0, 0.8012966, 0, -1.3694743, 149.02417, 4.280277, 87.16002)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolAncho35" type="StaticBody3D" parent="SelvaSuelta" unique_id=663913583 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.3224466, 0, -0.49440905, 0, 1.4118446, 0, 0.49440905, 0, -1.3224466, 196.03275, 4.946203, -12.961543)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido45" type="StaticBody3D" parent="SelvaSuelta" unique_id=1445584765 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.7843059, 0, 0.08568032, 0, 0.788972, 0, -0.08568032, 0, -0.7843059, -103.86114, 15.588341, -189.03087)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira35" type="StaticBody3D" parent="SelvaSuelta" unique_id=1453798003 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.3646346, 0, 0.2434752, 0, 1.3861846, 0, -0.2434752, 0, 1.3646346, 116.664444, 4.3778934, 123.87337)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho36" type="StaticBody3D" parent="SelvaSuelta" unique_id=1537172036 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.0518441, 0, 0.338744, 0, 1.1050446, 0, -0.338744, 0, -1.0518441, -40.146168, 16.038887, -178.71747)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande80" type="StaticBody3D" parent="SelvaSuelta" unique_id=776838055 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.8904256, 0, -1.528926, 0, 1.7693142, 0, 1.528926, 0, -0.8904256, -198.7634, 4.739277, 10.1460705)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="Pachira36" type="StaticBody3D" parent="SelvaSuelta" unique_id=1796380581 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.9485959, 0, 0.582945, 0, 1.1133997, 0, -0.582945, 0, -0.9485959, 72.67443, 11.549398, -210.58939)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande81" type="StaticBody3D" parent="SelvaSuelta" unique_id=302661735 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.89048886, 0, 0.59734166, 0, 1.0722815, 0, -0.59734166, 0, -0.89048886, -167.97795, 7.79607, 110.773544)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande82" type="StaticBody3D" parent="SelvaSuelta" unique_id=274199275 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.0067588, 0, 0.73981035, 0, 1.2493529, 0, -0.73981035, 0, 1.0067588, -55.864822, 15.961367, -180.47647)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande83" type="StaticBody3D" parent="SelvaSuelta" unique_id=594193077 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.124614, 0, -0.35892817, 0, 1.1805024, 0, 0.35892817, 0, 1.124614, -45.08141, 17.753098, -81.615135)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido46" type="StaticBody3D" parent="SelvaSuelta" unique_id=541363017 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.69610906, 0, -0.40305093, 0, 0.8043742, 0, 0.40305093, 0, 0.69610906, -6.517225, 19.339338, -149.33524)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande84" type="StaticBody3D" parent="SelvaSuelta" unique_id=922964171 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.5252218, 0, -1.4305279, 0, 1.523899, 0, 1.4305279, 0, 0.5252218, -46.805748, 15.817901, -205.7412)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido47" type="StaticBody3D" parent="SelvaSuelta" unique_id=815925240 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.37744108, 0, 0.7661613, 0, 0.8540872, 0, -0.7661613, 0, -0.37744108, -170.91862, 7.748765, 111.383675)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira37" type="StaticBody3D" parent="SelvaSuelta" unique_id=466388642 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.8706816, 0, 0.29561555, 0, 0.91949713, 0, -0.29561555, 0, -0.8706816, -66.310715, 15.86388, -165.96327)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolChico47" type="StaticBody3D" parent="SelvaSuelta" unique_id=192388820 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.7180753, 0, -0.32099548, 0, 0.7865559, 0, 0.32099548, 0, -0.7180753, -38.53676, 18.806068, -53.451878)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande85" type="StaticBody3D" parent="SelvaSuelta" unique_id=1870677973 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.5192964, 0, 1.2669604, 0, 1.3692542, 0, -1.2669604, 0, -0.5192964, -57.29367, 15.855623, -169.67126)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande86" type="StaticBody3D" parent="SelvaSuelta" unique_id=1156087603 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.6652644, 0, 0.15004006, 0, 1.6720101, 0, -0.15004006, 0, 1.6652644, -131.86368, 14.562949, -91.19177)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolAncho37" type="StaticBody3D" parent="SelvaSuelta" unique_id=1435578313 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.1061985, 0, 0.28426298, 0, 1.1421387, 0, -0.28426298, 0, 1.1061985, -60.59255, 16.537922, -63.375793)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="Pachira38" type="StaticBody3D" parent="SelvaSuelta" unique_id=1332168659 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.1385711, 0, -0.89812243, 0, 1.4501615, 0, 0.89812243, 0, 1.1385711, 185.5751, 4.145568, -92.57319)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico48" type="StaticBody3D" parent="SelvaSuelta" unique_id=1742679305 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.5505601, 0, -0.7317612, 0, 0.9157461, 0, 0.7317612, 0, 0.5505601, 71.569084, 19.468788, -164.66374)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande87" type="StaticBody3D" parent="SelvaSuelta" unique_id=2129107919 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.77707416, 0, -1.41646, 0, 1.6156124, 0, 1.41646, 0, -0.77707416, -141.56721, 8.561508, 2.9138935)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande88" type="StaticBody3D" parent="SelvaSuelta" unique_id=573077914 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.328172, 0, 0.14064565, 0, 1.335598, 0, -0.14064565, 0, 1.328172, -56.295853, 16.943132, -68.471504)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico49" type="StaticBody3D" parent="SelvaSuelta" unique_id=390708372 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.10455231, 0, -1.0430031, 0, 1.0482303, 0, 1.0430031, 0, -0.10455231, -82.390755, 15.766567, -82.879906)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido48" type="StaticBody3D" parent="SelvaSuelta" unique_id=1361739379 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-1.0731977, 0, 0.17564528, 0, 1.0874763, 0, -0.17564528, 0, -1.0731977, 155.3032, 7.2395763, -10.864235)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho38" type="StaticBody3D" parent="SelvaSuelta" unique_id=957404808 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-0.0045785075, 0, -1.4835958, 0, 1.4836029, 0, 1.4835958, 0, -0.0045785075, 16.749369, 7.9255123, -8.178402)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolAncho39" type="StaticBody3D" parent="SelvaSuelta" unique_id=694993407 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-0.23072955, 0, 1.0264398, 0, 1.0520526, 0, -1.0264398, 0, -0.23072955, 72.656876, 4.7013807, 33.316563)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande89" type="StaticBody3D" parent="SelvaSuelta" unique_id=1607607035 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.3671491, 0, -0.98762196, 0, 1.6865627, 0, 0.98762196, 0, 1.3671491, 76.479576, 15.694356, -174.60802)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande90" type="StaticBody3D" parent="SelvaSuelta" unique_id=322947893 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.0888665, 0, 0.34654954, 0, 1.142684, 0, -0.34654954, 0, 1.0888665, -20.150063, 5.7439356, 79.07377)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolAncho40" type="StaticBody3D" parent="SelvaSuelta" unique_id=1931959523 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-0.17102829, 0, 1.402528, 0, 1.4129174, 0, -1.402528, 0, -0.17102829, 156.50948, 4.3038573, 87.05532)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira39" type="StaticBody3D" parent="SelvaSuelta" unique_id=989114595 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.7932786, 0, -0.62183064, 0, 1.0079505, 0, 0.62183064, 0, -0.7932786, -39.3074, 14.842352, -226.00629)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico50" type="StaticBody3D" parent="SelvaSuelta" unique_id=668478747 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.14452444, 0, -0.7271839, 0, 0.74140656, 0, 0.7271839, 0, -0.14452444, -120.153305, 5.611024, 162.02046)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolChico51" type="StaticBody3D" parent="SelvaSuelta" unique_id=804761345 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.23641826, 0, -0.9629002, 0, 0.99149907, 0, 0.9629002, 0, 0.23641826, 56.60477, 6.654293, 5.066046)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande91" type="StaticBody3D" parent="SelvaSuelta" unique_id=1719892616 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.21908744, 0, -1.4345846, 0, 1.4512175, 0, 1.4345846, 0, 0.21908744, 116.98733, 8.742568, -31.424433)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido49" type="StaticBody3D" parent="SelvaSuelta" unique_id=525614537 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.40432066, 0, -0.7213028, 0, 0.82689357, 0, 0.7213028, 0, -0.40432066, -135.37251, 11.14169, 124.03704)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho41" type="StaticBody3D" parent="SelvaSuelta" unique_id=1047187223 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.0663024, 0, 0.1223337, 0, 1.0732969, 0, -0.1223337, 0, 1.0663024, -206.87784, 5.6070304, -102.32502)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido50" type="StaticBody3D" parent="SelvaSuelta" unique_id=579736366 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.4091381, 0, -0.8329214, 0, 0.9279828, 0, 0.8329214, 0, 0.4091381, -194.74817, 5.457706, 15.431613)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande92" type="StaticBody3D" parent="SelvaSuelta" unique_id=1351675729 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.2205381, 0, 0.7343716, 0, 1.4244349, 0, -0.7343716, 0, 1.2205381, 180.064, 5.655142, -50.34625)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido51" type="StaticBody3D" parent="SelvaSuelta" unique_id=1299077337 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.67795295, 0, -0.48017365, 0, 0.8307749, 0, 0.48017365, 0, 0.67795295, -193.78633, 5.0937524, -80.02849)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande93" type="StaticBody3D" parent="SelvaSuelta" unique_id=648519466 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.19366394, 0, -1.2543812, 0, 1.269243, 0, 1.2543812, 0, -0.19366394, -133.19975, 11.813049, -75.71789)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira40" type="StaticBody3D" parent="SelvaSuelta" unique_id=777580455 instance=ExtResource("6_22ras")]
+transform = Transform3D(-1.0299689, 0, -0.09714383, 0, 1.0345399, 0, 0.09714383, 0, -1.0299689, -173.54236, 14.55452, -153.88567)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande94" type="StaticBody3D" parent="SelvaSuelta" unique_id=734558955 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.66454417, 0, 1.1011422, 0, 1.286131, 0, -1.1011422, 0, -0.66454417, 113.27492, 13.767344, -148.00667)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolAncho42" type="StaticBody3D" parent="SelvaSuelta" unique_id=223675380 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(0.7386078, 0, 1.5091329, 0, 1.6801856, 0, -1.5091329, 0, 0.7386078, 185.46443, 5.4868827, -18.858433)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolTorcido52" type="StaticBody3D" parent="SelvaSuelta" unique_id=1390318277 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.20120355, 0, -0.9015723, 0, 0.92375076, 0, 0.9015723, 0, 0.20120355, 173.5121, 7.610738, 29.193901)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande95" type="StaticBody3D" parent="SelvaSuelta" unique_id=1660667103 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.3628315, 0, -0.94162714, 0, 1.6564937, 0, 0.94162714, 0, -1.3628315, 106.251854, 7.8519263, -21.863867)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande96" type="StaticBody3D" parent="SelvaSuelta" unique_id=2052292293 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.2303078, 0, 0.3509149, 0, 1.2793744, 0, -0.3509149, 0, 1.2303078, -100.119026, 15.749894, -79.28331)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande97" type="StaticBody3D" parent="SelvaSuelta" unique_id=1929427431 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.7258531, 0, 0.32232338, 0, 1.7556939, 0, -0.32232338, 0, 1.7258531, 159.46385, 7.0201917, -20.700014)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande98" type="StaticBody3D" parent="SelvaSuelta" unique_id=2142991060 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.43477282, 0, 1.2653974, 0, 1.3380053, 0, -1.2653974, 0, 0.43477282, -196.9848, 4.081535, 66.45888)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira41" type="StaticBody3D" parent="SelvaSuelta" unique_id=1782214525 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.1062868, 0, 0.24272849, 0, 1.1326021, 0, -0.24272849, 0, 1.1062868, -121.26913, 4.86219, 166.15562)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande99" type="StaticBody3D" parent="SelvaSuelta" unique_id=223809760 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.0960176, 0, 0.33478424, 0, 1.1460083, 0, -0.33478424, 0, 1.0960176, -123.033066, 16.564281, -118.470245)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolChico52" type="StaticBody3D" parent="SelvaSuelta" unique_id=1753199071 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.10254949, 0, 0.8780273, 0, 0.8839957, 0, -0.8780273, 0, -0.10254949, 80.94496, 7.817216, -15.235036)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho43" type="StaticBody3D" parent="SelvaSuelta" unique_id=1082822373 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.0154924, 0, 0.18032208, 0, 1.0313781, 0, -0.18032208, 0, 1.0154924, 81.436554, 19.481144, -56.84087)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolChico53" type="StaticBody3D" parent="SelvaSuelta" unique_id=2048730028 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.48935354, 0, 0.6400012, 0, 0.8056478, 0, -0.6400012, 0, -0.48935354, -150.54216, 7.1764264, -38.13659)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico54" type="StaticBody3D" parent="SelvaSuelta" unique_id=2105157807 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.66561884, 0, 0.08443868, 0, 0.6709533, 0, -0.08443868, 0, -0.66561884, -86.35183, 14.197033, -57.402523)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolTorcido53" type="StaticBody3D" parent="SelvaSuelta" unique_id=2145023929 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.5226756, 0, -1.0636798, 0, 1.18516, 0, 1.0636798, 0, 0.5226756, -155.40884, 7.8086123, -67.27807)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira42" type="StaticBody3D" parent="SelvaSuelta" unique_id=163699037 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.78379565, 0, -0.81117344, 0, 1.1279796, 0, 0.81117344, 0, 0.78379565, 9.28491, 5.045604, 10.890319)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho44" type="StaticBody3D" parent="SelvaSuelta" unique_id=1043501022 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-0.68894035, 0, 1.0201697, 0, 1.2310097, 0, -1.0201697, 0, -0.68894035, 37.52816, 12.667473, -26.89991)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande100" type="StaticBody3D" parent="SelvaSuelta" unique_id=1885173203 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.125089, 0, -1.3836483, 0, 1.7833419, 0, 1.3836483, 0, -1.125089, -160.682, 12.363931, -97.61668)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande101" type="StaticBody3D" parent="SelvaSuelta" unique_id=1780803987 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.2887043, 0, -0.2906446, 0, 1.3210727, 0, 0.2906446, 0, 1.2887043, -89.14729, 15.222263, -66.04987)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande102" type="StaticBody3D" parent="SelvaSuelta" unique_id=485928281 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.593596, 0, -0.59730464, 0, 1.701858, 0, 0.59730464, 0, 1.593596, 164.60976, 7.435359, -6.1372805)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande103" type="StaticBody3D" parent="SelvaSuelta" unique_id=1461829948 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.0197966, 0, -0.32744414, 0, 1.0710765, 0, 0.32744414, 0, 1.0197966, 171.82237, 7.5024548, 5.142821)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande104" type="StaticBody3D" parent="SelvaSuelta" unique_id=1784904947 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.1044161, 0, 0.007610499, 0, 1.1044424, 0, -0.007610499, 0, 1.1044161, 178.85953, 7.310146, 14.734051)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande105" type="StaticBody3D" parent="SelvaSuelta" unique_id=1233151617 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.6066508, 0, 0.048010655, 0, 1.607368, 0, -0.048010655, 0, 1.6066508, -9.393027, 16.56289, -204.06917)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande106" type="StaticBody3D" parent="SelvaSuelta" unique_id=190285780 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.1616817, 0, -0.73490644, 0, 1.3746243, 0, 0.73490644, 0, -1.1616817, -97.91913, 16.04975, -87.060936)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico55" type="StaticBody3D" parent="SelvaSuelta" unique_id=536890372 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.8181129, 0, -0.7179829, 0, 1.0884889, 0, 0.7179829, 0, -0.8181129, -180.15901, 14.592368, -145.88286)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido54" type="StaticBody3D" parent="SelvaSuelta" unique_id=442643260 instance=ExtResource("4_cuvge")]
+transform = Transform3D(1.0614754, 0, -0.39722675, 0, 1.1333662, 0, 0.39722675, 0, 1.0614754, 121.859886, 7.3726087, -26.789911)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira43" type="StaticBody3D" parent="SelvaSuelta" unique_id=1762455039 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.8625483, 0, -0.32201523, 0, 0.9206972, 0, 0.32201523, 0, -0.8625483, -147.20241, 8.644686, -66.760666)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolAncho45" type="StaticBody3D" parent="SelvaSuelta" unique_id=1926442890 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.45585, 0, -0.5469195, 0, 1.5551914, 0, 0.5469195, 0, -1.45585, -127.06243, 9.22546, 6.340607)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolChico56" type="StaticBody3D" parent="SelvaSuelta" unique_id=1477401316 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.071532376, 0, -1.0799726, 0, 1.082339, 0, 1.0799726, 0, 0.071532376, 58.400616, 5.8584895, 13.14122)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido55" type="StaticBody3D" parent="SelvaSuelta" unique_id=2133650404 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.8869785, 0, 0.34485057, 0, 0.9516579, 0, -0.34485057, 0, -0.8869785, 100.68539, 14.840734, -49.3046)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido56" type="StaticBody3D" parent="SelvaSuelta" unique_id=1738219777 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.0959735, 0, -0.87887484, 0, 0.8840995, 0, 0.87887484, 0, 0.0959735, 173.90834, 5.5655937, -108.06156)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido57" type="StaticBody3D" parent="SelvaSuelta" unique_id=625326054 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.5983264, 0, -0.60693944, 0, 0.8522734, 0, 0.60693944, 0, -0.5983264, -20.656052, 15.945604, -216.03084)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho46" type="StaticBody3D" parent="SelvaSuelta" unique_id=1115859702 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.3937366, 0, 0.29776964, 0, 1.4251907, 0, -0.29776964, 0, -1.3937366, 188.12831, 4.4660482, 71.56481)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande107" type="StaticBody3D" parent="SelvaSuelta" unique_id=726953116 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.5673723, 0, 1.6163317, 0, 1.7130206, 0, -1.6163317, 0, -0.5673723, -182.12825, 4.669175, 84.54886)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolChico57" type="StaticBody3D" parent="SelvaSuelta" unique_id=1635968013 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.12465711, 0, 0.78271693, 0, 0.7925813, 0, -0.78271693, 0, -0.12465711, -156.71873, 15.584714, -150.6914)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande108" type="StaticBody3D" parent="SelvaSuelta" unique_id=1178615440 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.2304531, 0, 1.0710175, 0, 1.6312858, 0, -1.0710175, 0, -1.2304531, -147.52084, 7.1232114, -31.82234)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolTorcido58" type="StaticBody3D" parent="SelvaSuelta" unique_id=1266942325 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.33090675, 0, -0.6061356, 0, 0.69057924, 0, 0.6061356, 0, 0.33090675, 67.61115, 12.863371, -210.19737)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolTorcido59" type="StaticBody3D" parent="SelvaSuelta" unique_id=1813383471 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.73413974, 0, -0.20188048, 0, 0.7613914, 0, 0.20188048, 0, 0.73413974, 125.92923, 14.372377, -134.7023)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolAncho47" type="StaticBody3D" parent="SelvaSuelta" unique_id=732853346 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(0.5872267, 0, 0.8877442, 0, 1.0643895, 0, -0.8877442, 0, 0.5872267, -98.411964, 15.726697, -93.941574)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolChico58" type="StaticBody3D" parent="SelvaSuelta" unique_id=1237930928 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.7209523, 0, -0.23131976, 0, 0.7571532, 0, 0.23131976, 0, 0.7209523, -99.93458, 6.4399643, -16.324118)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico59" type="StaticBody3D" parent="SelvaSuelta" unique_id=47236619 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.041558262, 0, -1.1470462, 0, 1.1477988, 0, 1.1470462, 0, 0.041558262, -32.593975, 16.363842, -199.43819)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico60" type="StaticBody3D" parent="SelvaSuelta" unique_id=666029670 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.70808965, 0, -0.6968304, 0, 0.99346036, 0, 0.6968304, 0, -0.70808965, 138.73946, 4.7528753, -161.26665)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande109" type="StaticBody3D" parent="SelvaSuelta" unique_id=852931 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.001928, 0, -0.74354666, 0, 1.2476864, 0, 0.74354666, 0, 1.001928, 199.29562, 4.4736786, 38.096878)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolChico61" type="StaticBody3D" parent="SelvaSuelta" unique_id=1187678851 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.3901107, 0, -0.9545811, 0, 1.0312184, 0, 0.9545811, 0, -0.3901107, -53.88891, 16.809994, -86.618996)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira44" type="StaticBody3D" parent="SelvaSuelta" unique_id=1762873646 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.1479725, 0, -0.9532991, 0, 1.4921863, 0, 0.9532991, 0, 1.1479725, 90.38807, 4.2697716, 44.859936)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira45" type="StaticBody3D" parent="SelvaSuelta" unique_id=1771794683 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.23888387, 0, 0.9790435, 0, 1.0077657, 0, -0.9790435, 0, -0.23888387, 138.27179, 6.7250853, -153.72147)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira46" type="StaticBody3D" parent="SelvaSuelta" unique_id=534910893 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.49136555, 0, 1.4400034, 0, 1.5215288, 0, -1.4400034, 0, 0.49136555, 101.43073, 6.7702756, -186.04033)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira47" type="StaticBody3D" parent="SelvaSuelta" unique_id=7545042 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.0174701, 0, -0.115475565, 0, 1.024002, 0, 0.115475565, 0, 1.0174701, 32.493736, 18.42446, -197.122)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico62" type="StaticBody3D" parent="SelvaSuelta" unique_id=1693504206 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.46721736, 0, 0.91434634, 0, 1.0268015, 0, -0.91434634, 0, -0.46721736, 118.853615, 5.262811, 49.15803)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande110" type="StaticBody3D" parent="SelvaSuelta" unique_id=295108005 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.7710291, 0, -1.5110519, 0, 1.6963973, 0, 1.5110519, 0, -0.7710291, -6.4949164, 3.9506412, 56.51031)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="Pachira48" type="StaticBody3D" parent="SelvaSuelta" unique_id=1227210718 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.50057244, 0, -0.9600285, 0, 1.0826945, 0, 0.9600285, 0, -0.50057244, -9.209822, 3.9357343, 74.359604)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande111" type="StaticBody3D" parent="SelvaSuelta" unique_id=774030984 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.72388005, 0, -0.9615593, 0, 1.2035774, 0, 0.9615593, 0, -0.72388005, -30.347536, 17.45242, -144.60638)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolAncho48" type="StaticBody3D" parent="SelvaSuelta" unique_id=57212738 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(0.72988194, 0, 1.1794065, 0, 1.3869851, 0, -1.1794065, 0, 0.72988194, -76.09657, 15.889904, -61.90649)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira49" type="StaticBody3D" parent="SelvaSuelta" unique_id=332777835 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.97647643, 0, 0.8556025, 0, 1.2982919, 0, -0.8556025, 0, 0.97647643, 106.86245, 5.960883, -4.114466)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico63" type="StaticBody3D" parent="SelvaSuelta" unique_id=1086060639 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.77141804, 0, -0.51374584, 0, 0.9268336, 0, 0.51374584, 0, 0.77141804, 59.16578, 19.333748, -50.736126)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido60" type="StaticBody3D" parent="SelvaSuelta" unique_id=1495560296 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.6517699, 0, -0.9568341, 0, 1.1577286, 0, 0.9568341, 0, -0.6517699, -81.03907, 16.03884, -190.02408)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico64" type="StaticBody3D" parent="SelvaSuelta" unique_id=1488430332 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.49258533, 0, 0.90230906, 0, 1.0280087, 0, -0.90230906, 0, -0.49258533, 70.907776, 5.5157123, 14.018027)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande112" type="StaticBody3D" parent="SelvaSuelta" unique_id=552074992 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.6421347, 0, -0.22178264, 0, 1.6570437, 0, 0.22178264, 0, 1.6421347, -203.14421, 3.927401, 24.55441)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolChico65" type="StaticBody3D" parent="SelvaSuelta" unique_id=969938790 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.27063614, 0, 0.84001124, 0, 0.88253206, 0, -0.84001124, 0, 0.27063614, 53.93333, 4.1806483, 40.47339)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande113" type="StaticBody3D" parent="SelvaSuelta" unique_id=1333015399 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.58223534, 0, -1.1454185, 0, 1.2849053, 0, 1.1454185, 0, 0.58223534, -142.90755, 7.250476, -25.101898)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande114" type="StaticBody3D" parent="SelvaSuelta" unique_id=263200378 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.1843915, 0, 1.0736116, 0, 1.5985698, 0, -1.0736116, 0, -1.1843915, -179.34537, 14.476217, -142.16167)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande115" type="StaticBody3D" parent="SelvaSuelta" unique_id=472874178 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.0724502, 0, -0.38510302, 0, 1.1394972, 0, 0.38510302, 0, -1.0724502, 1.8661274, 15.774308, -220.0795)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande116" type="StaticBody3D" parent="SelvaSuelta" unique_id=848415839 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.1430042, 0, 0.2791891, 0, 1.1766075, 0, -0.2791891, 0, -1.1430042, 18.333212, 5.3011365, 18.81015)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolChico66" type="StaticBody3D" parent="SelvaSuelta" unique_id=1544140695 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.26325887, 0, 0.73402673, 0, 0.779808, 0, -0.73402673, 0, -0.26325887, 84.450226, 6.10323, -3.070157)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande117" type="StaticBody3D" parent="SelvaSuelta" unique_id=1208591730 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.4046725, 0, 0.6005381, 0, 1.5276618, 0, -0.6005381, 0, -1.4046725, 159.80931, 6.674693, 58.367554)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolAncho49" type="StaticBody3D" parent="SelvaSuelta" unique_id=365046340 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(0.9729782, 0, -0.9005363, 0, 1.3257648, 0, 0.9005363, 0, 0.9729782, 40.88711, 6.5549307, 8.969748)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido61" type="StaticBody3D" parent="SelvaSuelta" unique_id=2072150144 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.08791467, 0, 1.0184637, 0, 1.0222511, 0, -1.0184637, 0, -0.08791467, -113.588005, 14.777182, -78.64855)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico67" type="StaticBody3D" parent="SelvaSuelta" unique_id=262723505 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.5779931, 0, 0.6234946, 0, 0.85018915, 0, -0.6234946, 0, 0.5779931, -156.36768, 16.33567, -127.54771)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande118" type="StaticBody3D" parent="SelvaSuelta" unique_id=717814155 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.5249211, 0, 0.25884125, 0, 1.546733, 0, -0.25884125, 0, -1.5249211, -121.31455, 6.605396, 154.30414)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico68" type="StaticBody3D" parent="SelvaSuelta" unique_id=411530984 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.27137697, 0, -0.62258834, 0, 0.6791625, 0, 0.62258834, 0, 0.27137697, 13.692546, 3.9818676, 30.770853)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolGrande119" type="StaticBody3D" parent="SelvaSuelta" unique_id=265997450 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.2274643, 0, 0.20419693, 0, 1.2443331, 0, -0.20419693, 0, 1.2274643, -32.43059, 18.601477, -41.752525)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande120" type="StaticBody3D" parent="SelvaSuelta" unique_id=1648799031 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.41955277, 0, 1.305458, 0, 1.3712202, 0, -1.305458, 0, 0.41955277, 147.78589, 4.049161, 111.37381)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolAncho50" type="StaticBody3D" parent="SelvaSuelta" unique_id=831377942 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.174658, 0, -0.20666741, 0, 1.1926998, 0, 0.20666741, 0, 1.174658, 75.30938, 5.4009423, 14.272299)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolAncho51" type="StaticBody3D" parent="SelvaSuelta" unique_id=516817674 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.0186179, 0, 0.96363574, 0, 1.402204, 0, -0.96363574, 0, 1.0186179, -145.89967, 6.980221, -41.505234)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande121" type="StaticBody3D" parent="SelvaSuelta" unique_id=1281246510 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.7117788, 0, -1.2044939, 0, 1.3990835, 0, 1.2044939, 0, 0.7117788, 119.948425, 10.934697, -47.772423)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande122" type="StaticBody3D" parent="SelvaSuelta" unique_id=374981248 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.1893855, 0, -1.2066911, 0, 1.6943263, 0, 1.2066911, 0, -1.1893855, -33.16518, 16.877258, -161.92665)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="Pachira50" type="StaticBody3D" parent="SelvaSuelta" unique_id=1929739968 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.78177094, 0, 0.46810514, 0, 0.91120154, 0, -0.46810514, 0, -0.78177094, -84.72138, 15.268324, -209.381)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolGrande123" type="StaticBody3D" parent="SelvaSuelta" unique_id=2097836547 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.48013183, 0, -1.3745064, 0, 1.4559513, 0, 1.3745064, 0, -0.48013183, -77.12001, 15.914758, -104.72733)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira51" type="StaticBody3D" parent="SelvaSuelta" unique_id=639217433 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.3810077, 0, 0.05087464, 0, 1.3819444, 0, -0.05087464, 0, 1.3810077, -138.3422, 8.238736, -14.843713)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande124" type="StaticBody3D" parent="SelvaSuelta" unique_id=917843306 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.0819979, 0, 0.4769744, 0, 1.1824652, 0, -0.4769744, 0, 1.0819979, 64.93857, 13.349373, -211.50725)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido62" type="StaticBody3D" parent="SelvaSuelta" unique_id=2004487472 instance=ExtResource("4_cuvge")]
+transform = Transform3D(1.075204, 0, 0.40873274, 0, 1.1502723, 0, -0.40873274, 0, 1.075204, -146.89383, 8.938226, -7.8136816)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande125" type="StaticBody3D" parent="SelvaSuelta" unique_id=1200207717 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.307412, 0, 1.6052753, 0, 1.6344451, 0, -1.6052753, 0, 0.307412, 188.37758, 5.196913, -18.088064)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 5
+nombre = "árbol"
+
+[node name="Pachira52" type="StaticBody3D" parent="SelvaSuelta" unique_id=1555892364 instance=ExtResource("6_22ras")]
+transform = Transform3D(-1.2510318, 0, 0.880459, 0, 1.5298002, 0, -0.880459, 0, -1.2510318, 101.290085, 4.5494866, -205.24643)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico69" type="StaticBody3D" parent="SelvaSuelta" unique_id=1627178741 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.8289814, 0, 0.5788197, 0, 1.01106, 0, -0.5788197, 0, -0.8289814, 156.13918, 4.000106, 121.2794)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira53" type="StaticBody3D" parent="SelvaSuelta" unique_id=1713747850 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.3316677, 0, -0.9568622, 0, 1.0127136, 0, 0.9568622, 0, 0.3316677, -97.566666, 10.438016, 10.590264)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande126" type="StaticBody3D" parent="SelvaSuelta" unique_id=1103796613 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.16774878, 0, 1.7249371, 0, 1.7330745, 0, -1.7249371, 0, -0.16774878, 166.43811, 7.64313, -0.19576168)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolChico70" type="StaticBody3D" parent="SelvaSuelta" unique_id=128594151 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.52602977, 0, 0.8216069, 0, 0.97557425, 0, -0.8216069, 0, 0.52602977, -161.87585, 14.901156, -117.16305)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido63" type="StaticBody3D" parent="SelvaSuelta" unique_id=1946484720 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.13064961, 0, -0.718252, 0, 0.73003787, 0, 0.718252, 0, -0.13064961, 162.8702, 4.4267387, 94.80336)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolAncho52" type="StaticBody3D" parent="SelvaSuelta" unique_id=2025199155 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(0.115291946, 0, 1.5071182, 0, 1.5115217, 0, -1.5071182, 0, 0.115291946, 21.128712, 7.0554047, 1.6377258)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira54" type="StaticBody3D" parent="SelvaSuelta" unique_id=346938125 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.1052244, 0, -0.5723579, 0, 1.2446343, 0, 0.5723579, 0, 1.1052244, 75.27497, 4.248032, 38.625225)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande127" type="StaticBody3D" parent="SelvaSuelta" unique_id=1950595690 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.9969858, 0, 0.9198213, 0, 1.3564851, 0, -0.9198213, 0, -0.9969858, -159.28523, 15.683922, -147.06139)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido64" type="StaticBody3D" parent="SelvaSuelta" unique_id=188507395 instance=ExtResource("4_cuvge")]
+transform = Transform3D(1.1055522, 0, 0.080520324, 0, 1.1084806, 0, -0.080520324, 0, 1.1055522, 10.302091, 7.8437696, -12.401089)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande128" type="StaticBody3D" parent="SelvaSuelta" unique_id=52659255 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.2557425, 0, -0.8587675, 0, 1.5213057, 0, 0.8587675, 0, -1.2557425, 144.68858, 11.352508, -118.44684)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande129" type="StaticBody3D" parent="SelvaSuelta" unique_id=1885300945 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.3117969, 0, -0.3661889, 0, 1.3619491, 0, 0.3661889, 0, 1.3117969, -29.91838, 17.320486, -147.47371)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido65" type="StaticBody3D" parent="SelvaSuelta" unique_id=646295783 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-1.0758728, 0, 0.07931641, 0, 1.0787926, 0, -0.07931641, 0, -1.0758728, 167.23242, 5.139691, -121.19302)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico71" type="StaticBody3D" parent="SelvaSuelta" unique_id=496269326 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.2215527, 0, 0.69813466, 0, 0.7324463, 0, -0.69813466, 0, 0.2215527, 124.46285, 4.775168, 150.57986)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolGrande130" type="StaticBody3D" parent="SelvaSuelta" unique_id=419666780 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.8798417, 0, -1.3067685, 0, 1.575362, 0, 1.3067685, 0, 0.8798417, -178.81067, 4.8454185, 111.58874)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira55" type="StaticBody3D" parent="SelvaSuelta" unique_id=1822148456 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.5647913, 0, -0.75039095, 0, 0.9391889, 0, 0.75039095, 0, -0.5647913, -72.20154, 16.242773, -65.43361)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolAncho53" type="StaticBody3D" parent="SelvaSuelta" unique_id=67600923 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.2323447, 0, 0.6660998, 0, 1.4008435, 0, -0.6660998, 0, -1.2323447, -66.14054, 15.893764, -195.0449)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira56" type="StaticBody3D" parent="SelvaSuelta" unique_id=1530293359 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.35645038, 0, -0.839179, 0, 0.9117446, 0, 0.839179, 0, -0.35645038, -53.938282, 5.435068, -19.26377)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="ArbolTorcido66" type="StaticBody3D" parent="SelvaSuelta" unique_id=165008858 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.27573174, 0, -0.8151829, 0, 0.86055285, 0, 0.8151829, 0, 0.27573174, 78.06855, 3.9977148, 129.7336)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico72" type="StaticBody3D" parent="SelvaSuelta" unique_id=2057027859 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.88331985, 0, 0.6345269, 0, 1.0876021, 0, -0.6345269, 0, -0.88331985, -61.190533, 15.96049, -174.82936)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido67" type="StaticBody3D" parent="SelvaSuelta" unique_id=345111454 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.075312935, 0, 1.08945, 0, 1.0920501, 0, -1.08945, 0, 0.075312935, 63.6685, 13.964113, -34.952847)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho54" type="StaticBody3D" parent="SelvaSuelta" unique_id=513350533 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(0.40470052, 0, 1.0220999, 0, 1.0993047, 0, -1.0220999, 0, 0.40470052, 66.1264, 12.38641, -219.1024)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolAncho55" type="StaticBody3D" parent="SelvaSuelta" unique_id=1999743483 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.0630574, 0, -0.41965953, 0, 1.1428933, 0, 0.41965953, 0, -1.0630574, 96.29181, 4.5214477, 49.460308)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="SelvaHonda" type="Node3D" parent="." unique_id=1739476990]
+
+[node name="ArbolGrande" type="StaticBody3D" parent="SelvaHonda" unique_id=371870654 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.9955766, 0, -0.52524763, 0, 2.0635433, 0, 0.52524763, 0, -1.9955766, -61.824814, 4.7351065, 174.57991)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolTorcido" type="StaticBody3D" parent="SelvaHonda" unique_id=343315513 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.19641906, 0, -1.1015928, 0, 1.1189669, 0, 1.1015928, 0, 0.19641906, -36.72514, 8.003748, 125.45134)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico" type="StaticBody3D" parent="SelvaHonda" unique_id=1231412587 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.95550066, 0, 0.10398446, 0, 0.9611421, 0, -0.10398446, 0, 0.95550066, -25.760103, 6.9765434, 139.73428)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira" type="StaticBody3D" parent="SelvaHonda" unique_id=1515689830 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.4458524, 0, 1.7348728, 0, 1.7912476, 0, -1.7348728, 0, -0.4458524, -63.53404, 7.0798373, 153.37708)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="ArbolTorcido2" type="StaticBody3D" parent="SelvaHonda" unique_id=169664841 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.34855863, 0, -1.2438191, 0, 1.2917349, 0, 1.2438191, 0, 0.34855863, -60.040703, 8.5524845, 138.7455)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="ArbolGrande2" type="StaticBody3D" parent="SelvaHonda" unique_id=784949311 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.70468324, 0, 1.9776357, 0, 2.0994337, 0, -1.9776357, 0, -0.70468324, -19.526848, 5.558597, 144.48799)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande3" type="StaticBody3D" parent="SelvaHonda" unique_id=1940768838 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(2.0291202, 0, -0.26303914, 0, 2.0460982, 0, 0.26303914, 0, 2.0291202, -90.15903, 13.440262, 145.31073)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande4" type="StaticBody3D" parent="SelvaHonda" unique_id=2014591769 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.5696574, 0, -1.5707384, 0, 2.2205954, 0, 1.5707384, 0, -1.5696574, -5.9932556, 5.2860885, 112.58742)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="Pachira2" type="StaticBody3D" parent="SelvaHonda" unique_id=2011152701 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.778491, 0, -1.6804798, 0, 1.8520422, 0, 1.6804798, 0, -0.778491, -70.019905, 7.5837855, 97.033325)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="ArbolGrande5" type="StaticBody3D" parent="SelvaHonda" unique_id=1305183585 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.0725709, 0, 1.2533779, 0, 1.6496559, 0, -1.2533779, 0, 1.0725709, -6.3781013, 4.7203374, 146.06815)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande6" type="StaticBody3D" parent="SelvaHonda" unique_id=1538107292 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.23304966, 0, 1.4720694, 0, 1.4904028, 0, -1.4720694, 0, 0.23304966, -57.846397, 9.089057, 130.86711)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido3" type="StaticBody3D" parent="SelvaHonda" unique_id=1782428280 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-1.2270166, 0, 0.843385, 0, 1.488915, 0, -0.843385, 0, -1.2270166, -5.3538666, 5.108254, 119.947014)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="ArbolAncho" type="StaticBody3D" parent="SelvaHonda" unique_id=903127065 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-2.0958273, 0, 0.64474875, 0, 2.1927593, 0, -0.64474875, 0, -2.0958273, -31.699944, 4.914375, 162.76497)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande7" type="StaticBody3D" parent="SelvaHonda" unique_id=1864601409 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.6501341, 0, -0.21012, 0, 1.6634581, 0, 0.21012, 0, -1.6501341, -33.94319, 8.504664, 107.08777)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande8" type="StaticBody3D" parent="SelvaHonda" unique_id=246962612 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.0959284, 0, -1.9010527, 0, 1.9034715, 0, 1.9010527, 0, 0.0959284, -3.580906, 4.767706, 144.47316)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande9" type="StaticBody3D" parent="SelvaHonda" unique_id=614834771 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(2.1325529, 0, 0.7606706, 0, 2.2641559, 0, -0.7606706, 0, 2.1325529, -60.271446, 6.995301, 151.38472)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolAncho2" type="StaticBody3D" parent="SelvaHonda" unique_id=1116495170 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.7727194, 0, 0.33384025, 0, 1.8038801, 0, -0.33384025, 0, -1.7727194, -29.530025, 4.4884048, 165.7905)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande10" type="StaticBody3D" parent="SelvaHonda" unique_id=552320913 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.0925244, 0, 1.4136581, 0, 1.7866278, 0, -1.4136581, 0, -1.0925244, -22.934044, 3.6993053, 172.92435)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande11" type="StaticBody3D" parent="SelvaHonda" unique_id=1283237572 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.18197669, 0, 1.5824282, 0, 1.5928574, 0, -1.5824282, 0, -0.18197669, -11.109993, 4.7660036, 149.1788)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira3" type="StaticBody3D" parent="SelvaHonda" unique_id=1543868500 instance=ExtResource("6_22ras")]
+transform = Transform3D(-1.6596773, 0, -0.20416772, 0, 1.672188, 0, 0.20416772, 0, -1.6596773, -91.75447, 13.689745, 140.79968)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido4" type="StaticBody3D" parent="SelvaHonda" unique_id=2127861031 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.36241943, 0, 0.82875633, 0, 0.9045357, 0, -0.82875633, 0, 0.36241943, -53.24616, 10.932156, 118.05386)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho3" type="StaticBody3D" parent="SelvaHonda" unique_id=1360939651 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(0.21840997, 0, -1.98119, 0, 1.9931926, 0, 1.98119, 0, 0.21840997, -22.70693, 6.7528863, 98.87483)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolChico2" type="StaticBody3D" parent="SelvaHonda" unique_id=1949440562 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.9517051, 0, 0.8193656, 0, 1.2558274, 0, -0.8193656, 0, 0.9517051, -60.061203, 15.098805, 114.57122)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande12" type="StaticBody3D" parent="SelvaHonda" unique_id=1112195865 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.5780604, 0, 0.14179051, 0, 1.5844176, 0, -0.14179051, 0, 1.5780604, -25.019032, 8.022586, 115.19575)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolTorcido5" type="StaticBody3D" parent="SelvaHonda" unique_id=28482437 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.8637907, 0, 0.282778, 0, 0.9088992, 0, -0.282778, 0, 0.8637907, -33.219765, 7.818925, 129.3992)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande13" type="StaticBody3D" parent="SelvaHonda" unique_id=819514619 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.3970397, 0, -2.277492, 0, 2.3118415, 0, 2.277492, 0, 0.3970397, -33.26597, 7.2319646, 140.19887)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolAncho4" type="StaticBody3D" parent="SelvaHonda" unique_id=1243082013 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(0.1255037, 0, 1.6544373, 0, 1.6591908, 0, -1.6544373, 0, 0.1255037, -41.096603, 4.723317, 164.48466)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolAncho5" type="StaticBody3D" parent="SelvaHonda" unique_id=401922235 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-0.5095202, 0, -1.8170675, 0, 1.8871527, 0, 1.8170675, 0, -0.5095202, -87.036026, 12.287372, 132.72673)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande14" type="StaticBody3D" parent="SelvaHonda" unique_id=2011789034 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.23757572, 0, 1.5870245, 0, 1.6047083, 0, -1.5870245, 0, 0.23757572, -60.303596, 4.21973, 181.25266)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande15" type="StaticBody3D" parent="SelvaHonda" unique_id=1178055701 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.4951469, 0, -1.4407011, 0, 2.076315, 0, 1.4407011, 0, -1.4951469, -60.698997, 8.844207, 100.04426)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolAncho6" type="StaticBody3D" parent="SelvaHonda" unique_id=1345809329 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.3700224, 0, -0.6061957, 0, 1.4981437, 0, 0.6061957, 0, -1.3700224, -9.286144, 4.0051503, 161.04211)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolAncho7" type="StaticBody3D" parent="SelvaHonda" unique_id=785729747 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.0607826, 0, -0.8339356, 0, 1.3493363, 0, 0.8339356, 0, -1.0607826, -29.239948, 8.057557, 109.05313)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira4" type="StaticBody3D" parent="SelvaHonda" unique_id=356525266 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.5699606, 0, 0.65715635, 0, 1.7019491, 0, -0.65715635, 0, 1.5699606, -22.344818, 7.497098, 110.90443)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="ArbolChico3" type="StaticBody3D" parent="SelvaHonda" unique_id=1009979490 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.299445, 0, 0.9426986, 0, 0.98911476, 0, -0.9426986, 0, -0.299445, -31.641666, 8.020209, 127.7743)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico4" type="StaticBody3D" parent="SelvaHonda" unique_id=2087643670 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.74709785, 0, 0.60155326, 0, 0.95917755, 0, -0.60155326, 0, 0.74709785, -15.378868, 5.5461764, 144.09271)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira5" type="StaticBody3D" parent="SelvaHonda" unique_id=360875070 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.5741789, 0, -0.72470456, 0, 1.7329847, 0, 0.72470456, 0, 1.5741789, -28.622356, 7.2245016, 138.74004)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="ArbolChico5" type="StaticBody3D" parent="SelvaHonda" unique_id=1454835713 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-1.0955815, 0, 0.69003886, 0, 1.294779, 0, -0.69003886, 0, -1.0955815, -24.58612, 4.983566, 159.34952)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="Pachira6" type="StaticBody3D" parent="SelvaHonda" unique_id=1010323881 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.33430275, 0, 1.2832146, 0, 1.326046, 0, -1.2832146, 0, -0.33430275, -12.916077, 4.640734, 156.43892)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira7" type="StaticBody3D" parent="SelvaHonda" unique_id=1508344554 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.8140763, 0, 0.23025073, 0, 1.8286302, 0, -0.23025073, 0, 1.8140763, -56.419098, 3.9507513, 180.51117)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="ArbolGrande16" type="StaticBody3D" parent="SelvaHonda" unique_id=426771535 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.2323344, 0, -0.94876796, 0, 1.555252, 0, 0.94876796, 0, -1.2323344, -65.37857, 7.8605237, 98.51598)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande17" type="StaticBody3D" parent="SelvaHonda" unique_id=10278652 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.55681795, 0, 1.9036739, 0, 1.9834365, 0, -1.9036739, 0, 0.55681795, -21.588121, 7.3217187, 119.84536)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande18" type="StaticBody3D" parent="SelvaHonda" unique_id=622392866 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.4152408, 0, 0.96612495, 0, 1.7135646, 0, -0.96612495, 0, 1.4152408, -28.261925, 6.689082, 143.56824)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolAncho8" type="StaticBody3D" parent="SelvaHonda" unique_id=486515289 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.6753165, 0, 0.6350226, 0, 1.7916303, 0, -0.6350226, 0, -1.6753165, -69.61867, 7.058945, 156.05539)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="Pachira8" type="StaticBody3D" parent="SelvaHonda" unique_id=1870340710 instance=ExtResource("6_22ras")]
+transform = Transform3D(-1.5330334, 0, -0.8545497, 0, 1.75512, 0, 0.8545497, 0, -1.5330334, -84.795494, 10.901457, 148.18593)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="ArbolChico6" type="StaticBody3D" parent="SelvaHonda" unique_id=80820319 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.35570797, 0, -1.2858175, 0, 1.334112, 0, 1.2858175, 0, 0.35570797, -34.672424, 7.4839187, 131.56776)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="ArbolGrande19" type="StaticBody3D" parent="SelvaHonda" unique_id=130279143 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.9249591, 0, 1.1257043, 0, 2.2299502, 0, -1.1257043, 0, 1.9249591, -47.24702, 13.298878, 105.0836)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande20" type="StaticBody3D" parent="SelvaHonda" unique_id=390830453 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.38195, 0, 1.444522, 0, 1.9991072, 0, -1.444522, 0, 1.38195, -20.247252, 5.256655, 150.9908)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolAncho9" type="StaticBody3D" parent="SelvaHonda" unique_id=114508725 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.6154708, 0, -0.6041266, 0, 1.7247361, 0, 0.6041266, 0, 1.6154708, -70.43209, 14.495396, 120.61239)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande21" type="StaticBody3D" parent="SelvaHonda" unique_id=1996056548 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.5267854, 0, -0.6389163, 0, 1.6550794, 0, 0.6389163, 0, -1.5267854, -60.209213, 6.8560505, 156.6918)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolAncho10" type="StaticBody3D" parent="SelvaHonda" unique_id=1866227697 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.4002136, 0, -1.2372162, 0, 1.8685026, 0, 1.2372162, 0, 1.4002136, -30.789852, 8.457982, 103.238396)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolAncho11" type="StaticBody3D" parent="SelvaHonda" unique_id=648666093 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.4213474, 0, 1.2639416, 0, 1.9020455, 0, -1.2639416, 0, 1.4213474, -57.249, 9.335493, 128.34329)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="Pachira9" type="StaticBody3D" parent="SelvaHonda" unique_id=967393084 instance=ExtResource("6_22ras")]
+transform = Transform3D(-1.3022853, 0, -0.00026154562, 0, 1.3022853, 0, 0.00026154562, 0, -1.3022853, -78.06766, 8.4198, 151.46535)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido6" type="StaticBody3D" parent="SelvaHonda" unique_id=308985764 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.09405942, 0, -0.926709, 0, 0.9314702, 0, 0.926709, 0, -0.09405942, -88.01676, 11.187539, 122.12536)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira10" type="StaticBody3D" parent="SelvaHonda" unique_id=1585449327 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.34966192, 0, -1.9670397, 0, 1.997876, 0, 1.9670397, 0, -0.34966192, -12.546547, 5.597996, 130.18243)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolGrande22" type="StaticBody3D" parent="SelvaHonda" unique_id=1378691970 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.9543943, 0, -0.9521691, 0, 2.1740017, 0, 0.9521691, 0, -1.9543943, -31.069855, 8.11634, 125.23751)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolChico7" type="StaticBody3D" parent="SelvaHonda" unique_id=1241839190 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-1.0280651, 0, -0.19920072, 0, 1.0471861, 0, 0.19920072, 0, -1.0280651, -58.190895, 5.7673273, 166.60562)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico8" type="StaticBody3D" parent="SelvaHonda" unique_id=347097882 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(0.4079344, 0, -0.884332, 0, 0.9738858, 0, 0.884332, 0, 0.4079344, -17.49552, 4.604017, 159.87367)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande23" type="StaticBody3D" parent="SelvaHonda" unique_id=1007269953 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.8539077, 0, -1.3971709, 0, 1.6374507, 0, 1.3971709, 0, -0.8539077, -30.043886, 5.9739475, 150.7071)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande24" type="StaticBody3D" parent="SelvaHonda" unique_id=252846942 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.47865906, 0, 1.4231015, 0, 1.5014435, 0, -1.4231015, 0, 0.47865906, -76.053986, 11.289907, 113.113625)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Pachira11" type="StaticBody3D" parent="SelvaHonda" unique_id=721469265 instance=ExtResource("6_22ras")]
+transform = Transform3D(-1.5560662, 0, -0.38818306, 0, 1.6037543, 0, 0.38818306, 0, -1.5560662, -44.551468, 7.7453933, 130.14854)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolChico9" type="StaticBody3D" parent="SelvaHonda" unique_id=1532737916 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-0.27559763, 0, -1.4114273, 0, 1.4380825, 0, 1.4114273, 0, -0.27559763, -67.82228, 8.55041, 139.2053)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="ArbolTorcido7" type="StaticBody3D" parent="SelvaHonda" unique_id=268981711 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-1.2447826, 0, 0.584041, 0, 1.3749864, 0, -0.584041, 0, -1.2447826, -12.576984, 4.7816763, 151.81381)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="Pachira12" type="StaticBody3D" parent="SelvaHonda" unique_id=1867999354 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.1982113, 0, 0.082284875, 0, 1.2010334, 0, -0.082284875, 0, 1.1982113, -66.51789, 15.108941, 119.868454)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolGrande25" type="StaticBody3D" parent="SelvaHonda" unique_id=1832381815 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.5787847, 0, 1.752441, 0, 1.8455464, 0, -1.752441, 0, -0.5787847, -56.176952, 13.414978, 107.55905)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="Pachira13" type="StaticBody3D" parent="SelvaHonda" unique_id=729889891 instance=ExtResource("6_22ras")]
+transform = Transform3D(0.9896605, 0, -0.8864201, 0, 1.3285964, 0, 0.8864201, 0, 0.9896605, -40.905697, 3.8231452, 177.10822)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido8" type="StaticBody3D" parent="SelvaHonda" unique_id=1303272553 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.123402536, 0, 0.9215326, 0, 0.9297583, 0, -0.9215326, 0, -0.123402536, -11.732971, 6.0590434, 114.52585)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="Pachira14" type="StaticBody3D" parent="SelvaHonda" unique_id=912885225 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.0685164, 0, 0.7600868, 0, 1.3112814, 0, -0.7600868, 0, 1.0685164, -87.63684, 11.371524, 116.863464)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido9" type="StaticBody3D" parent="SelvaHonda" unique_id=14658926 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-0.9422888, 0, -0.6422767, 0, 1.1403629, 0, 0.6422767, 0, -0.9422888, -18.916864, 7.2507343, 112.053925)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolTorcido10" type="StaticBody3D" parent="SelvaHonda" unique_id=2118010582 instance=ExtResource("4_cuvge")]
+transform = Transform3D(0.48273972, 0, 1.228657, 0, 1.3200893, 0, -1.228657, 0, 0.48273972, -23.486048, 5.1807876, 157.25764)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="ArbolGrande26" type="StaticBody3D" parent="SelvaHonda" unique_id=866212227 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(0.4864879, 0, -1.3174075, 0, 1.4043621, 0, 1.3174075, 0, 0.4864879, -61.941902, 7.7288046, 94.17499)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolGrande27" type="StaticBody3D" parent="SelvaHonda" unique_id=434244716 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.1679981, 0, -1.9969522, 0, 2.3134472, 0, 1.9969522, 0, 1.1679981, -57.89261, 7.958355, 92.978424)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="Pachira15" type="StaticBody3D" parent="SelvaHonda" unique_id=2023061509 instance=ExtResource("6_22ras")]
+transform = Transform3D(1.7414038, 0, 0.16573474, 0, 1.7492728, 0, -0.16573474, 0, 1.7414038, -14.382351, 5.5472994, 135.14311)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="ArbolAncho12" type="StaticBody3D" parent="SelvaHonda" unique_id=833197078 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.3230646, 0, 1.0411388, 0, 1.6835884, 0, -1.0411388, 0, 1.3230646, -39.84723, 4.51574, 168.86148)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande28" type="StaticBody3D" parent="SelvaHonda" unique_id=1375882210 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-2.1217809, 0, 0.65858227, 0, 2.22164, 0, -0.65858227, 0, -2.1217809, -31.959967, 8.203827, 122.50171)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolAncho13" type="StaticBody3D" parent="SelvaHonda" unique_id=1109949915 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-0.99982804, 0, 1.4237658, 0, 1.73976, 0, -1.4237658, 0, -0.99982804, -39.018654, 6.5095572, 151.34511)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande29" type="StaticBody3D" parent="SelvaHonda" unique_id=434563157 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(1.5466287, 0, 0.24078482, 0, 1.5652596, 0, -0.24078482, 0, 1.5466287, -27.002811, 5.670032, 153.25642)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="ArbolChico10" type="StaticBody3D" parent="SelvaHonda" unique_id=1890754745 instance=ExtResource("1_k0a1p")]
+transform = Transform3D(-1.1887949, 0, -0.54387707, 0, 1.3073008, 0, 0.54387707, 0, -1.1887949, -28.113417, 8.125652, 111.45223)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="ArbolTorcido11" type="StaticBody3D" parent="SelvaHonda" unique_id=1870974975 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-1.4527137, 0, 0.31771868, 0, 1.4870515, 0, -0.31771868, 0, -1.4527137, -39.536964, 5.353473, 160.5384)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="Pachira16" type="StaticBody3D" parent="SelvaHonda" unique_id=869845583 instance=ExtResource("6_22ras")]
+transform = Transform3D(-0.33477423, 0, 1.2059244, 0, 1.25153, 0, -1.2059244, 0, -0.33477423, -44.884594, 3.9076433, 179.47601)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="ArbolAncho14" type="StaticBody3D" parent="SelvaHonda" unique_id=479219006 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(-1.8853527, 0, -0.021221206, 0, 1.8854722, 0, 0.021221206, 0, -1.8853527, -91.33203, 11.656214, 128.84727)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande30" type="StaticBody3D" parent="SelvaHonda" unique_id=433614028 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-0.932497, 0, -1.8119814, 0, 2.0378487, 0, 1.8119814, 0, -0.932497, -22.132368, 7.2560487, 128.76468)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolGrande31" type="StaticBody3D" parent="SelvaHonda" unique_id=1416790384 instance=ExtResource("3_wqvj2")]
+transform = Transform3D(-1.3239741, 0, -0.91154516, 0, 1.6074271, 0, 0.91154516, 0, -1.3239741, -25.579845, 7.408465, 131.15886)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 5
+madera = 5
+nombre = "árbol"
+
+[node name="ArbolTorcido12" type="StaticBody3D" parent="SelvaHonda" unique_id=1970074211 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-1.2702684, 0, -0.3288415, 0, 1.3121427, 0, 0.3288415, 0, -1.2702684, -76.020836, 15.577757, 129.40079)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+nombre = "árbol"
+
+[node name="ArbolTorcido13" type="StaticBody3D" parent="SelvaHonda" unique_id=1429222436 instance=ExtResource("4_cuvge")]
+transform = Transform3D(-1.2898467, 0, -0.7928552, 0, 1.5140423, 0, 0.7928552, 0, -1.2898467, -21.998352, 7.6649795, 115.77295)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 4
+nombre = "árbol"
+
+[node name="ArbolAncho15" type="StaticBody3D" parent="SelvaHonda" unique_id=1895440443 instance=ExtResource("5_a1j5p")]
+transform = Transform3D(1.2774038, 0, 1.3426994, 0, 1.853268, 0, -1.3426994, 0, 1.2774038, -15.490538, 6.681322, 108.87516)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_h4i5r")
+golpes_para_caer = 6
+madera = 5
+nombre = "árbol"
+
+[node name="TroncoCaido" type="StaticBody3D" parent="SelvaHonda" unique_id=725576314 instance=ExtResource("7_tjl3f")]
+transform = Transform3D(-0.2325524, 0.023928015, 0.52447325, 0.05877264, 0.57120144, 0, -0.5217188, 0.053681217, -0.23378016, -41.394028, 8.169022, 122.86458)
+collision_mask = 0
+
+[node name="TroncoCaido2" type="StaticBody3D" parent="SelvaHonda" unique_id=1231935879 instance=ExtResource("7_tjl3f")]
+transform = Transform3D(-0.32089588, 0.026967525, -0.36258423, 0.040610522, 0.48323858, 0, 0.3613106, -0.03036391, -0.32202703, -73.89669, 7.4108305, 161.85703)
+collision_mask = 0
+
+[node name="TroncoCaido3" type="StaticBody3D" parent="SelvaHonda" unique_id=2133232151 instance=ExtResource("7_tjl3f")]
+transform = Transform3D(-0.07543269, -0.042989302, 0.5637104, -0.2824064, 0.4955343, 0, -0.48975924, -0.2791152, -0.08682264, -49.42173, 12.8232155, 102.54165)
+collision_mask = 0
+
+[node name="TroncoCaido4" type="StaticBody3D" parent="SelvaHonda" unique_id=961588554 instance=ExtResource("7_tjl3f")]
+transform = Transform3D(-0.11372369, 0.006283013, 0.508203, 0.02872992, 0.5200168, 0, -0.5074292, 0.028034478, -0.113897115, -51.473232, 6.883636, 154.80002)
+collision_mask = 0
+
+[node name="TroncoCaido5" type="StaticBody3D" parent="SelvaHonda" unique_id=1910648115 instance=ExtResource("7_tjl3f")]
+transform = Transform3D(0.3908453, -0.12946118, -0.56076986, 0.21874788, 0.6604032, 0, 0.5323273, -0.17632481, 0.41172838, -74.92029, 10.007357, 109.29654)
+collision_mask = 0
+
+[node name="TroncoCaido6" type="StaticBody3D" parent="SelvaHonda" unique_id=383516650 instance=ExtResource("7_tjl3f")]
+transform = Transform3D(0.3512896, -0.18505079, -0.52123487, 0.30538246, 0.5797202, 0, 0.4611628, -0.24292931, 0.39704934, -58.01477, 12.189892, 104.947)
+collision_mask = 0
+
+[node name="TroncoCaido7" type="StaticBody3D" parent="SelvaHonda" unique_id=47259870 instance=ExtResource("7_tjl3f")]
+transform = Transform3D(-0.026384989, -0.00043941487, -0.6517429, -0.0108614955, 0.65218645, 0, 0.6516525, 0.010852603, -0.026388647, -17.18205, 5.687205, 139.32565)
+collision_mask = 0
+
+[node name="Niebla" type="FogVolume" parent="SelvaHonda" unique_id=1615426457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -46, 11.704868, 136.25)
+size = Vector3(110, 16, 110)
+shape = 0
+material = SubResource("FogMaterial_ivy4v")

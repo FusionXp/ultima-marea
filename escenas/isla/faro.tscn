@@ -1,0 +1,49 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/faro.tscn" id="1_t4wir"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/faro_lente.tscn" id="2_5q0or"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/faro_lampara.tscn" id="3_oxs51"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/letrero.tscn" id="4_6rsl7"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/roca_musgo_3.tscn" id="5_o32d3"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/roca_musgo_2.tscn" id="6_4ubfb"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/roca_musgo_1.tscn" id="7_y5hm8"]
+
+[node name="Faro" type="Node3D" unique_id=1696951924]
+
+[node name="Torre" type="Node3D" parent="." unique_id=181689279]
+transform = Transform3D(0.92124957, 0, -0.38897204, 0, 1, 0, 0.38897204, 0, 0.92124957, 47.5, 33.167675, -112.5)
+
+[node name="Faro" type="StaticBody3D" parent="Torre" unique_id=1543793905 instance=ExtResource("1_t4wir")]
+collision_mask = 0
+
+[node name="FaroLente" type="Node3D" parent="Torre" unique_id=385464671 instance=ExtResource("2_5q0or")]
+
+[node name="FaroLampara" type="Node3D" parent="Torre" unique_id=1679540198 instance=ExtResource("3_oxs51")]
+
+[node name="Letrero" type="StaticBody3D" parent="." unique_id=1446837227 instance=ExtResource("4_6rsl7")]
+transform = Transform3D(0.9604204, -0.038437314, -0.27589, 0.039989334, 0.9992001, 0, 0.27566934, -0.011032658, 0.9611892, 46.302376, 33.252617, -103.23633)
+collision_mask = 0
+
+[node name="RocaMusgo3" type="StaticBody3D" parent="." unique_id=81353255 instance=ExtResource("5_o32d3")]
+transform = Transform3D(-0.72443223, 0, 0.14068954, 0, 0.7379672, 0, -0.14068954, 0, -0.72443223, 45.93315, 33.48732, -107.037964)
+collision_mask = 0
+
+[node name="RocaMusgo2" type="StaticBody3D" parent="." unique_id=791548570 instance=ExtResource("6_4ubfb")]
+transform = Transform3D(-0.7150031, 0, -0.75343454, 0, 1.0386977, 0, 0.75343454, 0, -0.7150031, 54.127285, 32.474995, -113.795876)
+collision_mask = 0
+
+[node name="RocaMusgo1" type="StaticBody3D" parent="." unique_id=1149765988 instance=ExtResource("7_y5hm8")]
+transform = Transform3D(-0.22968903, 0, 0.4867123, 0, 0.5381876, 0, -0.4867123, 0, -0.22968903, 54.167183, 32.632786, -114.461815)
+collision_mask = 0
+
+[node name="RocaMusgo4" type="StaticBody3D" parent="." unique_id=1221795494 instance=ExtResource("6_4ubfb")]
+transform = Transform3D(0.43042937, 0, 0.39832374, 0, 0.58645654, 0, -0.39832374, 0, 0.43042937, 55.324047, 32.427, -112.19998)
+collision_mask = 0
+
+[node name="RocaMusgo5" type="StaticBody3D" parent="." unique_id=1432126223 instance=ExtResource("6_4ubfb")]
+transform = Transform3D(-0.6015414, 0, -0.32066044, 0, 0.68167084, 0, 0.32066044, 0, -0.6015414, 53.046104, 32.652718, -117.0106)
+collision_mask = 0
+
+[node name="RocaMusgo6" type="StaticBody3D" parent="." unique_id=1763286264 instance=ExtResource("7_y5hm8")]
+transform = Transform3D(0.8623462, 0, 0.2011954, 0, 0.8855058, 0, -0.2011954, 0, 0.8623462, 53.779488, 32.55052, -112.60852)
+collision_mask = 0

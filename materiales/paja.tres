@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://materiales/paja.gdshader" id="1_owk64"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_owk64")
+shader_parameter/clara = null
+shader_parameter/oscura = null

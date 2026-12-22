@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://modelos/isla/salvavidas.res" id="1_fftep"]
+
+[node name="Salvavidas" type="Node3D" unique_id=502795229]
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=1879198912]
+visibility_range_end = 90.0
+mesh = ExtResource("1_fftep")

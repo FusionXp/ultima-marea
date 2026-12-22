@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/arbol.gd" id="1_odqsq"]
+[ext_resource type="ArrayMesh" path="res://modelos/arboles/arbol_chico_tronco.res" id="2_kdx7m"]
+[ext_resource type="ArrayMesh" path="res://modelos/arboles/arbol_chico_copa.res" id="3_iu5fx"]
+[ext_resource type="ArrayMesh" path="res://modelos/arboles/arbol_chico_copalejos.res" id="4_oo8sf"]
+[ext_resource type="QuadMesh" path="res://modelos/arboles/arbol_chico_silueta.res" id="5_870qk"]
+[ext_resource type="Shape3D" path="res://modelos/arboles/arbol_chico_choque.res" id="6_r61qw"]
+
+[node name="ArbolChico" type="StaticBody3D" unique_id=169453833]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_odqsq")
+nombre = "árbol"
+
+[node name="Modelo" type="Node3D" parent="." unique_id=716071144]
+
+[node name="Tronco" type="MeshInstance3D" parent="Modelo" unique_id=933695996]
+visibility_range_end = 70.0
+mesh = ExtResource("2_kdx7m")
+
+[node name="Copa" type="MeshInstance3D" parent="Modelo" unique_id=1802348499]
+visibility_range_end = 38.0
+mesh = ExtResource("3_iu5fx")
+
+[node name="CopaLejos" type="MeshInstance3D" parent="Modelo" unique_id=1250753587]
+visibility_range_begin = 38.0
+visibility_range_end = 70.0
+mesh = ExtResource("4_oo8sf")
+
+[node name="Silueta" type="MeshInstance3D" parent="Modelo" unique_id=101460650]
+cast_shadow = 0
+visibility_range_begin = 70.0
+mesh = ExtResource("5_870qk")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=774820980]
+shape = ExtResource("6_r61qw")

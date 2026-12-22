@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://materiales/hojas.gdshader" id="1_os8w1"]
+[ext_resource type="Texture2D" path="res://texturas/isla/pachira_aquatica_01_leaves_color.png" id="2_6ks8o"]
+[ext_resource type="Texture2D" path="res://texturas/isla/pachira_aquatica_01_leaves_normal.jpg" id="3_2mywq"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_os8w1")
+shader_parameter/dibujo = ExtResource("2_6ks8o")
+shader_parameter/relieve = ExtResource("3_2mywq")
+shader_parameter/tinte = Color(0.78, 1, 0.62, 1)
+shader_parameter/fuerza_relieve = 0.6
+shader_parameter/corte = 0.4
+shader_parameter/viento = 0.02
+shader_parameter/desaparece = 0.0
+shader_parameter/hacia_arriba = 0.0

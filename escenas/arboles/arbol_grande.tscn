@@ -1,0 +1,39 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/arbol.gd" id="1_aey8n"]
+[ext_resource type="ArrayMesh" path="res://modelos/arboles/arbol_grande_tronco.res" id="2_84ajl"]
+[ext_resource type="ArrayMesh" path="res://modelos/arboles/arbol_grande_copa.res" id="3_2objo"]
+[ext_resource type="ArrayMesh" path="res://modelos/arboles/arbol_grande_copalejos.res" id="4_sxb52"]
+[ext_resource type="QuadMesh" path="res://modelos/arboles/arbol_grande_silueta.res" id="5_45o70"]
+[ext_resource type="Shape3D" path="res://modelos/arboles/arbol_grande_choque.res" id="6_7eus2"]
+
+[node name="ArbolGrande" type="StaticBody3D" unique_id=1628577660]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_aey8n")
+golpes_para_caer = 5
+madera = 4
+nombre = "árbol"
+
+[node name="Modelo" type="Node3D" parent="." unique_id=241721487]
+
+[node name="Tronco" type="MeshInstance3D" parent="Modelo" unique_id=830847821]
+visibility_range_end = 70.0
+mesh = ExtResource("2_84ajl")
+
+[node name="Copa" type="MeshInstance3D" parent="Modelo" unique_id=423429531]
+visibility_range_end = 38.0
+mesh = ExtResource("3_2objo")
+
+[node name="CopaLejos" type="MeshInstance3D" parent="Modelo" unique_id=552124945]
+visibility_range_begin = 38.0
+visibility_range_end = 70.0
+mesh = ExtResource("4_sxb52")
+
+[node name="Silueta" type="MeshInstance3D" parent="Modelo" unique_id=936042784]
+cast_shadow = 0
+visibility_range_begin = 70.0
+mesh = ExtResource("5_45o70")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=827885870]
+shape = ExtResource("6_7eus2")

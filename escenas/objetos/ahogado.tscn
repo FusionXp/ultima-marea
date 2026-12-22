@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materiales/ahogado.tres" id="1_2nfv2"]
+[ext_resource type="Script" path="res://scripts/ahogado.gd" id="2_s2grd"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_7nxi2"]
+size = Vector2(1.2, 2)
+center_offset = Vector3(0, 1, 0)
+
+[node name="Ahogado" type="MeshInstance3D" unique_id=931353702]
+material_override = ExtResource("1_2nfv2")
+cast_shadow = 0
+extra_cull_margin = 1.0
+mesh = SubResource("QuadMesh_7nxi2")
+script = ExtResource("2_s2grd")

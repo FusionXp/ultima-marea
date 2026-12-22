@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/island_tree_02_color.jpg" id="1_5kqco"]
+[ext_resource type="Texture2D" path="res://texturas/isla/island_tree_02_normal.jpg" id="2_jgucf"]
+[ext_resource type="Texture2D" path="res://texturas/isla/island_tree_02_orm.jpg" id="3_1anmh"]
+
+[resource]
+resource_name = "arbol_ancho_tronco"
+albedo_texture = ExtResource("1_5kqco")
+orm_texture = ExtResource("3_1anmh")
+normal_enabled = true
+normal_texture = ExtResource("2_jgucf")

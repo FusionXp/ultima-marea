@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/letrero_alcyone.png" id="1_5usf1"]
+
+[resource]
+resource_name = "Letrero"
+albedo_texture = ExtResource("1_5usf1")
+roughness = 0.9

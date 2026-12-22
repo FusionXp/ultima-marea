@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://materiales/manta.gdshader" id="1_ik153"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_ik153")
+shader_parameter/fondo = null
+shader_parameter/raya = null

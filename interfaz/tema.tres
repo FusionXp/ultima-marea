@@ -1,0 +1,142 @@
+[gd_resource type="Theme" load_steps=16 format=3]
+
+[ext_resource type="FontFile" path="res://interfaz/BarlowSemiCondensed-SemiBold.ttf" id="1"]
+[ext_resource type="FontFile" path="res://interfaz/Kalam-Regular.ttf" id="2"]
+
+[sub_resource type="StyleBoxFlat" id="boton"]
+content_margin_left = 22.0
+content_margin_top = 10.0
+content_margin_right = 22.0
+content_margin_bottom = 10.0
+bg_color = Color(0.13, 0.27, 0.31, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="encima"]
+content_margin_left = 22.0
+content_margin_top = 10.0
+content_margin_right = 22.0
+content_margin_bottom = 10.0
+bg_color = Color(0.2, 0.4, 0.45, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="apagado"]
+content_margin_left = 22.0
+content_margin_top = 10.0
+content_margin_right = 22.0
+content_margin_bottom = 10.0
+bg_color = Color(0.3, 0.25, 0.18, 0.25)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="foco"]
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.85, 0.62, 0.3, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxEmpty" id="nada"]
+content_margin_left = 18.0
+content_margin_top = 5.0
+content_margin_right = 18.0
+content_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxFlat" id="menu"]
+content_margin_left = 18.0
+content_margin_top = 5.0
+content_margin_right = 18.0
+content_margin_bottom = 5.0
+bg_color = Color(0.55, 0.8, 0.82, 0.16)
+border_width_left = 4
+border_color = Color(0.93, 0.75, 0.42, 1)
+
+[sub_resource type="StyleBoxFlat" id="riel"]
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.3, 0.25, 0.18, 0.35)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="riel_lleno"]
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.13, 0.33, 0.38, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[resource]
+default_font = ExtResource("1")
+default_font_size = 26
+Aviso/base_type = &"Label"
+Aviso/colors/font_color = Color(0.96, 0.93, 0.85, 1)
+Aviso/colors/font_shadow_color = Color(0, 0, 0, 0.7)
+Aviso/constants/shadow_offset_x = 1
+Aviso/constants/shadow_offset_y = 2
+Aviso/font_sizes/font_size = 26
+Button/colors/font_color = Color(0.96, 0.93, 0.85, 1)
+Button/colors/font_disabled_color = Color(0.24, 0.19, 0.13, 0.75)
+Button/styles/disabled = SubResource("apagado")
+Button/styles/focus = SubResource("foco")
+Button/styles/hover = SubResource("encima")
+Button/styles/normal = SubResource("boton")
+Button/styles/pressed = SubResource("boton")
+Tinta/base_type = &"Label"
+Tinta/colors/font_color = Color(0.2, 0.15, 0.1, 1)
+Tinta/font_sizes/font_size = 24
+Titulo/base_type = &"Label"
+Titulo/colors/font_color = Color(0.2, 0.15, 0.1, 1)
+Titulo/font_sizes/font_size = 46
+Titulo/fonts/font = ExtResource("2")
+BotonMenu/base_type = &"Button"
+BotonMenu/colors/font_color = Color(0.88, 0.92, 0.9, 1)
+BotonMenu/colors/font_focus_color = Color(1, 0.95, 0.85, 1)
+BotonMenu/colors/font_hover_color = Color(1, 0.95, 0.85, 1)
+BotonMenu/font_sizes/font_size = 36
+BotonMenu/styles/focus = SubResource("menu")
+BotonMenu/styles/hover = SubResource("menu")
+BotonMenu/styles/normal = SubResource("nada")
+BotonMenu/styles/pressed = SubResource("menu")
+FraseClara/base_type = &"Label"
+FraseClara/colors/font_color = Color(0.86, 0.91, 0.92, 0.95)
+FraseClara/font_sizes/font_size = 30
+FraseClara/fonts/font = ExtResource("2")
+HSlider/styles/grabber_area = SubResource("riel_lleno")
+HSlider/styles/grabber_area_highlight = SubResource("riel_lleno")
+HSlider/styles/slider = SubResource("riel")
+Manuscrito/base_type = &"RichTextLabel"
+Manuscrito/colors/default_color = Color(0.2, 0.15, 0.1, 1)
+Manuscrito/font_sizes/bold_font_size = 31
+Manuscrito/font_sizes/italics_font_size = 31
+Manuscrito/font_sizes/normal_font_size = 31
+Manuscrito/fonts/bold_font = ExtResource("2")
+Manuscrito/fonts/italics_font = ExtResource("2")
+Manuscrito/fonts/normal_font = ExtResource("2")
+RichTextLabel/font_sizes/bold_font_size = 28
+RichTextLabel/font_sizes/normal_font_size = 28
+RichTextLabel/fonts/bold_font = ExtResource("1")
+RichTextLabel/fonts/italics_font = ExtResource("1")
+RichTextLabel/fonts/normal_font = ExtResource("1")
+TituloClaro/base_type = &"Label"
+TituloClaro/colors/font_color = Color(1, 0.96, 0.88, 1)
+TituloClaro/colors/font_shadow_color = Color(0, 0, 0, 0.55)
+TituloClaro/constants/shadow_offset_x = 2
+TituloClaro/constants/shadow_offset_y = 4
+TituloClaro/font_sizes/font_size = 100
+TituloClaro/fonts/font = ExtResource("2")

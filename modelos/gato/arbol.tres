@@ -1,0 +1,98 @@
+[gd_resource type="AnimationNodeBlendTree" format=3]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_wb7on"]
+animation = &"acariciado"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_fnv8t"]
+animation = &"atacar"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_x1eu1"]
+animation = &"lamer"
+
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_rxy0d"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_xt7uv"]
+animation = &"nervioso"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_q3dhq"]
+animation = &"caminar"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ia3ot"]
+animation = &"trote"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_3pjx3"]
+animation = &"correr"
+
+[sub_resource type="AnimationNodeBlendSpace1D" id="AnimationNodeBlendSpace1D_jc314"]
+min_space = 0.0
+max_space = 3.0
+sync_mode = 1
+blend_point_0/node = SubResource("AnimationNodeAnimation_q3dhq")
+blend_point_0/pos = 1.0
+blend_point_0/name = &"caminar"
+blend_point_1/node = SubResource("AnimationNodeAnimation_ia3ot")
+blend_point_1/pos = 2.0
+blend_point_1/name = &"trote"
+blend_point_2/node = SubResource("AnimationNodeAnimation_3pjx3")
+blend_point_2/pos = 3.0
+blend_point_2/name = &"correr"
+
+[sub_resource type="AnimationNodeTransition" id="AnimationNodeTransition_qg02t"]
+xfade_time = 0.4
+input_0/name = "andar"
+input_0/auto_advance = false
+input_0/break_loop_at_end = false
+input_0/reset = true
+input_1/name = "sentado"
+input_1/auto_advance = false
+input_1/break_loop_at_end = false
+input_1/reset = true
+input_2/name = "lamer"
+input_2/auto_advance = false
+input_2/break_loop_at_end = false
+input_2/reset = true
+input_3/name = "nervioso"
+input_3/auto_advance = false
+input_3/break_loop_at_end = false
+input_3/reset = true
+input_4/name = "acariciado"
+input_4/auto_advance = false
+input_4/break_loop_at_end = false
+input_4/reset = true
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ci8rm"]
+animation = &"quieto"
+
+[sub_resource type="AnimationNodeTimeScale" id="AnimationNodeTimeScale_kglkk"]
+
+[sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_41ajq"]
+fadein_time = 0.12
+fadeout_time = 0.2
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_4hvpr"]
+animation = &"sentado"
+
+[resource]
+nodes/pasos/node = SubResource("AnimationNodeBlendSpace1D_jc314")
+nodes/pasos/position = Vector2(0, 0)
+nodes/ritmo/node = SubResource("AnimationNodeTimeScale_kglkk")
+nodes/ritmo/position = Vector2(0, 0)
+nodes/quieto/node = SubResource("AnimationNodeAnimation_ci8rm")
+nodes/quieto/position = Vector2(0, 0)
+nodes/mueve/node = SubResource("AnimationNodeBlend2_rxy0d")
+nodes/mueve/position = Vector2(0, 0)
+nodes/pose/node = SubResource("AnimationNodeTransition_qg02t")
+nodes/pose/position = Vector2(0, 0)
+nodes/sentado/node = SubResource("AnimationNodeAnimation_4hvpr")
+nodes/sentado/position = Vector2(0, 0)
+nodes/lamer/node = SubResource("AnimationNodeAnimation_x1eu1")
+nodes/lamer/position = Vector2(0, 0)
+nodes/nervioso/node = SubResource("AnimationNodeAnimation_xt7uv")
+nodes/nervioso/position = Vector2(0, 0)
+nodes/acariciado/node = SubResource("AnimationNodeAnimation_wb7on")
+nodes/acariciado/position = Vector2(0, 0)
+nodes/salto/node = SubResource("AnimationNodeOneShot_41ajq")
+nodes/salto/position = Vector2(0, 0)
+nodes/atacar/node = SubResource("AnimationNodeAnimation_fnv8t")
+nodes/atacar/position = Vector2(0, 0)
+node_connections = [&"output", 0, &"salto", &"ritmo", 0, &"pasos", &"mueve", 0, &"quieto", &"mueve", 1, &"ritmo", &"pose", 0, &"mueve", &"pose", 1, &"sentado", &"pose", 2, &"lamer", &"pose", 3, &"nervioso", &"pose", 4, &"acariciado", &"salto", 0, &"pose", &"salto", 1, &"atacar"]

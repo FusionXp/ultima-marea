@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/hierba_color.png" id="1_6sa5s"]
+[ext_resource type="Shader" path="res://materiales/hojas.gdshader" id="1_y6vub"]
+[ext_resource type="Texture2D" path="res://texturas/hierba_normal.jpg" id="2_rgkmm"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_y6vub")
+shader_parameter/dibujo = ExtResource("1_6sa5s")
+shader_parameter/relieve = ExtResource("2_rgkmm")
+shader_parameter/tinte = Color(1, 1.25, 0.75, 1)
+shader_parameter/fuerza_relieve = 0.6
+shader_parameter/corte = 0.4
+shader_parameter/viento = 0.2
+shader_parameter/desaparece = 52.0
+shader_parameter/hacia_arriba = 0.8

@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/arbol_chico_ramas_color.jpg" id="1_xviky"]
+
+[resource]
+resource_name = "arbol_chico_ramas"
+albedo_texture = ExtResource("1_xviky")
+roughness = 0.85

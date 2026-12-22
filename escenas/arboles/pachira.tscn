@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/arbol.gd" id="1_f1in5"]
+[ext_resource type="ArrayMesh" path="res://modelos/arboles/pachira_tronco.res" id="2_rcc4k"]
+[ext_resource type="ArrayMesh" path="res://modelos/arboles/pachira_copa.res" id="3_23wdg"]
+[ext_resource type="ArrayMesh" path="res://modelos/arboles/pachira_copalejos.res" id="4_u63pr"]
+[ext_resource type="QuadMesh" path="res://modelos/arboles/pachira_silueta.res" id="5_bj56s"]
+[ext_resource type="Shape3D" path="res://modelos/arboles/pachira_choque.res" id="6_t048j"]
+
+[node name="Pachira" type="StaticBody3D" unique_id=482729889]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_f1in5")
+nombre = "árbol"
+
+[node name="Modelo" type="Node3D" parent="." unique_id=1136627957]
+
+[node name="Tronco" type="MeshInstance3D" parent="Modelo" unique_id=1905172818]
+visibility_range_end = 70.0
+mesh = ExtResource("2_rcc4k")
+
+[node name="Copa" type="MeshInstance3D" parent="Modelo" unique_id=1050382776]
+visibility_range_end = 38.0
+mesh = ExtResource("3_23wdg")
+
+[node name="CopaLejos" type="MeshInstance3D" parent="Modelo" unique_id=1756441519]
+visibility_range_begin = 38.0
+visibility_range_end = 70.0
+mesh = ExtResource("4_u63pr")
+
+[node name="Silueta" type="MeshInstance3D" parent="Modelo" unique_id=1892472497]
+cast_shadow = 0
+visibility_range_begin = 70.0
+mesh = ExtResource("5_bj56s")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=2030166720]
+shape = ExtResource("6_t048j")

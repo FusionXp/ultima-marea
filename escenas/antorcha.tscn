@@ -1,0 +1,68 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materiales/antorcha_palo.tres" id="1_8mb8e"]
+[ext_resource type="Material" path="res://materiales/antorcha_tela.tres" id="2_vd02i"]
+[ext_resource type="Material" path="res://materiales/fuego.tres" id="3_njpig"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_63085"]
+material = ExtResource("1_8mb8e")
+top_radius = 0.013
+bottom_radius = 0.016
+height = 0.52
+radial_segments = 14
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_pgdrb"]
+material = ExtResource("2_vd02i")
+top_radius = 0.03
+bottom_radius = 0.022
+height = 0.11
+radial_segments = 14
+
+[sub_resource type="Gradient" id="Gradient_abggs"]
+offsets = PackedFloat32Array(0, 0.45, 1)
+colors = PackedColorArray(1, 0.75, 0.3, 0.7, 1, 0.35, 0.08, 0.45, 0.5, 0.08, 0.02, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_x8pul"]
+gradient = SubResource("Gradient_abggs")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_g0qsl"]
+emission_shape = 1
+emission_sphere_radius = 0.018
+direction = Vector3(0, 1, 0)
+spread = 8.0
+initial_velocity_min = 0.15
+initial_velocity_max = 0.35
+gravity = Vector3(0, 0.3, 0)
+color_ramp = SubResource("GradientTexture1D_x8pul")
+
+[sub_resource type="QuadMesh" id="QuadMesh_upje6"]
+material = ExtResource("3_njpig")
+size = Vector2(0.075, 0.09)
+
+[node name="Antorcha" type="Node3D" unique_id=1718210270 groups=["antorcha"]]
+
+[node name="Palo" type="MeshInstance3D" parent="." unique_id=271684540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 0)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_63085")
+
+[node name="Tela" type="MeshInstance3D" parent="." unique_id=1323093392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_pgdrb")
+
+[node name="Llama" type="GPUParticles3D" parent="." unique_id=664322749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.41, 0)
+cast_shadow = 0
+amount = 26
+lifetime = 0.45
+local_coords = true
+process_material = SubResource("ParticleProcessMaterial_g0qsl")
+draw_pass_1 = SubResource("QuadMesh_upje6")
+
+[node name="Luz" type="OmniLight3D" parent="." unique_id=167819193]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+light_color = Color(1, 0.65, 0.3, 1)
+light_energy = 2.5
+shadow_enabled = true
+omni_range = 14.0

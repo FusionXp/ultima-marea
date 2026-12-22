@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/arbol.gd" id="1_ald7v"]
+[ext_resource type="ArrayMesh" path="res://modelos/arboles/palmera_baja_tronco.res" id="2_uypik"]
+[ext_resource type="ArrayMesh" path="res://modelos/arboles/palmera_baja_copa.res" id="3_5k3bo"]
+[ext_resource type="QuadMesh" path="res://modelos/arboles/palmera_baja_silueta.res" id="4_0gkd6"]
+[ext_resource type="Shape3D" path="res://modelos/arboles/palmera_baja_choque.res" id="5_7e7bg"]
+
+[node name="PalmeraBaja" type="StaticBody3D" unique_id=120997663]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_ald7v")
+
+[node name="Modelo" type="Node3D" parent="." unique_id=1097245588]
+
+[node name="Tronco" type="MeshInstance3D" parent="Modelo" unique_id=1797064263]
+visibility_range_end = 70.0
+mesh = ExtResource("2_uypik")
+
+[node name="Copa" type="MeshInstance3D" parent="Modelo" unique_id=618962454]
+visibility_range_end = 70.0
+mesh = ExtResource("3_5k3bo")
+
+[node name="Silueta" type="MeshInstance3D" parent="Modelo" unique_id=1060007492]
+cast_shadow = 0
+visibility_range_begin = 70.0
+mesh = ExtResource("4_0gkd6")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=2144009341]
+shape = ExtResource("5_7e7bg")

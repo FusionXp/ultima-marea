@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://materiales/gato_ojo.gdshader" id="1_cns1k"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_cns1k")
+shader_parameter/cerrado = 0.0
+shader_parameter/noche = 0.0
+shader_parameter/borde = null
+shader_parameter/centro = null
+shader_parameter/parpado = null

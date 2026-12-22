@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/hierba_color.png" id="1_6sa5s"]
+[ext_resource type="Texture2D" path="res://texturas/hierba_normal.jpg" id="2_rgkmm"]
+
+[resource]
+resource_name = "hierba"
+transparency = 2
+alpha_scissor_threshold = 0.4
+alpha_antialiasing_mode = 0
+cull_mode = 2
+albedo_texture = ExtResource("1_6sa5s")
+roughness = 0.85
+normal_enabled = true
+normal_texture = ExtResource("2_rgkmm")
+backlight_enabled = true
+backlight = Color(0.25, 0.3, 0.12, 1)

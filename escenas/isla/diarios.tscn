@@ -1,0 +1,68 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://escenas/objetos/botella.tscn" id="1_metc4"]
+[ext_resource type="Script" path="res://scripts/diario.gd" id="2_ang2t"]
+[ext_resource type="PackedScene" path="res://escenas/objetos/cuaderno.tscn" id="3_x38mh"]
+[ext_resource type="PackedScene" path="res://escenas/objetos/pagina.tscn" id="4_awiue"]
+[ext_resource type="PackedScene" path="res://escenas/objetos/expediente.tscn" id="5_w64vt"]
+
+[node name="Diarios" type="Node3D" unique_id=1844157298]
+
+[node name="Diario0" type="Area3D" parent="." unique_id=934198387 instance=ExtResource("1_metc4")]
+transform = Transform3D(0.6510743, -0.027992848, -0.7584976, -0.069597565, 0.99290794, -0.09638463, 0.7558164, 0.11554314, 0.6445086, -48.93, 1.2094411, 211.93)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_ang2t")
+texto = "Leer el mensaje de la botella"
+gesto = ""
+
+[node name="Diario1" type="Area3D" parent="." unique_id=2088001226 instance=ExtResource("3_x38mh")]
+transform = Transform3D(-0.7416793, -0.02926047, 0.6701161, 0.098701686, 0.9834116, 0.15218271, -0.66345286, 0.17901236, -0.726488, 22.908485, 11.4788685, -23.945362)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_ang2t")
+numero = 1
+texto = "Leer diario"
+gesto = ""
+
+[node name="Diario2" type="Area3D" parent="." unique_id=1926535652 instance=ExtResource("3_x38mh")]
+transform = Transform3D(-0.9957291, 0.055561364, 0.07373222, 0.05442602, 0.99836755, -0.017320663, -0.07457421, -0.013233737, -0.99712765, -66.25, 6.9075418, -20.75)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_ang2t")
+numero = 2
+texto = "Leer diario"
+gesto = ""
+
+[node name="Diario3" type="Area3D" parent="." unique_id=1019594616 instance=ExtResource("3_x38mh")]
+transform = Transform3D(-0.9043198, 0.15097244, -0.39926553, 0.11881356, 0.9874272, 0.10426354, 0.4099866, 0.046849426, -0.9108876, 47.54299, 33.31783, -102.06122)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_ang2t")
+numero = 3
+texto = "Leer diario"
+gesto = ""
+
+[node name="Diario4" type="Area3D" parent="." unique_id=969850966 instance=ExtResource("4_awiue")]
+transform = Transform3D(-0.94186586, -0.0109636355, -0.3358102, -0.04557431, 0.9943991, 0.0953594, 0.33288386, 0.105120085, -0.9370903, -47.780552, 7.4441338, 143.59433)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_ang2t")
+numero = 4
+texto = "Leer página"
+gesto = ""
+
+[node name="Diario5" type="Area3D" parent="." unique_id=1340837190 instance=ExtResource("5_w64vt")]
+transform = Transform3D(-0.9166845, 0, -0.3996117, 0, 1.0000001, 0, 0.3996117, 0, -0.9166845, 22.616055, 3.9499998, 103.87117)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_ang2t")
+numero = 5
+texto = "Leer expediente"
+gesto = ""

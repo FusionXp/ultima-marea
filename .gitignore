@@ -1,17 +1,24 @@
-[Ll]ibrary/
-[Tt]emp/
-[Oo]bj/
-[Bb]uild/
-[Bb]uilds/
-[Ll]ogs/
-[Uu]ser[Ss]ettings/
-*.csproj
-*.sln
-*.suo
-*.user
-*.pidb
-*.booproj
-.vs/
-.idea/
-*.apk
-*.exe
+# Lo que Godot vuelve a crear
+.godot/
+.import/
+/exportado/
+*.tmp
+__pycache__/
+
+# Sonidos de Mixkit: no se pueden repartir con el código. Ver sonidos/LEEME.md
+/sonidos/*.mp3
+
+# Videos: llevan esos sonidos dentro. Ver videos/LEEME.md
+/videos/*.ogv
+/videos/master/
+
+# Archivos de Blender: los crean los scripts de herramientas/blender
+*.blend
+*.blend1
+
+# Unity Asset Store: no se puede repartir (el juego ya no lo usa)
+/recursos/gato_unity/
+
+# Fotos que generan las pruebas
+/pruebas/capturas/*
+!/pruebas/capturas/.gdignore

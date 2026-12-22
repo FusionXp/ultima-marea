@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/island_tree_03_branches_color.jpg" id="1_cb51s"]
+
+[resource]
+resource_name = "arbol_torcido_ramas"
+albedo_texture = ExtResource("1_cb51s")
+roughness = 0.85

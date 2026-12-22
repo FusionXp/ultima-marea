@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://modelos/isla/cueva.res" id="1_gvc8i"]
+[ext_resource type="Shape3D" path="res://modelos/isla/cueva_choque.res" id="2_lyebt"]
+
+[node name="Cueva" type="StaticBody3D" unique_id=1510555954]
+collision_mask = 0
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=1495113244]
+mesh = ExtResource("1_gvc8i")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=416586673]
+shape = ExtResource("2_lyebt")

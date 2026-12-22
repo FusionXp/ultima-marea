@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/worn_planks_color.jpg" id="1_64o10"]
+[ext_resource type="Texture2D" path="res://texturas/isla/worn_planks_normal.jpg" id="2_m15jm"]
+[ext_resource type="Texture2D" path="res://texturas/isla/worn_planks_orm.jpg" id="3_mbwx1"]
+
+[resource]
+resource_name = "worn_planks"
+albedo_texture = ExtResource("1_64o10")
+orm_texture = ExtResource("3_mbwx1")
+normal_enabled = true
+normal_texture = ExtResource("2_m15jm")

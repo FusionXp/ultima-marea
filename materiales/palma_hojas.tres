@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://materiales/hojas.gdshader" id="1_21na3"]
+[ext_resource type="Texture2D" path="res://texturas/hoja_palma_color.png" id="2_h7crf"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_21na3")
+shader_parameter/dibujo = ExtResource("2_h7crf")
+shader_parameter/tinte = Color(0.8, 0.86, 0.72, 1)
+shader_parameter/fuerza_relieve = 0.6
+shader_parameter/corte = 0.4
+shader_parameter/viento = 0.035
+shader_parameter/desaparece = 0.0
+shader_parameter/hacia_arriba = 0.0

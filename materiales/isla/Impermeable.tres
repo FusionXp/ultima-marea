@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "Impermeable"
+albedo_color = Color(0.8, 0.56, 0.06, 1)
+roughness = 0.5

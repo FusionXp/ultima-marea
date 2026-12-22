@@ -1,0 +1,99 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://escenas/objetos/cofre.tscn" id="1_yl0sw"]
+[ext_resource type="Script" path="res://scripts/cofre.gd" id="2_ajfls"]
+[ext_resource type="Script" path="res://scripts/secreto.gd" id="3_k7221"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_qk4k7"]
+radius = 6.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_xei1r"]
+radius = 6.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_mpni6"]
+radius = 6.0
+
+[node name="Hallazgos" type="Node3D" unique_id=829661013]
+
+[node name="CofreGaviota" type="Area3D" parent="." unique_id=1270464816 instance=ExtResource("1_yl0sw")]
+transform = Transform3D(0.40546843, -0.005584906, 0.914092, 0.12755364, 0.9905438, -0.050527606, -0.9051659, 0.13708311, 0.4023466, -73.70532, 1.5177653, 202.50377)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_ajfls")
+contenido = "pieza_radio"
+cantidad = 1
+texto = "Abrir cofre del Gaviota"
+
+[node name="CajaCuerdas" type="Area3D" parent="." unique_id=278658649 instance=ExtResource("1_yl0sw")]
+transform = Transform3D(-0.6618288, -0.07819189, 0.7455659, 0.07602522, 0.9824172, 0.17051844, -0.74578995, 0.16953585, -0.6442476, -108.74998, 1.4873298, 188.36053)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_ajfls")
+contenido = "fibra"
+cantidad = 3
+texto = "Abrir caja con cuerdas"
+
+[node name="CajaEste" type="Area3D" parent="." unique_id=905894139 instance=ExtResource("1_yl0sw")]
+transform = Transform3D(-0.8430867, 0.2201224, -0.49066365, 0.19628163, 0.97540176, 0.10032398, 0.50067776, -0.011726441, -0.86555433, 211.0548, 1.2405192, -56.55196)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_ajfls")
+contenido = "pieza_radio"
+cantidad = 1
+texto = "Abrir caja arrastrada por el mar"
+
+[node name="CajaFarero" type="Area3D" parent="." unique_id=328180649 instance=ExtResource("1_yl0sw")]
+transform = Transform3D(-0.039578937, -0.027851887, 0.99882823, 0.18126683, 0.9828255, 0.034588423, -0.9826372, 0.18242338, -0.033850566, 25.181023, 11.461998, -23.756733)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_ajfls")
+contenido = "pieza_radio"
+cantidad = 1
+texto = "Abrir la caja del farero"
+
+[node name="CajaCueva1" type="Area3D" parent="." unique_id=1868325282 instance=ExtResource("1_yl0sw")]
+transform = Transform3D(0.58285636, 0, -0.8125752, 0, 1, 0, 0.8125752, 0, 0.58285636, -157.16084, 4.7704415, 86.67727)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_ajfls")
+texto = "Abrir caja escondida en la cueva"
+
+[node name="SecretoCueva1" type="Area3D" parent="." unique_id=377317403]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -157.16084, 4.7904415, 86.67727)
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("3_k7221")
+
+[node name="Forma" type="CollisionShape3D" parent="SecretoCueva1" unique_id=1785968744]
+shape = SubResource("SphereShape3D_qk4k7")
+
+[node name="CajaCueva2" type="Area3D" parent="." unique_id=1561959762 instance=ExtResource("1_yl0sw")]
+transform = Transform3D(-0.99666935, 0, -0.08154902, 0, 1, 0, 0.08154902, 0, -0.99666935, 7.0223, 15.756177, -190.1345)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_ajfls")
+texto = "Abrir caja escondida en la cueva"
+
+[node name="SecretoCueva2" type="Area3D" parent="." unique_id=1613709073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.0223, 15.776177, -190.1345)
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("3_k7221")
+
+[node name="Forma" type="CollisionShape3D" parent="SecretoCueva2" unique_id=1567222912]
+shape = SubResource("SphereShape3D_xei1r")
+
+[node name="SecretoBunker" type="Area3D" parent="." unique_id=810850874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.75, 3.1, 101.5)
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("3_k7221")
+
+[node name="Forma" type="CollisionShape3D" parent="SecretoBunker" unique_id=2038055908]
+shape = SubResource("SphereShape3D_mpni6")

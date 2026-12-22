@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/diario.gd" id="1_g1woc"]
+[ext_resource type="ArrayMesh" path="res://modelos/historia/expediente_fondo.res" id="2_5mipx"]
+[ext_resource type="ArrayMesh" path="res://modelos/historia/expediente_papeles.res" id="3_h351w"]
+[ext_resource type="ArrayMesh" path="res://modelos/historia/expediente_tapa.res" id="4_5m2gk"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_4l67s"]
+radius = 0.28
+
+[node name="Expediente" type="Area3D" unique_id=1340837190]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_g1woc")
+texto = "Leer expediente"
+gesto = ""
+
+[node name="Fondo" type="MeshInstance3D" parent="." unique_id=1419435019]
+mesh = ExtResource("2_5mipx")
+
+[node name="Papeles" type="MeshInstance3D" parent="." unique_id=817612061]
+mesh = ExtResource("3_h351w")
+
+[node name="Tapa" type="MeshInstance3D" parent="." unique_id=823501962]
+mesh = ExtResource("4_5m2gk")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=1117587946]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
+shape = SubResource("SphereShape3D_4l67s")
+
+[node name="Brillo" type="OmniLight3D" parent="." unique_id=203762233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+light_color = Color(1, 0.85, 0.55, 1)
+light_energy = 0.5
+distance_fade_enabled = true
+omni_range = 1.8

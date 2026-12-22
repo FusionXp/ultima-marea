@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/piedra_color.jpg" id="1_ci8yl"]
+[ext_resource type="Texture2D" path="res://texturas/piedra_normal.jpg" id="2_06dmc"]
+[ext_resource type="Texture2D" path="res://texturas/piedra_orm.jpg" id="3_x2l0e"]
+
+[resource]
+resource_name = "piedra"
+albedo_texture = ExtResource("1_ci8yl")
+orm_texture = ExtResource("3_x2l0e")
+normal_enabled = true
+normal_texture = ExtResource("2_06dmc")

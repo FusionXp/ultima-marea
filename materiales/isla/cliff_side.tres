@@ -1,0 +1,13 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/cliff_side_color.jpg" id="1_wrriw"]
+[ext_resource type="Texture2D" path="res://texturas/isla/cliff_side_normal.jpg" id="2_2cinp"]
+[ext_resource type="Texture2D" path="res://texturas/isla/cliff_side_orm.jpg" id="3_eabeo"]
+
+[resource]
+resource_name = "cliff_side"
+albedo_color = Color(0.62, 0.72, 0.8, 1)
+albedo_texture = ExtResource("1_wrriw")
+orm_texture = ExtResource("3_eabeo")
+normal_enabled = true
+normal_texture = ExtResource("2_2cinp")

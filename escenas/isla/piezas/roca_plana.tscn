@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://modelos/isla/roca_plana.res" id="1_vetak"]
+[ext_resource type="Shape3D" path="res://modelos/isla/roca_plana_choque.res" id="2_4tw0m"]
+
+[node name="RocaPlana" type="StaticBody3D" unique_id=1093285651]
+collision_mask = 0
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=977118220]
+mesh = ExtResource("1_vetak")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=337382944]
+shape = ExtResource("2_4tw0m")

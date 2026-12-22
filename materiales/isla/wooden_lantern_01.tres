@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/wooden_lantern_01_color.jpg" id="1_uths1"]
+[ext_resource type="Texture2D" path="res://texturas/isla/wooden_lantern_01_normal.jpg" id="2_nhea2"]
+[ext_resource type="Texture2D" path="res://texturas/isla/wooden_lantern_01_orm.jpg" id="3_7cmru"]
+
+[resource]
+resource_name = "wooden_lantern_01"
+albedo_texture = ExtResource("1_uths1")
+orm_texture = ExtResource("3_7cmru")
+normal_enabled = true
+normal_texture = ExtResource("2_nhea2")

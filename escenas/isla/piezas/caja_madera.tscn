@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://modelos/isla/caja_madera.res" id="1_uu4rj"]
+[ext_resource type="Shape3D" path="res://modelos/isla/caja_madera_choque.res" id="2_ihwsm"]
+
+[node name="CajaMadera" type="StaticBody3D" unique_id=150469495]
+collision_mask = 0
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=2140022568]
+visibility_range_end = 120.0
+mesh = ExtResource("1_uu4rj")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=311606499]
+shape = ExtResource("2_ihwsm")

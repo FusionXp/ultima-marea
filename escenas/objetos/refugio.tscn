@@ -1,0 +1,145 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/refugio.gd" id="1_cl7gu"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/refugio_tablas.res" id="2_o8nia"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/refugio_troncos.res" id="3_jnb35"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/refugio_cuerda.res" id="4_q7s2n"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/refugio_paja.res" id="5_8ssj3"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/refugio_manta.res" id="6_8bfmo"]
+[ext_resource type="Script" path="res://scripts/cama.gd" id="7_qion7"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/farol.tscn" id="8_51cge"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jl8te"]
+size = Vector3(4.4, 0.28, 4.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6wp8j"]
+size = Vector3(1.56, 0.2, 12.242174)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_05vmb"]
+size = Vector3(0.3, 10.1, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rbpj6"]
+size = Vector3(0.3, 10.1, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jeoft"]
+size = Vector3(0.12, 1.2, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q12hi"]
+size = Vector3(1.1, 1.2, 0.12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yav33"]
+size = Vector3(0.3, 10.1, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7bjyi"]
+size = Vector3(0.3, 10.1, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7jxj2"]
+size = Vector3(0.12, 1.2, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a8odh"]
+size = Vector3(1.1, 1.2, 0.12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wpfn6"]
+size = Vector3(4, 1.2, 0.12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tqsdb"]
+size = Vector3(4.2, 2.6, 4.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1bxi8"]
+size = Vector3(1, 0.5, 1.8)
+
+[node name="Refugio" type="Node3D" unique_id=1794936237]
+script = ExtResource("1_cl7gu")
+
+[node name="Tablas" type="MeshInstance3D" parent="." unique_id=731764060]
+mesh = ExtResource("2_o8nia")
+
+[node name="Troncos" type="MeshInstance3D" parent="." unique_id=1847975127]
+mesh = ExtResource("3_jnb35")
+
+[node name="Cuerda" type="MeshInstance3D" parent="." unique_id=293329004]
+mesh = ExtResource("4_q7s2n")
+
+[node name="Paja" type="MeshInstance3D" parent="." unique_id=453811248]
+mesh = ExtResource("5_8ssj3")
+
+[node name="Manta" type="MeshInstance3D" parent="." unique_id=45869619]
+mesh = ExtResource("6_8bfmo")
+
+[node name="Cuerpo" type="StaticBody3D" parent="." unique_id=1305998893]
+
+[node name="Piso" type="CollisionShape3D" parent="Cuerpo" unique_id=1040143976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.36, 0)
+shape = SubResource("BoxShape3D_jl8te")
+
+[node name="Rampa" type="CollisionShape3D" parent="Cuerpo" unique_id=1330430869]
+transform = Transform3D(1, 0, 0, 0, 0.79626876, -0.60494304, 0, 0.60494304, 0.79626876, 0, 1.7532964, 6.990759)
+shape = SubResource("BoxShape3D_6wp8j")
+
+[node name="Poste" type="CollisionShape3D" parent="Cuerpo" unique_id=657884720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.95, 2.85, -1.95)
+shape = SubResource("BoxShape3D_05vmb")
+
+[node name="Poste2" type="CollisionShape3D" parent="Cuerpo" unique_id=1589104959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.95, 2.85, 1.95)
+shape = SubResource("BoxShape3D_rbpj6")
+
+[node name="Baranda" type="CollisionShape3D" parent="Cuerpo" unique_id=806737352]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.95, 6.1, 0)
+shape = SubResource("BoxShape3D_jeoft")
+
+[node name="Baranda2" type="CollisionShape3D" parent="Cuerpo" unique_id=422743716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.404, 6.1, 1.95)
+shape = SubResource("BoxShape3D_q12hi")
+
+[node name="Poste3" type="CollisionShape3D" parent="Cuerpo" unique_id=879583385]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.95, 2.85, -1.95)
+shape = SubResource("BoxShape3D_yav33")
+
+[node name="Poste4" type="CollisionShape3D" parent="Cuerpo" unique_id=1716939961]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.95, 2.85, 1.95)
+shape = SubResource("BoxShape3D_7bjyi")
+
+[node name="Baranda3" type="CollisionShape3D" parent="Cuerpo" unique_id=1359682534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.95, 6.1, 0)
+shape = SubResource("BoxShape3D_7jxj2")
+
+[node name="Baranda4" type="CollisionShape3D" parent="Cuerpo" unique_id=525014265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.404, 6.1, 1.95)
+shape = SubResource("BoxShape3D_a8odh")
+
+[node name="Baranda5" type="CollisionShape3D" parent="Cuerpo" unique_id=1455393457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.1, -1.95)
+shape = SubResource("BoxShape3D_wpfn6")
+
+[node name="Arriba" type="Area3D" parent="." unique_id=1489571227]
+collision_layer = 0
+collision_mask = 8
+
+[node name="Forma" type="CollisionShape3D" parent="Arriba" unique_id=1936816915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.7, 0)
+shape = SubResource("BoxShape3D_tqsdb")
+
+[node name="Cama" type="Area3D" parent="." unique_id=671367812]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("7_qion7")
+texto = "Dormir hasta el amanecer"
+gesto = ""
+
+[node name="Choque" type="CollisionShape3D" parent="Cama" unique_id=303323461]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.05, 5.8, -0.5)
+shape = SubResource("BoxShape3D_1bxi8")
+
+[node name="Farol" type="Node3D" parent="." unique_id=1955464918 instance=ExtResource("8_51cge")]
+transform = Transform3D(0.64134425, 0, 0, 0, 0.64134425, 0, 0, 0, 0.64134425, -1.6, 5.52, -1.6)
+
+[node name="Luz" type="OmniLight3D" parent="." unique_id=1774894077]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.45, 6.05, -1.45)
+light_color = Color(1, 0.72, 0.42, 1)
+light_energy = 1.5
+shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 60.0
+omni_range = 8.0

@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://modelos/isla/tronco_caido.res" id="1_4epel"]
+[ext_resource type="Shape3D" path="res://modelos/isla/tronco_caido_choque.res" id="2_y4iu7"]
+
+[node name="TroncoCaido" type="StaticBody3D" unique_id=725576314]
+collision_mask = 0
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=1738558123]
+mesh = ExtResource("1_4epel")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=1594617532]
+shape = ExtResource("2_y4iu7")

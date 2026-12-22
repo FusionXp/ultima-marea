@@ -1,0 +1,260 @@
+[gd_scene load_steps=17 format=3]
+
+[ext_resource type="Script" path="res://scripts/hud.gd" id="1"]
+[ext_resource type="Theme" path="res://interfaz/tema.tres" id="2"]
+[ext_resource type="PackedScene" path="res://escenas/fabricar.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://escenas/estado.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://escenas/ventana_cofre.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://escenas/ventana_confirmar.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://escenas/ventana_diario.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://escenas/pausa.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://escenas/menu.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://escenas/ventana_final.tscn" id="10"]
+[ext_resource type="PackedScene" path="res://escenas/ventana_ajustes.tscn" id="11"]
+[ext_resource type="PackedScene" path="res://escenas/ventana_controles.tscn" id="12"]
+[ext_resource type="Script" path="res://scripts/subtitulo.gd" id="13"]
+
+[sub_resource type="StyleBoxFlat" id="caja"]
+content_margin_left = 28.0
+content_margin_top = 12.0
+content_margin_right = 28.0
+content_margin_bottom = 12.0
+bg_color = Color(0.02, 0.04, 0.05, 0.72)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="barra"]
+bg_color = Color(0.96, 0.93, 0.85, 0.9)
+
+[node name="Hud" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1")
+
+[node name="Punto" type="Panel" parent="."]
+modulate = Color(1, 1, 1, 0.45)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -2.0
+offset_top = -2.0
+offset_right = 2.0
+offset_bottom = 2.0
+mouse_filter = 2
+
+[node name="Ayuda" type="Label" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = 190.0
+offset_right = 400.0
+offset_bottom = 230.0
+theme = ExtResource("2")
+theme_type_variation = &"Aviso"
+horizontal_alignment = 1
+
+[node name="Avisos" type="VBoxContainer" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -848.0
+offset_top = 132.0
+offset_right = -48.0
+offset_bottom = 400.0
+theme = ExtResource("2")
+mouse_filter = 2
+
+[node name="Objetivo" type="VBoxContainer" parent="."]
+offset_left = 48.0
+offset_top = 44.0
+offset_right = 900.0
+offset_bottom = 260.0
+theme = ExtResource("2")
+theme_override_constants/separation = 4
+mouse_filter = 2
+
+[node name="Cabecera" type="Label" parent="Objetivo"]
+layout_mode = 2
+theme_type_variation = &"Aviso"
+theme_override_colors/font_color = Color(1, 0.8, 0.45, 1)
+theme_override_font_sizes/font_size = 22
+text = "OBJETIVO"
+
+[node name="Texto" type="Label" parent="Objetivo"]
+layout_mode = 2
+autowrap_mode = 3
+theme_type_variation = &"Aviso"
+theme_override_font_sizes/font_size = 32
+
+[node name="Pista" type="Label" parent="Objetivo"]
+layout_mode = 2
+autowrap_mode = 3
+theme_type_variation = &"Aviso"
+theme_override_colors/font_color = Color(0.86, 0.88, 0.86, 1)
+theme_override_font_sizes/font_size = 25
+
+[node name="Hora" type="Label" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -448.0
+offset_top = 44.0
+offset_right = -48.0
+offset_bottom = 124.0
+theme = ExtResource("2")
+theme_type_variation = &"Aviso"
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 2
+
+[node name="Senal" type="RichTextLabel" parent="."]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -300.0
+offset_top = 44.0
+offset_right = 300.0
+offset_bottom = 90.0
+theme = ExtResource("2")
+mouse_filter = 2
+theme_override_colors/default_color = Color(0.6, 1, 0.8, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7)
+theme_override_constants/shadow_offset_y = 2
+bbcode_enabled = true
+scroll_active = false
+
+[node name="Fabricar" parent="." instance=ExtResource("3")]
+visible = false
+
+[node name="Cofre" parent="." instance=ExtResource("5")]
+visible = false
+
+[node name="Estado" parent="." instance=ExtResource("4")]
+
+[node name="Diario" parent="." instance=ExtResource("7")]
+visible = false
+
+[node name="Pausa" parent="." instance=ExtResource("8")]
+visible = false
+
+[node name="Menu" parent="." instance=ExtResource("9")]
+visible = false
+
+[node name="Negro" type="ColorRect" parent="."]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("2")
+color = Color(0.01, 0.015, 0.02, 1)
+
+[node name="Texto" type="Label" parent="Negro"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_type_variation = &"Aviso"
+theme_override_font_sizes/font_size = 42
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cine" type="ColorRect" parent="."]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 1)
+
+[node name="Caja" type="AspectRatioContainer" parent="Cine"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+ratio = 1.7777778
+
+[node name="Video" type="VideoStreamPlayer" parent="Cine/Caja"]
+layout_mode = 2
+expand = true
+
+[node name="TituloCine" type="Label" parent="."]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("2")
+theme_type_variation = &"TituloClaro"
+theme_override_font_sizes/font_size = 130
+text = "ÚLTIMA MAREA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Subtitulo" type="PanelContainer" parent="."]
+visible = false
+custom_minimum_size = Vector2(0, 60)
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -560.0
+offset_top = -150.0
+offset_right = 560.0
+offset_bottom = -76.0
+grow_vertical = 0
+theme = ExtResource("2")
+mouse_filter = 2
+theme_override_styles/panel = SubResource("caja")
+script = ExtResource("13")
+
+[node name="Texto" type="RichTextLabel" parent="Subtitulo"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/default_color = Color(0.97, 0.96, 0.92, 1)
+bbcode_enabled = true
+fit_content = true
+scroll_active = false
+
+[node name="Salto" type="VBoxContainer" parent="."]
+visible = false
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -388.0
+offset_top = -76.0
+offset_right = -48.0
+offset_bottom = -36.0
+theme = ExtResource("2")
+
+[node name="Texto" type="Label" parent="Salto"]
+layout_mode = 2
+theme_type_variation = &"Aviso"
+modulate = Color(1, 1, 1, 0.6)
+theme_override_font_sizes/font_size = 22
+text = "Mantén [Espacio] para saltar"
+horizontal_alignment = 2
+
+[node name="Barra" type="ProgressBar" parent="Salto"]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+theme_override_styles/fill = SubResource("barra")
+show_percentage = false
+
+[node name="Final" parent="." instance=ExtResource("10")]
+visible = false
+
+[node name="Ajustes" parent="." instance=ExtResource("11")]
+visible = false
+
+[node name="Controles" parent="." instance=ExtResource("12")]
+visible = false
+
+[node name="Confirmar" parent="." instance=ExtResource("6")]
+visible = false

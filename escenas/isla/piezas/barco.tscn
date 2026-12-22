@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://modelos/isla/barco.res" id="1_gcmiy"]
+[ext_resource type="Shape3D" path="res://modelos/isla/barco_choque.res" id="2_eb21e"]
+
+[node name="Barco" type="StaticBody3D" unique_id=608391922]
+collision_mask = 0
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=1807029121]
+mesh = ExtResource("1_gcmiy")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=971778408]
+shape = ExtResource("2_eb21e")

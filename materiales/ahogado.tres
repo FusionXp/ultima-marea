@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://materiales/ahogado.gdshader" id="1_1vo6k"]
+[ext_resource type="Texture2D" path="res://materiales/isla/ruido.tres" id="2_ivrs0"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_1vo6k")
+shader_parameter/ruido = ExtResource("2_ivrs0")
+shader_parameter/color = null

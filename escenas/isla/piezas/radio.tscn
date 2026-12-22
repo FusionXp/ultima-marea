@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://modelos/isla/radio.res" id="1_olyvc"]
+
+[node name="Radio" type="Node3D" unique_id=1918598384]
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=1922003450]
+visibility_range_end = 60.0
+mesh = ExtResource("1_olyvc")

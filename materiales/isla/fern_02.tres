@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://materiales/hojas.gdshader" id="1_gdbdh"]
+[ext_resource type="Texture2D" path="res://texturas/isla/fern_02_color.png" id="2_ecwpd"]
+[ext_resource type="Texture2D" path="res://texturas/isla/fern_02_normal.jpg" id="3_fg3dy"]
+
+[resource]
+resource_name = "fern_02"
+render_priority = 0
+shader = ExtResource("1_gdbdh")
+shader_parameter/dibujo = ExtResource("2_ecwpd")
+shader_parameter/relieve = ExtResource("3_fg3dy")
+shader_parameter/tinte = Color(1, 1, 1, 1)
+shader_parameter/fuerza_relieve = null
+shader_parameter/corte = null
+shader_parameter/viento = 0.12

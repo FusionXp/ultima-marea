@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/arbol_chico_color.jpg" id="1_tgydh"]
+[ext_resource type="Texture2D" path="res://texturas/arbol_chico_normal.jpg" id="2_jr1h8"]
+[ext_resource type="Texture2D" path="res://texturas/arbol_chico_orm.jpg" id="3_hnf7l"]
+
+[resource]
+resource_name = "arbol_chico_tronco"
+albedo_texture = ExtResource("1_tgydh")
+orm_texture = ExtResource("3_hnf7l")
+normal_enabled = true
+normal_texture = ExtResource("2_jr1h8")

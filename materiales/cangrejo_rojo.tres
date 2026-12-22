@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/supervivencia/cangrejo_color.jpg" id="1_vk6lj"]
+[ext_resource type="Texture2D" path="res://texturas/supervivencia/cangrejo_normal.jpg" id="2_wnot7"]
+
+[resource]
+albedo_texture = ExtResource("1_vk6lj")
+roughness = 0.85
+normal_enabled = true
+normal_texture = ExtResource("2_wnot7")

@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://materiales/agua_dulce.gdshader" id="1_vis3r"]
+[ext_resource type="Texture2D" path="res://materiales/isla/ruido.tres" id="2_yby3y"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_vis3r")
+shader_parameter/ruido = ExtResource("2_yby3y")
+shader_parameter/color_bajo = null
+shader_parameter/color_hondo = null
+shader_parameter/corriente = 0.16

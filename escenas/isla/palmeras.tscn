@@ -1,0 +1,2389 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://escenas/arboles/palmera_alta.tscn" id="1_gheth"]
+[ext_resource type="Script" path="res://scripts/arbol.gd" id="2_kgler"]
+[ext_resource type="PackedScene" path="res://escenas/arboles/palmera_curva.tscn" id="3_pn24x"]
+[ext_resource type="PackedScene" path="res://escenas/arboles/palmera_baja.tscn" id="4_g3pro"]
+[ext_resource type="PackedScene" path="res://escenas/arboles/palmera_media.tscn" id="5_37cey"]
+
+[node name="Palmeras" type="Node3D" unique_id=1662586031]
+
+[node name="PalmeraAlta" type="StaticBody3D" parent="." unique_id=2109178708 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.3238402, 0, 0.85035264, 0, 0.90992975, 0, -0.85035264, 0, 0.3238402, 181.75487, 6.675382, 34.821537)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva" type="StaticBody3D" parent="." unique_id=1192894458 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.25265372, 0, -1.0093067, 0, 1.0404489, 0, 1.0093067, 0, -0.25265372, -151.15215, 11.331123, 42.205147)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva2" type="StaticBody3D" parent="." unique_id=1723114791 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.7701241, 0, 0.68931043, 0, 1.0335569, 0, -0.68931043, 0, 0.7701241, 204.679, 2.7889545, 58.737732)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva3" type="StaticBody3D" parent="." unique_id=1191543544 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.43967465, 0, -0.9604541, 0, 1.0563077, 0, 0.9604541, 0, -0.43967465, 181.45027, 5.536547, -53.63493)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja" type="StaticBody3D" parent="." unique_id=120997663 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.06472305, 0, -1.0507687, 0, 1.0527602, 0, 1.0507687, 0, -0.06472305, 100.39827, 5.169004, 134.34636)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia" type="StaticBody3D" parent="." unique_id=1125800655 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.5929797, 0, 0.77632344, 0, 0.97688437, 0, -0.77632344, 0, 0.5929797, 45.67258, 4.541675, 31.850431)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta2" type="StaticBody3D" parent="." unique_id=1313933598 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.782923, 0, -0.4768199, 0, 0.9166928, 0, 0.4768199, 0, 0.782923, 4.7701116, 3.383997, 59.95554)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja2" type="StaticBody3D" parent="." unique_id=1145962971 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.09570397, 0, -0.98815536, 0, 0.9927791, 0, 0.98815536, 0, 0.09570397, -64.580765, 9.144118, -39.792606)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta3" type="StaticBody3D" parent="." unique_id=182525768 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.93243617, 0, 0.017804945, 0, 0.93260616, 0, -0.017804945, 0, 0.93243617, 174.90666, 3.413753, 108.44895)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva4" type="StaticBody3D" parent="." unique_id=66312333 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.4577187, 0, 0.76692957, 0, 0.89313346, 0, -0.76692957, 0, -0.4577187, 132.43785, 3.9952307, 153.43568)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva5" type="StaticBody3D" parent="." unique_id=1077483754 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-1.0550582, 0, 0.117432065, 0, 1.0615735, 0, -0.117432065, 0, -1.0550582, -149.15186, 3.1576183, 153.12396)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia2" type="StaticBody3D" parent="." unique_id=338283493 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.831961, 0, -0.2915742, 0, 0.88157505, 0, 0.2915742, 0, -0.831961, -45.855186, 10.460088, 113.25065)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta4" type="StaticBody3D" parent="." unique_id=1848793218 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.19068074, 0, 1.0948398, 0, 1.1113205, 0, -1.0948398, 0, 0.19068074, -204.06691, 8.715585, -117.205)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja3" type="StaticBody3D" parent="." unique_id=1455937626 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.9985613, 0, -0.267921, 0, 1.0338793, 0, 0.267921, 0, -0.9985613, 114.93009, 4.820594, 134.3492)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja4" type="StaticBody3D" parent="." unique_id=1263953476 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.8211325, 0, -0.46848255, 0, 0.9453753, 0, 0.46848255, 0, -0.8211325, -191.80287, 7.5913715, -95.2165)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta5" type="StaticBody3D" parent="." unique_id=2120290260 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.40121186, 0, 0.79761875, 0, 0.8928419, 0, -0.79761875, 0, -0.40121186, -80.00796, 5.5075126, 23.357613)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia3" type="StaticBody3D" parent="." unique_id=1497799607 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.42233276, 0, 0.75959206, 0, 0.86910594, 0, -0.75959206, 0, -0.42233276, 9.689426, 3.578517, 51.090225)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia4" type="StaticBody3D" parent="." unique_id=2062670210 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.22821961, 0, 0.88114977, 0, 0.9102248, 0, -0.88114977, 0, 0.22821961, 99.91716, 5.3935647, 148.56596)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraBaja5" type="StaticBody3D" parent="." unique_id=53510680 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.86290693, 0, -0.027805235, 0, 0.8633548, 0, 0.027805235, 0, 0.86290693, -202.74202, 3.3318896, -31.07796)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta6" type="StaticBody3D" parent="." unique_id=1885534955 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.6578886, 0, 0.7398119, 0, 0.9900197, 0, -0.7398119, 0, 0.6578886, 107.678825, 3.825999, -196.01772)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraCurva6" type="StaticBody3D" parent="." unique_id=1406551802 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.49426365, 0, -0.8702066, 0, 1.0007777, 0, 0.8702066, 0, 0.49426365, 73.34934, 4.5798616, 158.1916)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraMedia5" type="StaticBody3D" parent="." unique_id=1706553317 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.8357876, 0, 0.3291039, 0, 0.89824843, 0, -0.3291039, 0, -0.8357876, -43.409737, 10.877504, 107.4085)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia6" type="StaticBody3D" parent="." unique_id=1054413010 instance=ExtResource("5_37cey")]
+transform = Transform3D(-1.0172902, 0, 0.18833824, 0, 1.0345776, 0, -0.18833824, 0, -1.0172902, 139.7774, 7.1462703, -1.321639)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraBaja6" type="StaticBody3D" parent="." unique_id=85124140 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.15212123, 0, -0.8720078, 0, 0.8851771, 0, 0.8720078, 0, 0.15212123, -136.89314, 8.966888, -9.52956)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta7" type="StaticBody3D" parent="." unique_id=1167046163 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.7309227, 0, 0.7044706, 0, 1.0151486, 0, -0.7044706, 0, -0.7309227, -168.14949, 5.2029448, 128.1087)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraCurva7" type="StaticBody3D" parent="." unique_id=786307353 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.49114913, 0, 0.83952194, 0, 0.97263795, 0, -0.83952194, 0, -0.49114913, -34.308304, 6.103899, 37.155777)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva8" type="StaticBody3D" parent="." unique_id=566335716 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.9510968, 0, -0.5416297, 0, 1.094508, 0, 0.5416297, 0, 0.9510968, 87.827835, 5.1195145, 20.567799)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja7" type="StaticBody3D" parent="." unique_id=1161704823 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.16276033, 0, 1.0008523, 0, 1.0140002, 0, -1.0008523, 0, 0.16276033, 86.15582, 5.020271, 142.07549)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraMedia7" type="StaticBody3D" parent="." unique_id=706254959 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.63358784, 0, -0.6614279, 0, 0.915926, 0, 0.6614279, 0, 0.63358784, -60.28209, 4.878618, 12.803149)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta8" type="StaticBody3D" parent="." unique_id=1859036677 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.1480286, 0, -1.1009828, 0, 1.1108896, 0, 1.1009828, 0, 0.1480286, 37.140686, 3.4355195, 118.47272)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraAlta9" type="StaticBody3D" parent="." unique_id=1114375151 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.17918141, 0, -1.0085433, 0, 1.0243366, 0, 1.0085433, 0, 0.17918141, 159.5316, 1.0396408, 150.5912)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraMedia8" type="StaticBody3D" parent="." unique_id=1228351839 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.073038265, 0, -0.918142, 0, 0.9210425, 0, 0.918142, 0, 0.073038265, 70.46776, 7.1647778, -2.747406)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia9" type="StaticBody3D" parent="." unique_id=1979349312 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.9196216, 0, 0.4302959, 0, 1.015312, 0, -0.4302959, 0, 0.9196216, -12.864429, 3.5201843, 180.2535)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva9" type="StaticBody3D" parent="." unique_id=1595039254 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.15749225, 0, 1.0350361, 0, 1.0469496, 0, -1.0350361, 0, 0.15749225, -146.81548, 7.5035925, 33.903)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva10" type="StaticBody3D" parent="." unique_id=417456545 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.9853376, 0, 0.38472188, 0, 1.0577812, 0, -0.38472188, 0, -0.9853376, 108.52595, 4.169643, 63.94561)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva11" type="StaticBody3D" parent="." unique_id=2102039579 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.9890964, 0, -0.3942925, 0, 1.0647902, 0, 0.3942925, 0, -0.9890964, -189.6197, 4.144029, -57.488316)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja8" type="StaticBody3D" parent="." unique_id=1003622863 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.6390245, 0, 0.85428524, 0, 1.0668437, 0, -0.85428524, 0, -0.6390245, -163.78296, 9.109049, 2.0979245)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva12" type="StaticBody3D" parent="." unique_id=1007765118 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.7166228, 0, 0.88246745, 0, 1.1367924, 0, -0.88246745, 0, 0.7166228, -188.8254, 3.868685, 87.40386)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva13" type="StaticBody3D" parent="." unique_id=1554314635 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.97319925, 0, 0.07159223, 0, 0.975829, 0, -0.07159223, 0, 0.97319925, 114.60844, 8.60155, -28.56364)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraMedia10" type="StaticBody3D" parent="." unique_id=1262766220 instance=ExtResource("5_37cey")]
+transform = Transform3D(1.0852895, 0, -0.23087966, 0, 1.1095759, 0, 0.23087966, 0, 1.0852895, -93.1813, 10.357104, -50.79139)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva14" type="StaticBody3D" parent="." unique_id=1025289523 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.9581864, 0, -0.34893632, 0, 1.0197439, 0, 0.34893632, 0, -0.9581864, -90.51548, 12.355843, 114.2091)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia11" type="StaticBody3D" parent="." unique_id=1431988083 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.78887147, 0, -0.4361579, 0, 0.90141666, 0, 0.4361579, 0, 0.78887147, 127.831024, 4.38141, 152.73111)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta10" type="StaticBody3D" parent="." unique_id=528762 instance=ExtResource("1_gheth")]
+transform = Transform3D(1.0164528, 0, -0.29273364, 0, 1.0577662, 0, 0.29273364, 0, 1.0164528, 126.092766, 3.6052876, 91.26997)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraMedia12" type="StaticBody3D" parent="." unique_id=2052152953 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.30292347, 0, 0.9200532, 0, 0.9686385, 0, -0.9200532, 0, -0.30292347, -136.93382, 7.5026608, 106.46686)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva15" type="StaticBody3D" parent="." unique_id=30143967 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-1.0337137, 0, 0.34271696, 0, 1.0890449, 0, -0.34271696, 0, -1.0337137, -150.47473, 7.2211766, 129.18936)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja9" type="StaticBody3D" parent="." unique_id=946519211 instance=ExtResource("4_g3pro")]
+transform = Transform3D(1.0243443, 0, 0.070964456, 0, 1.0267996, 0, -0.070964456, 0, 1.0243443, -18.899088, 6.629392, 105.579735)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta11" type="StaticBody3D" parent="." unique_id=1613005072 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.5788213, 0, -0.94146585, 0, 1.1051661, 0, 0.94146585, 0, 0.5788213, -148.2977, 8.604211, 9.492039)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraCurva16" type="StaticBody3D" parent="." unique_id=1190135045 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.5971521, 0, -0.7715171, 0, 0.9756174, 0, 0.7715171, 0, -0.5971521, -135.94012, 8.289466, -13.013697)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraMedia13" type="StaticBody3D" parent="." unique_id=1256430666 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.5421671, 0, -0.9419655, 0, 1.0868506, 0, 0.9419655, 0, -0.5421671, 16.215525, 3.7110655, 126.511116)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva17" type="StaticBody3D" parent="." unique_id=987217886 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.9722859, 0, 0.32873124, 0, 1.0263548, 0, -0.32873124, 0, -0.9722859, 138.61926, 4.277082, 120.13059)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva18" type="StaticBody3D" parent="." unique_id=460129937 instance=ExtResource("3_pn24x")]
+transform = Transform3D(1.0751425, 0, 0.17064674, 0, 1.0886009, 0, -0.17064674, 0, 1.0751425, 210.15662, 0.9322469, -69.33185)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta12" type="StaticBody3D" parent="." unique_id=802894006 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.7482384, 0, -0.780457, 0, 1.081191, 0, 0.780457, 0, -0.7482384, -87.828445, 4.6552486, 177.56819)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja10" type="StaticBody3D" parent="." unique_id=15994561 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.92305726, 0, -0.5322488, 0, 1.0655156, 0, 0.5322488, 0, 0.92305726, 177.89511, 6.015896, -59.45806)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta13" type="StaticBody3D" parent="." unique_id=1250091494 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.36136767, 0, -0.9975582, 0, 1.0609943, 0, 0.9975582, 0, -0.36136767, -82.836945, 7.6190696, 67.449715)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja11" type="StaticBody3D" parent="." unique_id=1927538494 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.6412826, 0, 0.76603025, 0, 0.9990224, 0, -0.76603025, 0, 0.6412826, -182.23897, 7.7081003, 59.293175)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva19" type="StaticBody3D" parent="." unique_id=484221528 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.07166235, 0, -0.91107804, 0, 0.9138921, 0, 0.91107804, 0, 0.07166235, 136.74664, 3.763353, 102.174835)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraMedia14" type="StaticBody3D" parent="." unique_id=283807836 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.9555848, 0, -0.36646926, 0, 1.0234462, 0, 0.36646926, 0, 0.9555848, -77.73079, 3.4693208, 185.97853)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva20" type="StaticBody3D" parent="." unique_id=1585776839 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.1293492, 0, -0.8973669, 0, 0.90664136, 0, 0.8973669, 0, 0.1293492, 195.9022, 4.37605, -52.484985)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraAlta14" type="StaticBody3D" parent="." unique_id=1811159157 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.67552906, 0, -0.75668925, 0, 1.014356, 0, 0.75668925, 0, 0.67552906, 143.10283, 7.9177, -141.96553)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraMedia15" type="StaticBody3D" parent="." unique_id=1522547414 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.7758954, 0, -0.38097334, 0, 0.8643809, 0, 0.38097334, 0, 0.7758954, 15.632923, 3.4483051, 185.1923)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia16" type="StaticBody3D" parent="." unique_id=527498827 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.62797827, 0, 0.6759841, 0, 0.92266524, 0, -0.6759841, 0, -0.62797827, 202.9793, 2.164933, -67.82024)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta15" type="StaticBody3D" parent="." unique_id=586401515 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.531333, 0, 0.75320613, 0, 0.9217561, 0, -0.75320613, 0, 0.531333, 82.00388, 8.539338, -224.99469)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta16" type="StaticBody3D" parent="." unique_id=194105787 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.59308666, 0, 0.63390285, 0, 0.86809254, 0, -0.63390285, 0, 0.59308666, -138.26146, 7.877922, 13.245708)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta17" type="StaticBody3D" parent="." unique_id=82651758 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.87506497, 0, -0.6427834, 0, 1.0857759, 0, 0.6427834, 0, 0.87506497, 144.33635, 7.8684373, 17.992153)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja12" type="StaticBody3D" parent="." unique_id=731214374 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.8034638, 0, 0.6013478, 0, 1.0035802, 0, -0.6013478, 0, -0.8034638, 47.27031, 8.371919, -5.8808002)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva21" type="StaticBody3D" parent="." unique_id=647186075 instance=ExtResource("3_pn24x")]
+transform = Transform3D(1.0045426, 0, -0.5117194, 0, 1.1273698, 0, 0.5117194, 0, 1.0045426, -13.986661, 5.186613, 85.34081)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja13" type="StaticBody3D" parent="." unique_id=94952282 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.9674768, 0, 0.01872367, 0, 0.9676579, 0, -0.01872367, 0, -0.9674768, -148.5982, 8.392884, 12.451541)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja14" type="StaticBody3D" parent="." unique_id=348179117 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.8939504, 0, -0.06395388, 0, 0.8962351, 0, 0.06395388, 0, 0.8939504, 207.42586, 1.6272488, 66.70579)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta18" type="StaticBody3D" parent="." unique_id=1113855744 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.6402252, 0, -0.80599844, 0, 1.0293307, 0, 0.80599844, 0, -0.6402252, 89.30115, 9.240048, -23.16158)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraMedia17" type="StaticBody3D" parent="." unique_id=1238803844 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.6018407, 0, -0.62243634, 0, 0.86581707, 0, 0.62243634, 0, -0.6018407, 53.786587, 3.6830187, 168.49013)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta19" type="StaticBody3D" parent="." unique_id=1378534673 instance=ExtResource("1_gheth")]
+transform = Transform3D(1.0743698, 0, -0.23311868, 0, 1.0993702, 0, 0.23311868, 0, 1.0743698, 86.12474, 9.600707, -194.92029)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja15" type="StaticBody3D" parent="." unique_id=1899769090 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.5521975, 0, -0.67402434, 0, 0.87133855, 0, 0.67402434, 0, -0.5521975, 130.08186, 4.324485, 147.69676)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva22" type="StaticBody3D" parent="." unique_id=1304440550 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.44746712, 0, -0.9124066, 0, 1.0162247, 0, 0.9124066, 0, 0.44746712, -178.73045, 5.103237, 99.49361)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraAlta20" type="StaticBody3D" parent="." unique_id=1435866495 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.625317, 0, -0.7424962, 0, 0.9707327, 0, 0.7424962, 0, -0.625317, 85.77312, 5.050416, 22.346426)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraCurva23" type="StaticBody3D" parent="." unique_id=1881312762 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.8011288, 0, -0.689577, 0, 1.0570353, 0, 0.689577, 0, -0.8011288, 139.91539, 0.8321928, -177.16353)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja16" type="StaticBody3D" parent="." unique_id=880818065 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.0032015194, 0, 0.92803913, 0, 0.9280447, 0, -0.92803913, 0, 0.0032015194, 55.650024, 3.5881426, 88.39758)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja17" type="StaticBody3D" parent="." unique_id=616796451 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.15738986, 0, 0.96789676, 0, 0.98060983, 0, -0.96789676, 0, -0.15738986, 148.69363, 8.501873, -53.819817)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta21" type="StaticBody3D" parent="." unique_id=1924138925 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.87493235, 0, -0.21002239, 0, 0.89978665, 0, 0.21002239, 0, -0.87493235, -169.23354, 6.510988, -66.17328)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia18" type="StaticBody3D" parent="." unique_id=23187068 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.16871823, 0, -1.0712707, 0, 1.0844753, 0, 1.0712707, 0, 0.16871823, -111.1595, 6.104666, -27.24673)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraAlta22" type="StaticBody3D" parent="." unique_id=2063442435 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.79502064, 0, 0.50403917, 0, 0.9413359, 0, -0.50403917, 0, 0.79502064, 65.69795, 10.496249, -23.22146)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja18" type="StaticBody3D" parent="." unique_id=549254556 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.0010499079, 0, -0.9878153, 0, 0.98781586, 0, 0.9878153, 0, -0.0010499079, -210.18925, 6.238776, -110.613815)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta23" type="StaticBody3D" parent="." unique_id=1427187742 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.96632206, 0, 0.208856, 0, 0.988635, 0, -0.208856, 0, -0.96632206, 35.5039, 8.598913, -6.8723865)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraAlta24" type="StaticBody3D" parent="." unique_id=1376686821 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.8799412, 0, -0.33565325, 0, 0.9417854, 0, 0.33565325, 0, 0.8799412, 2.6927514, 3.3521867, 170.40074)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja19" type="StaticBody3D" parent="." unique_id=534027400 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.72667253, 0, -0.77218, 0, 1.0603372, 0, 0.77218, 0, 0.72667253, 71.83919, 3.6217608, 46.622612)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia19" type="StaticBody3D" parent="." unique_id=43042367 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.72074395, 0, -0.7461533, 0, 1.0374086, 0, 0.7461533, 0, -0.72074395, 169.34055, 8.003684, 27.073608)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraMedia20" type="StaticBody3D" parent="." unique_id=475156729 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.5004215, 0, -0.98568267, 0, 1.1054375, 0, 0.98568267, 0, -0.5004215, 67.52847, 11.981516, -221.53577)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva24" type="StaticBody3D" parent="." unique_id=71391522 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.70983267, 0, -0.52695656, 0, 0.88405067, 0, 0.52695656, 0, 0.70983267, 97.29284, 10.12661, -30.780397)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraMedia21" type="StaticBody3D" parent="." unique_id=1602820616 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.4122167, 0, 0.8466768, 0, 0.94169223, 0, -0.8466768, 0, -0.4122167, -194.02646, 5.368819, 2.642351)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraBaja20" type="StaticBody3D" parent="." unique_id=81753801 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.8665442, 0, 0.41874868, 0, 0.9624185, 0, -0.41874868, 0, 0.8665442, -218.47449, 1.201428, 16.908798)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva25" type="StaticBody3D" parent="." unique_id=6638117 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.44823596, 0, 0.83710337, 0, 0.94955647, 0, -0.83710337, 0, -0.44823596, 130.93558, 3.7637877, 89.86708)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraBaja21" type="StaticBody3D" parent="." unique_id=1044667872 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.2442127, 0, 1.0230896, 0, 1.0518328, 0, -1.0230896, 0, 0.2442127, -201.51793, 2.2747924, -65.67713)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraBaja22" type="StaticBody3D" parent="." unique_id=619972950 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.5255647, 0, 0.8023774, 0, 0.9591808, 0, -0.8023774, 0, 0.5255647, -165.2066, 7.61729, -16.789742)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja23" type="StaticBody3D" parent="." unique_id=387311203 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.23273847, 0, -0.94109654, 0, 0.96944827, 0, 0.94109654, 0, -0.23273847, 73.06621, 11.083805, -216.91064)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja24" type="StaticBody3D" parent="." unique_id=1830520758 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.69896114, 0, 0.7554615, 0, 1.0292078, 0, -0.7554615, 0, 0.69896114, 61.83408, 13.518411, -215.38028)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja25" type="StaticBody3D" parent="." unique_id=384199686 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.7322329, 0, -0.56531984, 0, 0.92506844, 0, 0.56531984, 0, -0.7322329, 73.3307, 3.82369, 42.387512)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta25" type="StaticBody3D" parent="." unique_id=1533414903 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.032139745, 0, -1.0116396, 0, 1.0121499, 0, 1.0116396, 0, 0.032139745, 159.46394, 9.046223, -80.7882)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraAlta26" type="StaticBody3D" parent="." unique_id=697612320 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.8264531, 0, -0.61512494, 0, 1.0302444, 0, 0.61512494, 0, 0.8264531, 198.9009, 1.9076581, -84.916855)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraCurva26" type="StaticBody3D" parent="." unique_id=1772100056 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.45951375, 0, 0.75787765, 0, 0.8863021, 0, -0.75787765, 0, 0.45951375, 123.15152, 4.3190284, 123.576065)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva27" type="StaticBody3D" parent="." unique_id=1873148366 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.10218743, 0, -1.0479316, 0, 1.0529021, 0, 1.0479316, 0, 0.10218743, 30.44019, 6.5811987, 8.212539)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta27" type="StaticBody3D" parent="." unique_id=2096214972 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.03358181, 0, 1.0632141, 0, 1.0637443, 0, -1.0632141, 0, 0.03358181, 151.04855, 7.573624, -0.32106403)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraAlta28" type="StaticBody3D" parent="." unique_id=1645338855 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.20243022, 0, 0.8588687, 0, 0.8824021, 0, -0.8588687, 0, -0.20243022, -88.496635, 2.4922328, 189.29274)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia22" type="StaticBody3D" parent="." unique_id=177165265 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.8766144, 0, 0.1685094, 0, 0.89266354, 0, -0.1685094, 0, 0.8766144, -194.83221, 3.648933, 73.49481)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia23" type="StaticBody3D" parent="." unique_id=1178983578 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.8808349, 0, 0.24316302, 0, 0.9137824, 0, -0.24316302, 0, 0.8808349, 45.227055, 10.431008, -16.426226)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia24" type="StaticBody3D" parent="." unique_id=522531509 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.8489145, 0, 0.24317768, 0, 0.8830579, 0, -0.24317768, 0, -0.8489145, -203.00687, 6.9534044, -104.70696)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta29" type="StaticBody3D" parent="." unique_id=430815841 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.8439973, 0, 0.52317494, 0, 0.9929972, 0, -0.52317494, 0, 0.8439973, 146.166, 7.3085713, -4.703312)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja26" type="StaticBody3D" parent="." unique_id=875548622 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.39156786, 0, 0.9436155, 0, 1.0216337, 0, -0.9436155, 0, -0.39156786, -100.51915, 9.321426, 97.870766)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraMedia25" type="StaticBody3D" parent="." unique_id=1612010301 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.13151872, 0, -1.0600809, 0, 1.0682081, 0, 1.0600809, 0, 0.13151872, 76.103516, 3.436956, 121.12321)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraMedia26" type="StaticBody3D" parent="." unique_id=1806382032 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.73475397, 0, 0.4539024, 0, 0.8636497, 0, -0.4539024, 0, -0.73475397, 60.8894, 7.226955, -2.0253286)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia27" type="StaticBody3D" parent="." unique_id=1949679299 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.46567997, 0, -0.948164, 0, 1.0563488, 0, 0.948164, 0, -0.46567997, 162.08188, 7.9935503, -57.180374)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva28" type="StaticBody3D" parent="." unique_id=1620564138 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.9736014, 0, 0.076065384, 0, 0.97656834, 0, -0.076065384, 0, -0.9736014, 94.845726, 4.1578746, 118.24757)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraBaja27" type="StaticBody3D" parent="." unique_id=1157121658 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.70746875, 0, -0.7405453, 0, 1.0241677, 0, 0.7405453, 0, 0.70746875, 125.36496, 4.0527387, 119.30289)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta30" type="StaticBody3D" parent="." unique_id=871653883 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.93932277, 0, 0.24264574, 0, 0.9701568, 0, -0.24264574, 0, 0.93932277, 118.16501, 13.378176, -56.450188)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraMedia28" type="StaticBody3D" parent="." unique_id=972332917 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.4771104, 0, -0.8344436, 0, 0.96121305, 0, 0.8344436, 0, 0.4771104, -181.2699, 4.6531453, 90.197174)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraBaja28" type="StaticBody3D" parent="." unique_id=1794331680 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.69345295, 0, 0.8745371, 0, 1.1161058, 0, -0.8745371, 0, 0.69345295, 46.825916, 3.6207073, 71.35054)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta31" type="StaticBody3D" parent="." unique_id=254154311 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.3811733, 0, -0.88664573, 0, 0.96510816, 0, 0.88664573, 0, -0.3811733, 31.681465, 3.4161377, 149.58905)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraMedia29" type="StaticBody3D" parent="." unique_id=93802826 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.6054733, 0, 0.89222956, 0, 1.0782725, 0, -0.89222956, 0, -0.6054733, 94.69703, 4.9989357, 28.496014)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraMedia30" type="StaticBody3D" parent="." unique_id=1926498824 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.61169714, 0, -0.7884139, 0, 0.99788266, 0, 0.7884139, 0, -0.61169714, 195.05553, 4.6509585, 55.41528)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia31" type="StaticBody3D" parent="." unique_id=1471322509 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.67260987, 0, 0.5682412, 0, 0.88051236, 0, -0.5682412, 0, -0.67260987, -102.45798, 11.520852, 151.49544)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta32" type="StaticBody3D" parent="." unique_id=1309074423 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.061055057, 0, 1.0167519, 0, 1.0185834, 0, -1.0167519, 0, -0.061055057, 114.1037, 5.129328, 144.6681)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraMedia32" type="StaticBody3D" parent="." unique_id=2056006243 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.2911277, 0, -0.8130448, 0, 0.8635955, 0, 0.8130448, 0, -0.2911277, 180.19557, 5.20678, 74.370895)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia33" type="StaticBody3D" parent="." unique_id=1680347926 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.16751173, 0, -0.927394, 0, 0.9424011, 0, 0.927394, 0, 0.16751173, 216.42513, 1.3420368, -26.936)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva29" type="StaticBody3D" parent="." unique_id=1695177714 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.0050127455, 0, 1.1460606, 0, 1.1460716, 0, -1.1460606, 0, 0.0050127455, -39.35527, 1.2636577, 212.58661)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva30" type="StaticBody3D" parent="." unique_id=254238363 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.1665096, 0, -0.9679573, 0, 0.9821745, 0, 0.9679573, 0, -0.1665096, 60.631363, 3.4980092, 48.908043)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraMedia34" type="StaticBody3D" parent="." unique_id=1618966840 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.7226741, 0, 0.6858807, 0, 0.99633837, 0, -0.6858807, 0, -0.7226741, -2.549743, 3.0624495, 200.97136)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta33" type="StaticBody3D" parent="." unique_id=1211666721 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.6863958, 0, -0.5810139, 0, 0.8992866, 0, 0.5810139, 0, 0.6863958, 190.2533, 1.7535608, -107.39399)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja29" type="StaticBody3D" parent="." unique_id=1122897194 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-1.1131564, 0, 0.13119905, 0, 1.1208614, 0, -0.13119905, 0, -1.1131564, 111.49249, 6.9695883, -173.49377)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva31" type="StaticBody3D" parent="." unique_id=1827173418 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.5171987, 0, 0.7211245, 0, 0.88742036, 0, -0.7211245, 0, 0.5171987, 126.52522, 2.3462212, -181.49133)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraAlta34" type="StaticBody3D" parent="." unique_id=935674928 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.6695861, 0, -0.6096871, 0, 0.90557384, 0, 0.6096871, 0, 0.6695861, 163.74007, 7.069722, -35.508175)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia35" type="StaticBody3D" parent="." unique_id=1789460480 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.500919, 0, 0.74213755, 0, 0.8953703, 0, -0.74213755, 0, 0.500919, -89.278305, 11.573798, -52.67395)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia36" type="StaticBody3D" parent="." unique_id=781731848 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.29540348, 0, 1.0749947, 0, 1.1148438, 0, -1.0749947, 0, -0.29540348, -105.3057, 8.675259, 97.61995)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva32" type="StaticBody3D" parent="." unique_id=772299056 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.14438216, 0, 0.9899431, 0, 1.0004166, 0, -0.9899431, 0, 0.14438216, -45.770565, 6.88004, -20.084517)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraAlta35" type="StaticBody3D" parent="." unique_id=490805892 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.29861027, 0, 0.86093014, 0, 0.91124576, 0, -0.86093014, 0, 0.29861027, -38.20113, 8.633043, 117.1356)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva33" type="StaticBody3D" parent="." unique_id=1048566978 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.39790896, 0, 0.97708136, 0, 1.0549974, 0, -0.97708136, 0, -0.39790896, 15.870109, 3.6444452, 73.050896)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta36" type="StaticBody3D" parent="." unique_id=1385578603 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.61712474, 0, -0.63284314, 0, 0.8839306, 0, 0.63284314, 0, -0.61712474, 41.862354, 5.5872846, 20.336641)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja30" type="StaticBody3D" parent="." unique_id=1714101528 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.862942, 0, -0.39332923, 0, 0.9483548, 0, 0.39332923, 0, 0.862942, -0.79511297, 4.842893, 104.52476)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva34" type="StaticBody3D" parent="." unique_id=22267215 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.9575969, 0, 0.34023395, 0, 1.0162436, 0, -0.34023395, 0, -0.9575969, 54.23108, 3.2519808, 107.55777)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraAlta37" type="StaticBody3D" parent="." unique_id=1718446818 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.0999424, 0, 0.98053104, 0, 0.9856113, 0, -0.98053104, 0, -0.0999424, 106.18487, 12.8446045, -156.00528)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraCurva35" type="StaticBody3D" parent="." unique_id=722635660 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.86867505, 0, 0.5397011, 0, 1.0226797, 0, -0.5397011, 0, 0.86867505, -196.59001, 11.600915, -130.94237)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja31" type="StaticBody3D" parent="." unique_id=1369566634 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.7407397, 0, -0.54074174, 0, 0.91711336, 0, 0.54074174, 0, -0.7407397, -45.170773, 4.6377788, 169.86751)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja32" type="StaticBody3D" parent="." unique_id=323047637 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.8229205, 0, 0.45871288, 0, 0.94213355, 0, -0.45871288, 0, 0.8229205, 24.156216, 3.341559, 178.05595)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraMedia37" type="StaticBody3D" parent="." unique_id=1083133060 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.7854639, 0, 0.43707383, 0, 0.898881, 0, -0.43707383, 0, 0.7854639, 6.2067456, 3.3125436, 64.40173)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraBaja33" type="StaticBody3D" parent="." unique_id=1517534792 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.6267518, 0, -0.84957385, 0, 1.0557431, 0, 0.84957385, 0, -0.6267518, 9.096113, 3.2729483, 59.339478)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva36" type="StaticBody3D" parent="." unique_id=1862453071 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.92397046, 0, 0.6833096, 0, 1.1491882, 0, -0.6833096, 0, 0.92397046, -64.18675, 5.8177104, 7.899313)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta38" type="StaticBody3D" parent="." unique_id=695612230 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.9167575, 0, -0.12953289, 0, 0.92586344, 0, 0.12953289, 0, 0.9167575, -139.8558, 8.052744, 131.71272)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta39" type="StaticBody3D" parent="." unique_id=1564129086 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.9696773, 0, 0.17036521, 0, 0.98452955, 0, -0.17036521, 0, -0.9696773, -205.20395, 1.0408533, 81.78294)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja34" type="StaticBody3D" parent="." unique_id=1330591757 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.30070153, 0, -1.0387787, 0, 1.0814261, 0, 1.0387787, 0, 0.30070153, -45.160103, 12.838515, -28.290237)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia38" type="StaticBody3D" parent="." unique_id=214627067 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.22235498, 0, -0.9106444, 0, 0.937398, 0, 0.9106444, 0, -0.22235498, -144.12407, 7.536943, 81.21699)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia39" type="StaticBody3D" parent="." unique_id=1569111653 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.5395302, 0, 0.7996181, 0, 0.9646149, 0, -0.7996181, 0, -0.5395302, 160.0442, 7.096582, -31.777798)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta40" type="StaticBody3D" parent="." unique_id=1697901931 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.35690525, 0, -0.88391465, 0, 0.95325047, 0, 0.88391465, 0, -0.35690525, 182.80197, 2.1872694, 109.138596)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraMedia40" type="StaticBody3D" parent="." unique_id=642391285 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.963929, 0, -0.26499915, 0, 0.9996918, 0, 0.26499915, 0, -0.963929, -35.315163, 3.9145935, 11.391904)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia41" type="StaticBody3D" parent="." unique_id=1821588291 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.75154084, 0, -0.6324809, 0, 0.9822656, 0, 0.6324809, 0, -0.75154084, -27.99865, 5.340399, 158.19981)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia42" type="StaticBody3D" parent="." unique_id=556312854 instance=ExtResource("5_37cey")]
+transform = Transform3D(-1.0416849, 0, -0.12120016, 0, 1.048712, 0, 0.12120016, 0, -1.0416849, 107.71226, 5.341689, 38.59948)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraBaja35" type="StaticBody3D" parent="." unique_id=1135878909 instance=ExtResource("4_g3pro")]
+transform = Transform3D(1.0668055, 0, -0.15789084, 0, 1.0784264, 0, 0.15789084, 0, 1.0668055, -80.971085, 5.1661534, 175.00423)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraBaja36" type="StaticBody3D" parent="." unique_id=28878774 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.0010360702, 0, -1.0799319, 0, 1.0799323, 0, 1.0799319, 0, -0.0010360702, -60.213932, 5.9473987, -6.7289147)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraBaja37" type="StaticBody3D" parent="." unique_id=21516410 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.15175764, 0, -1.0282828, 0, 1.039421, 0, 1.0282828, 0, -0.15175764, -177.18956, 8.51409, 28.046135)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva37" type="StaticBody3D" parent="." unique_id=999957574 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.66214037, 0, 0.58551025, 0, 0.88388467, 0, -0.58551025, 0, -0.66214037, 81.17093, 13.548395, -179.87328)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraMedia43" type="StaticBody3D" parent="." unique_id=1519078181 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.8771791, 0, 0.23174243, 0, 0.9072749, 0, -0.23174243, 0, -0.8771791, -158.80624, 10.556592, -87.04039)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta41" type="StaticBody3D" parent="." unique_id=62010447 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.97514206, 0, 0.13709714, 0, 0.9847323, 0, -0.13709714, 0, -0.97514206, -70.71447, 1.8304398, 199.85835)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja38" type="StaticBody3D" parent="." unique_id=1391511343 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.09882293, 0, 0.9359604, 0, 0.941163, 0, -0.9359604, 0, 0.09882293, -193.78261, 4.7366977, -26.052511)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraMedia44" type="StaticBody3D" parent="." unique_id=2131339376 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.33669364, 0, -0.9137519, 0, 0.9738096, 0, 0.9137519, 0, -0.33669364, -70.44138, 2.862892, 192.31522)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva38" type="StaticBody3D" parent="." unique_id=204694565 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.6481306, 0, 0.8286537, 0, 1.0520172, 0, -0.8286537, 0, 0.6481306, 179.80638, 6.202531, 48.70031)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva39" type="StaticBody3D" parent="." unique_id=1960942998 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.92123014, 0, 0.049516026, 0, 0.9225599, 0, -0.049516026, 0, 0.92123014, 29.977182, 3.3108397, 76.653595)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva40" type="StaticBody3D" parent="." unique_id=511840783 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.6593108, 0, -0.7996846, 0, 1.0364295, 0, 0.7996846, 0, 0.6593108, -6.0427485, 4.63448, 94.53469)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva41" type="StaticBody3D" parent="." unique_id=1018507372 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.6177799, 0, 0.6820148, 0, 0.9202153, 0, -0.6820148, 0, -0.6177799, 63.084827, 3.7500095, 43.34891)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraBaja39" type="StaticBody3D" parent="." unique_id=322297708 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.15300763, 0, -1.0879817, 0, 1.0986881, 0, 1.0879817, 0, 0.15300763, 124.40542, 1.5030438, 179.07095)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva42" type="StaticBody3D" parent="." unique_id=1430837917 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.57829285, 0, 0.8029891, 0, 0.9895525, 0, -0.8029891, 0, 0.57829285, 22.452171, 3.4695308, 41.063927)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva43" type="StaticBody3D" parent="." unique_id=1014356440 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.674743, 0, 0.92612576, 0, 1.1458565, 0, -0.92612576, 0, 0.674743, 104.75494, 4.975817, 142.33467)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta42" type="StaticBody3D" parent="." unique_id=2110944418 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.95084506, 0, 0.0018540913, 0, 0.95084685, 0, -0.0018540913, 0, -0.95084506, 151.72176, 11.056423, -89.51096)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraAlta43" type="StaticBody3D" parent="." unique_id=66950056 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.9842429, 0, 0.025167007, 0, 0.9845646, 0, -0.025167007, 0, -0.9842429, 125.664986, 1.7416981, -184.74294)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraAlta44" type="StaticBody3D" parent="." unique_id=994741423 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.88099205, 0, 0.3812463, 0, 0.9599457, 0, -0.3812463, 0, 0.88099205, -55.98411, 4.683679, 37.324303)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraMedia45" type="StaticBody3D" parent="." unique_id=1911082634 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.5906186, 0, -0.7837087, 0, 0.98134077, 0, 0.7837087, 0, 0.5906186, -45.069733, 3.7024746, -7.301378)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva44" type="StaticBody3D" parent="." unique_id=826466204 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-1.0278407, 0, -0.19305773, 0, 1.0458145, 0, 0.19305773, 0, -1.0278407, 80.798195, 3.3421845, 91.139305)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia46" type="StaticBody3D" parent="." unique_id=1241021813 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.0030213532, 0, -0.9084145, 0, 0.9084195, 0, 0.9084145, 0, 0.0030213532, 172.92833, 1.2020936, 134.64458)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraBaja40" type="StaticBody3D" parent="." unique_id=251864253 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.11777999, 0, -0.9172828, 0, 0.9248134, 0, 0.9172828, 0, -0.11777999, -160.30292, 8.94103, -1.947798)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta45" type="StaticBody3D" parent="." unique_id=9363864 instance=ExtResource("1_gheth")]
+transform = Transform3D(1.0252699, 0, 0.36349997, 0, 1.0878007, 0, -0.36349997, 0, 1.0252699, -3.6955507, 4.0634336, 13.775961)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraCurva45" type="StaticBody3D" parent="." unique_id=623820526 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.26545885, 0, 0.9631549, 0, 0.9990675, 0, -0.9631549, 0, 0.26545885, 122.57976, 13.764233, -63.233448)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva46" type="StaticBody3D" parent="." unique_id=1931417368 instance=ExtResource("3_pn24x")]
+transform = Transform3D(1.0576235, 0, 0.44751802, 0, 1.1484075, 0, -0.44751802, 0, 1.0576235, 32.24554, 3.3049989, 75.2615)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja41" type="StaticBody3D" parent="." unique_id=1759195979 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.39759406, 0, -0.77807343, 0, 0.87377304, 0, 0.77807343, 0, -0.39759406, 5.9944043, 3.4659626, 170.5509)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva47" type="StaticBody3D" parent="." unique_id=743272879 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.5968456, 0, 0.9523168, 0, 1.1238915, 0, -0.9523168, 0, 0.5968456, 194.57104, 2.2043111, 86.716995)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia47" type="StaticBody3D" parent="." unique_id=1935296215 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.23278022, 0, -0.96728235, 0, 0.9948979, 0, 0.96728235, 0, -0.23278022, -89.95508, 12.058118, 132.85004)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraBaja42" type="StaticBody3D" parent="." unique_id=614459414 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.7395996, 0, 0.809003, 0, 1.0961266, 0, -0.809003, 0, 0.7395996, -69.885605, 8.252012, 141.50711)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraBaja43" type="StaticBody3D" parent="." unique_id=886401027 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.866674, 0, -0.40392745, 0, 0.9561805, 0, 0.40392745, 0, -0.866674, -13.906615, 3.7329285, 5.1081076)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta46" type="StaticBody3D" parent="." unique_id=611026965 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.8608284, 0, -0.19874652, 0, 0.8834737, 0, 0.19874652, 0, 0.8608284, -4.7076755, 3.4119081, 27.219444)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja44" type="StaticBody3D" parent="." unique_id=649715504 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.12212304, 0, 1.0685698, 0, 1.0755256, 0, -1.0685698, 0, 0.12212304, 147.65915, 7.6159105, 41.9844)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva48" type="StaticBody3D" parent="." unique_id=502404540 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.890389, 0, 0.46298987, 0, 1.0035697, 0, -0.46298987, 0, -0.890389, -138.39282, 7.749057, 96.51398)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva49" type="StaticBody3D" parent="." unique_id=1105169982 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.58815026, 0, 0.7057992, 0, 0.9187346, 0, -0.7057992, 0, 0.58815026, -30.833273, 3.6174061, -1.7402279)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraAlta47" type="StaticBody3D" parent="." unique_id=1515961002 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.9140745, 0, -0.17100362, 0, 0.9299325, 0, 0.17100362, 0, -0.9140745, 108.12365, 5.226803, 150.06885)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja45" type="StaticBody3D" parent="." unique_id=1481481327 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-1.0359285, 0, 0.09449595, 0, 1.0402294, 0, -0.09449595, 0, -1.0359285, -158.29605, 8.630583, 32.44295)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva50" type="StaticBody3D" parent="." unique_id=1990222214 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.7298578, 0, 0.7506381, 0, 1.0469718, 0, -0.7506381, 0, 0.7298578, 81.84749, 3.3690503, 62.02317)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta48" type="StaticBody3D" parent="." unique_id=557675328 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.8554142, 0, 0.06548024, 0, 0.8579168, 0, -0.06548024, 0, -0.8554142, -155.51515, 8.488033, 61.56355)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta49" type="StaticBody3D" parent="." unique_id=8206584 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.1252682, 0, -0.89683557, 0, 0.9055419, 0, 0.89683557, 0, 0.1252682, -70.880646, 5.6416025, 173.97357)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja46" type="StaticBody3D" parent="." unique_id=714473060 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-1.0998169, 0, -0.18898994, 0, 1.1159365, 0, 0.18898994, 0, -1.0998169, 175.2163, 7.2946715, 36.181053)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia48" type="StaticBody3D" parent="." unique_id=436744460 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.82906157, 0, 0.32408217, 0, 0.890153, 0, -0.32408217, 0, -0.82906157, -24.098297, 3.6428738, 194.01108)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta50" type="StaticBody3D" parent="." unique_id=239051254 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.019576613, 0, 1.0553918, 0, 1.0555733, 0, -1.0553918, 0, 0.019576613, 12.40231, 0.98360646, 218.05939)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraAlta51" type="StaticBody3D" parent="." unique_id=701150576 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.18020958, 0, -0.84176904, 0, 0.86084294, 0, 0.84176904, 0, 0.18020958, 81.77213, 5.1240172, 17.814283)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta52" type="StaticBody3D" parent="." unique_id=285128563 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.32902625, 0, -0.9727555, 0, 1.0268941, 0, 0.9727555, 0, -0.32902625, 10.698841, 3.5034425, 160.086)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraAlta53" type="StaticBody3D" parent="." unique_id=68708306 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.4427737, 0, 0.7355237, 0, 0.85851246, 0, -0.7355237, 0, 0.4427737, -143.15703, 10.493386, -74.21999)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia49" type="StaticBody3D" parent="." unique_id=1131117668 instance=ExtResource("5_37cey")]
+transform = Transform3D(1.0775555, 0, -0.09622281, 0, 1.0818433, 0, 0.09622281, 0, 1.0775555, 31.214382, 3.6079404, 161.21887)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraMedia50" type="StaticBody3D" parent="." unique_id=70364782 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.3266698, 0, 0.92007667, 0, 0.9763474, 0, -0.92007667, 0, -0.3266698, -201.9, 5.7252703, -95.94422)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia51" type="StaticBody3D" parent="." unique_id=1456552275 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.4387126, 0, 0.8175322, 0, 0.9278079, 0, -0.8175322, 0, -0.4387126, 188.97063, 6.177056, 12.732131)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva51" type="StaticBody3D" parent="." unique_id=1926474306 instance=ExtResource("3_pn24x")]
+transform = Transform3D(1.0835056, 0, -0.03653811, 0, 1.0841215, 0, 0.03653811, 0, 1.0835056, 188.47845, 5.0891457, 57.352528)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja47" type="StaticBody3D" parent="." unique_id=995415736 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.42920026, 0, -0.7446041, 0, 0.8594464, 0, 0.7446041, 0, 0.42920026, 123.17289, 6.7505546, -17.353523)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja48" type="StaticBody3D" parent="." unique_id=577045927 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.45836967, 0, 0.9071713, 0, 1.0163969, 0, -0.9071713, 0, -0.45836967, 198.32237, 4.4046636, -23.201067)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja49" type="StaticBody3D" parent="." unique_id=215344492 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.4063263, 0, -0.824515, 0, 0.9191986, 0, 0.824515, 0, 0.4063263, 41.951004, 7.2724566, 2.57609)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraMedia52" type="StaticBody3D" parent="." unique_id=1036903583 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.68970096, 0, 0.6319551, 0, 0.9354436, 0, -0.6319551, 0, 0.68970096, 197.64561, 4.644634, -20.158745)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva52" type="StaticBody3D" parent="." unique_id=293196726 instance=ExtResource("3_pn24x")]
+transform = Transform3D(1.0417852, 0, -0.15153122, 0, 1.052748, 0, 0.15153122, 0, 1.0417852, -188.12509, 2.5129335, 106.102684)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva53" type="StaticBody3D" parent="." unique_id=1768776441 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.62296987, 0, -0.67224026, 0, 0.9165143, 0, 0.67224026, 0, 0.62296987, 162.13315, 8.158813, 12.16119)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva54" type="StaticBody3D" parent="." unique_id=1037273589 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.82933265, 0, 0.31319934, 0, 0.8865024, 0, -0.31319934, 0, -0.82933265, 129.55264, 6.3966007, 41.88415)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva55" type="StaticBody3D" parent="." unique_id=1239743606 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.08655738, 0, 0.89307296, 0, 0.8972578, 0, -0.89307296, 0, -0.08655738, -58.058266, 10.74855, 65.95733)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraAlta54" type="StaticBody3D" parent="." unique_id=1805329657 instance=ExtResource("1_gheth")]
+transform = Transform3D(1.0785553, 0, -0.2583116, 0, 1.1090566, 0, 0.2583116, 0, 1.0785553, 92.82579, 3.8104587, 110.95929)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraMedia53" type="StaticBody3D" parent="." unique_id=1911468974 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.4615735, 0, -0.7743102, 0, 0.9014468, 0, 0.7743102, 0, -0.4615735, 96.5561, 4.793776, 46.109043)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta55" type="StaticBody3D" parent="." unique_id=585265247 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.9220537, 0, 0.15928999, 0, 0.9357117, 0, -0.15928999, 0, 0.9220537, 175.65735, 7.575781, 27.668194)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja50" type="StaticBody3D" parent="." unique_id=1600522283 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.405883, 0, 0.7426626, 0, 0.84633845, 0, -0.7426626, 0, 0.405883, 6.893189, 12.942898, -15.886962)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta56" type="StaticBody3D" parent="." unique_id=395423260 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.9229359, 0, 0.4554428, 0, 1.0291933, 0, -0.4554428, 0, -0.9229359, 33.96145, 1.4857162, 213.31372)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraMedia54" type="StaticBody3D" parent="." unique_id=1655212237 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.63770163, 0, 0.87222, 0, 1.0804772, 0, -0.87222, 0, 0.63770163, 53.742992, 3.670985, 127.49518)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraAlta57" type="StaticBody3D" parent="." unique_id=434977107 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.86944246, 0, 0.28417867, 0, 0.91470635, 0, -0.28417867, 0, -0.86944246, -141.32788, 11.793209, 47.56049)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva56" type="StaticBody3D" parent="." unique_id=2142932268 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.060040742, 0, 0.9374652, 0, 0.9393859, 0, -0.9374652, 0, 0.060040742, 159.39313, 3.8456979, 118.654686)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraAlta58" type="StaticBody3D" parent="." unique_id=362273795 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.9873217, 0, 0.36120299, 0, 1.051319, 0, -0.36120299, 0, -0.9873217, 120.47153, 5.9077497, 40.262497)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraMedia55" type="StaticBody3D" parent="." unique_id=1819037912 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.15871069, 0, -1.0438265, 0, 1.0558232, 0, 1.0438265, 0, 0.15871069, -26.839321, 1.741985, 211.28848)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraMedia56" type="StaticBody3D" parent="." unique_id=983943932 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.8818542, 0, 0.2119834, 0, 0.9069751, 0, -0.2119834, 0, 0.8818542, -155.86612, 4.8788366, 142.88126)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraBaja51" type="StaticBody3D" parent="." unique_id=813041820 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.7589562, 0, 0.6658753, 0, 1.0096556, 0, -0.6658753, 0, -0.7589562, -180.74187, 8.444417, -89.64284)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraMedia57" type="StaticBody3D" parent="." unique_id=622493790 instance=ExtResource("5_37cey")]
+transform = Transform3D(-1.0729129, 0, -0.018281754, 0, 1.0730686, 0, 0.018281754, 0, -1.0729129, -79.49379, 8.014403, 167.15451)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraBaja52" type="StaticBody3D" parent="." unique_id=687551251 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.1634354, 0, -0.95979667, 0, 0.97361225, 0, 0.95979667, 0, 0.1634354, 169.57935, 4.0370913, 96.35319)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva57" type="StaticBody3D" parent="." unique_id=1240904220 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.9303054, 0, -0.5669469, 0, 1.089448, 0, 0.5669469, 0, 0.9303054, 131.66809, 2.0616078, 169.50945)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja53" type="StaticBody3D" parent="." unique_id=608877369 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.89088047, 0, 0.20200026, 0, 0.91349447, 0, -0.20200026, 0, 0.89088047, 173.77272, 2.1160789, 122.58185)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva58" type="StaticBody3D" parent="." unique_id=118444596 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.3547198, 0, 1.008321, 0, 1.0688955, 0, -1.008321, 0, -0.3547198, 54.039005, 3.602062, 180.34442)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia58" type="StaticBody3D" parent="." unique_id=1055745855 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.9695718, 0, -0.3141908, 0, 1.0192082, 0, 0.3141908, 0, 0.9695718, 136.93848, 10.505241, -60.68753)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia59" type="StaticBody3D" parent="." unique_id=517292373 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.6419425, 0, -0.85307986, 0, 1.0676308, 0, 0.85307986, 0, -0.6419425, 56.264774, 4.0171027, 163.48239)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraBaja54" type="StaticBody3D" parent="." unique_id=537494581 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.9490232, 0, 0.068727925, 0, 0.9515086, 0, -0.068727925, 0, -0.9490232, -125.74345, 12.525905, 137.91554)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva59" type="StaticBody3D" parent="." unique_id=335642921 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.087300844, 0, -0.9510468, 0, 0.9550453, 0, 0.9510468, 0, -0.087300844, -15.781903, 2.4169543, 205.76842)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraMedia60" type="StaticBody3D" parent="." unique_id=479085794 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.7442355, 0, -0.56124496, 0, 0.9321386, 0, 0.56124496, 0, -0.7442355, -84.73375, 5.1630774, 43.77368)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia61" type="StaticBody3D" parent="." unique_id=1828411457 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.8612011, 0, 0.22006318, 0, 0.888873, 0, -0.22006318, 0, -0.8612011, -1.0217499, 3.4333045, 50.739983)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta59" type="StaticBody3D" parent="." unique_id=1846450459 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.8644644, 0, 0.014930005, 0, 0.8645933, 0, -0.014930005, 0, 0.8644644, -74.4576, 10.419155, -48.456413)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia62" type="StaticBody3D" parent="." unique_id=1271919285 instance=ExtResource("5_37cey")]
+transform = Transform3D(1.0011622, 0, 0.44673324, 0, 1.0963104, 0, -0.44673324, 0, 1.0011622, -3.9700427, 3.6958897, 184.71045)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva60" type="StaticBody3D" parent="." unique_id=1751978373 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.94027567, 0, -0.48675326, 0, 1.0587951, 0, 0.48675326, 0, -0.94027567, 117.65281, 6.0250854, -8.246581)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja55" type="StaticBody3D" parent="." unique_id=160236990 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.57485044, 0, -0.6414088, 0, 0.861312, 0, 0.6414088, 0, -0.57485044, 20.776545, 6.432492, 7.2268734)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja56" type="StaticBody3D" parent="." unique_id=384258008 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.9224421, 0, -0.38381597, 0, 0.99910665, 0, 0.38381597, 0, 0.9224421, 32.777054, 3.3508399, 77.858635)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraMedia63" type="StaticBody3D" parent="." unique_id=507209947 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.9683656, 0, -0.3802114, 0, 1.0403329, 0, 0.3802114, 0, 0.9683656, -93.4761, 8.0575905, 70.34766)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraAlta60" type="StaticBody3D" parent="." unique_id=1471564160 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.96871984, 0, 0.36193895, 0, 1.0341266, 0, -0.36193895, 0, -0.96871984, 57.91628, 4.671971, 33.33308)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja57" type="StaticBody3D" parent="." unique_id=6364182 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.51327187, 0, -0.77787006, 0, 0.9319495, 0, 0.77787006, 0, 0.51327187, 166.42282, 4.6511955, 84.07753)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja58" type="StaticBody3D" parent="." unique_id=1074776928 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.14001139, 0, -1.0288324, 0, 1.0383157, 0, 1.0288324, 0, -0.14001139, -59.69671, 10.764313, 57.46733)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta61" type="StaticBody3D" parent="." unique_id=1356520163 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.8180551, 0, 0.41121688, 0, 0.9155946, 0, -0.41121688, 0, 0.8180551, 52.65784, 3.5096688, 114.74747)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia64" type="StaticBody3D" parent="." unique_id=1424301686 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.11302722, 0, -0.93438095, 0, 0.94119227, 0, 0.93438095, 0, 0.11302722, 32.260975, 3.308888, 90.05751)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia65" type="StaticBody3D" parent="." unique_id=1605507942 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.80705637, 0, 0.6571533, 0, 1.0407643, 0, -0.6571533, 0, -0.80705637, 110.16373, 12.351538, -154.86354)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva61" type="StaticBody3D" parent="." unique_id=1376400145 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.8129544, 0, -0.7542845, 0, 1.1089815, 0, 0.7542845, 0, -0.8129544, 102.518166, 7.522057, -17.945423)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja59" type="StaticBody3D" parent="." unique_id=683717884 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.6040221, 0, -0.715233, 0, 0.9361629, 0, 0.715233, 0, -0.6040221, 38.32907, 3.2044053, 178.82005)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva62" type="StaticBody3D" parent="." unique_id=1764713533 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.89672405, 0, -0.0829252, 0, 0.9005501, 0, 0.0829252, 0, 0.89672405, -40.508476, 10.998345, 104.341415)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraBaja60" type="StaticBody3D" parent="." unique_id=1173171645 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.09984829, 0, -0.8568069, 0, 0.86260515, 0, 0.8568069, 0, -0.09984829, -133.41852, 7.5650396, -18.66026)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva63" type="StaticBody3D" parent="." unique_id=97968854 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-1.0132228, 0, -0.31588882, 0, 1.0613229, 0, 0.31588882, 0, -1.0132228, 73.60454, 3.348557, 110.18732)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva64" type="StaticBody3D" parent="." unique_id=358754504 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.22748473, 0, -1.0573738, 0, 1.0815676, 0, 1.0573738, 0, -0.22748473, 158.49211, 8.071408, -54.76296)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta62" type="StaticBody3D" parent="." unique_id=1560360087 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.7292754, 0, 0.7217646, 0, 1.026054, 0, -0.7217646, 0, -0.7292754, -167.57681, 8.528512, 60.749947)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraAlta63" type="StaticBody3D" parent="." unique_id=426997586 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.40927815, 0, 0.9190457, 0, 1.0060585, 0, -0.9190457, 0, 0.40927815, 96.497765, 5.3178186, 20.745415)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja61" type="StaticBody3D" parent="." unique_id=1815952278 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.08923438, 0, -0.9071891, 0, 0.9115672, 0, 0.9071891, 0, -0.08923438, -9.561935, 3.6061094, 167.17046)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva65" type="StaticBody3D" parent="." unique_id=558240766 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.32040507, 0, 1.059704, 0, 1.1070826, 0, -1.059704, 0, -0.32040507, -135.8793, 4.0916457, 156.65477)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva66" type="StaticBody3D" parent="." unique_id=1234771696 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.7466221, 0, 0.6958843, 0, 1.0206368, 0, -0.6958843, 0, 0.7466221, 78.30602, 5.0462584, 25.952839)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia66" type="StaticBody3D" parent="." unique_id=268855727 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.81490546, 0, -0.45244968, 0, 0.93208456, 0, 0.45244968, 0, 0.81490546, -13.361486, 3.36429, 191.31247)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta64" type="StaticBody3D" parent="." unique_id=75809004 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.67141193, 0, -0.7076277, 0, 0.97546446, 0, 0.7076277, 0, -0.67141193, -190.44427, 5.3573785, -78.28108)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraMedia67" type="StaticBody3D" parent="." unique_id=1705496258 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.30693042, 0, 0.93545365, 0, 0.98452014, 0, -0.93545365, 0, -0.30693042, -101.51198, 1.1582483, 193.03174)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia68" type="StaticBody3D" parent="." unique_id=1774012566 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.47278857, 0, 0.84088343, 0, 0.96468335, 0, -0.84088343, 0, -0.47278857, 142.24094, 4.0501823, 88.76083)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva67" type="StaticBody3D" parent="." unique_id=1050508044 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.6654907, 0, 0.91901046, 0, 1.1346622, 0, -0.91901046, 0, 0.6654907, 32.621532, 3.2729468, 72.48328)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta65" type="StaticBody3D" parent="." unique_id=416550147 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.48458388, 0, -0.93040437, 0, 1.0490347, 0, 0.93040437, 0, -0.48458388, 31.11801, 3.7527194, 126.59889)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraCurva68" type="StaticBody3D" parent="." unique_id=1292473760 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.45775208, 0, -0.8280662, 0, 0.9461662, 0, 0.8280662, 0, 0.45775208, 168.13106, 6.2636833, 60.055424)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraAlta66" type="StaticBody3D" parent="." unique_id=1650266505 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.07184756, 0, -0.95164824, 0, 0.95435655, 0, 0.95164824, 0, 0.07184756, 54.549828, 3.4009032, 55.11149)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraAlta67" type="StaticBody3D" parent="." unique_id=261516291 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.9549927, 0, -0.18863699, 0, 0.97344494, 0, 0.18863699, 0, 0.9549927, 10.5395775, 5.0304813, 13.142498)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraCurva69" type="StaticBody3D" parent="." unique_id=1827930478 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.6026433, 0, -0.9052616, 0, 1.0875098, 0, 0.9052616, 0, -0.6026433, 163.40466, 7.0790257, -37.94068)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja62" type="StaticBody3D" parent="." unique_id=711761026 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.4552352, 0, -0.86874443, 0, 0.98079354, 0, 0.86874443, 0, 0.4552352, -15.051037, 5.4195304, 95.12995)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva70" type="StaticBody3D" parent="." unique_id=1442494046 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.1403561, 0, 1.0024023, 0, 1.0121809, 0, -1.0024023, 0, 0.1403561, 143.25966, 8.7881775, -137.7942)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraBaja63" type="StaticBody3D" parent="." unique_id=1312399465 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.8272664, 0, 0.57263064, 0, 1.006119, 0, -0.57263064, 0, 0.8272664, -157.50903, 8.324425, 29.587101)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja64" type="StaticBody3D" parent="." unique_id=1763810132 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.66748494, 0, 0.5554465, 0, 0.8683645, 0, -0.5554465, 0, -0.66748494, -213.08783, 2.0975077, -17.642004)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta68" type="StaticBody3D" parent="." unique_id=1500336624 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.1655974, 0, 0.9796753, 0, 0.9935725, 0, -0.9796753, 0, -0.1655974, -84.73424, 12.007002, 126.46439)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraMedia69" type="StaticBody3D" parent="." unique_id=116715170 instance=ExtResource("5_37cey")]
+transform = Transform3D(-1.0078185, 0, 0.35299003, 0, 1.0678483, 0, -0.35299003, 0, -1.0078185, 70.37435, 3.7427566, 65.83457)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraBaja65" type="StaticBody3D" parent="." unique_id=970120406 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.93203384, 0, 0.39229566, 0, 1.0112284, 0, -0.39229566, 0, 0.93203384, -166.40521, 9.1277685, 2.6908777)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja66" type="StaticBody3D" parent="." unique_id=610149317 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.71764076, 0, -0.4710841, 0, 0.8584454, 0, 0.4710841, 0, 0.71764076, 171.21883, 6.617655, -33.65786)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta69" type="StaticBody3D" parent="." unique_id=1480774035 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.57730144, 0, -0.6538457, 0, 0.87223345, 0, 0.6538457, 0, -0.57730144, 106.143814, 4.555917, 53.661495)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja67" type="StaticBody3D" parent="." unique_id=2064609835 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.33044723, 0, 1.0146443, 0, 1.0670981, 0, -1.0146443, 0, 0.33044723, -172.44646, 8.094737, -0.48348102)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraBaja68" type="StaticBody3D" parent="." unique_id=1839605394 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.7713928, 0, 0.3867307, 0, 0.8629064, 0, -0.3867307, 0, -0.7713928, 143.93965, 5.3915, 63.401608)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraMedia70" type="StaticBody3D" parent="." unique_id=285809502 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.9506977, 0, 0.53922814, 0, 1.0929744, 0, -0.53922814, 0, -0.9506977, 44.101482, 6.1864095, 15.374229)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraMedia71" type="StaticBody3D" parent="." unique_id=580488851 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.5721546, 0, -0.9312333, 0, 1.0929576, 0, 0.9312333, 0, -0.5721546, -196.97818, 4.5285563, -78.60371)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraMedia72" type="StaticBody3D" parent="." unique_id=826949754 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.28630364, 0, 0.8381972, 0, 0.88574505, 0, -0.8381972, 0, -0.28630364, 142.71666, 11.966643, -76.14279)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraBaja69" type="StaticBody3D" parent="." unique_id=105034272 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.42457995, 0, 1.0167133, 0, 1.1018049, 0, -1.0167133, 0, 0.42457995, -76.315216, 5.6880703, 53.079617)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia73" type="StaticBody3D" parent="." unique_id=684801575 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.76210314, 0, -0.6775501, 0, 1.0197427, 0, 0.6775501, 0, 0.76210314, 151.91316, 10.108556, -74.382324)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraBaja70" type="StaticBody3D" parent="." unique_id=1937533940 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.66220677, 0, -0.6210295, 0, 0.90785205, 0, 0.6210295, 0, -0.66220677, 93.927055, 4.263098, 53.784397)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraCurva71" type="StaticBody3D" parent="." unique_id=1710166200 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.780516, 0, 0.827174, 0, 1.1372871, 0, -0.827174, 0, -0.780516, -113.39241, 1.9670086, 183.42763)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta70" type="StaticBody3D" parent="." unique_id=918771789 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.28819573, 0, -0.96494097, 0, 1.007059, 0, 0.96494097, 0, -0.28819573, 3.77883, 4.367821, 102.215744)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraAlta71" type="StaticBody3D" parent="." unique_id=2007160351 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.50805265, 0, 0.6999918, 0, 0.8649313, 0, -0.6999918, 0, 0.50805265, 146.62091, 4.8354964, 74.523796)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraCurva72" type="StaticBody3D" parent="." unique_id=1363918930 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.10907697, 0, 1.1219419, 0, 1.1272318, 0, -1.1219419, 0, 0.10907697, 83.677765, 5.01937, 145.1333)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta72" type="StaticBody3D" parent="." unique_id=1658959732 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.6516074, 0, 0.6128892, 0, 0.8945531, 0, -0.6128892, 0, -0.6516074, 150.05104, 7.9943533, 26.588894)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta73" type="StaticBody3D" parent="." unique_id=221400558 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.4796763, 0, 1.0010124, 0, 1.1100068, 0, -1.0010124, 0, 0.4796763, 122.731804, 10.393697, -46.78804)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraAlta74" type="StaticBody3D" parent="." unique_id=1634185768 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.89579284, 0, -0.10425199, 0, 0.90183884, 0, 0.10425199, 0, 0.89579284, 145.20248, 7.793546, 11.875935)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja71" type="StaticBody3D" parent="." unique_id=1649607398 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.98453915, 0, 0.42690122, 0, 1.0731086, 0, -0.42690122, 0, 0.98453915, 124.255646, 9.369505, -40.956898)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva73" type="StaticBody3D" parent="." unique_id=183080189 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.07583736, 0, 0.9740376, 0, 0.97698545, 0, -0.9740376, 0, 0.07583736, 121.657265, 12.301323, -54.971848)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraBaja72" type="StaticBody3D" parent="." unique_id=762279736 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.09486981, 0, -0.9077314, 0, 0.91267556, 0, 0.9077314, 0, -0.09486981, -219.91231, 0.98277104, 10.2182455)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja73" type="StaticBody3D" parent="." unique_id=1382366661 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.09419226, 0, 0.9505891, 0, 0.9552444, 0, -0.9505891, 0, -0.09419226, 45.474262, 3.3163054, 56.754288)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta75" type="StaticBody3D" parent="." unique_id=710303630 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.4425382, 0, -0.8977402, 0, 1.0008883, 0, 0.8977402, 0, -0.4425382, -78.63145, 8.079749, 164.68103)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja74" type="StaticBody3D" parent="." unique_id=1933099936 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.62749946, 0, -0.9187, 0, 1.112549, 0, 0.9187, 0, 0.62749946, 37.653038, 3.4939167, 49.287674)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva74" type="StaticBody3D" parent="." unique_id=1862333469 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.8920563, 0, 0.6932092, 0, 1.129736, 0, -0.6932092, 0, 0.8920563, 109.66513, 4.954008, 137.78615)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia74" type="StaticBody3D" parent="." unique_id=309144550 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.50739986, 0, -0.73344755, 0, 0.89185196, 0, 0.73344755, 0, -0.50739986, 99.461914, 5.449129, 151.23253)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva75" type="StaticBody3D" parent="." unique_id=1621637450 instance=ExtResource("3_pn24x")]
+transform = Transform3D(-0.20302211, 0, 1.0394893, 0, 1.0591298, 0, -1.0394893, 0, -0.20302211, 176.26566, 7.0092053, -0.81139374)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta76" type="StaticBody3D" parent="." unique_id=1074995128 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.3365422, 0, 0.93677795, 0, 0.99539614, 0, -0.93677795, 0, 0.3365422, 18.351091, 3.4829662, 111.59904)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja75" type="StaticBody3D" parent="." unique_id=1716264769 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.8824672, 0, -0.49090046, 0, 1.0098176, 0, 0.49090046, 0, -0.8824672, 57.49654, 3.3835812, 111.45247)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta77" type="StaticBody3D" parent="." unique_id=1577843786 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.6955332, 0, -0.5707968, 0, 0.89976406, 0, 0.5707968, 0, -0.6955332, -176.45631, 6.1628695, 107.957504)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia75" type="StaticBody3D" parent="." unique_id=62537793 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.14848267, 0, 0.96819437, 0, 0.9795139, 0, -0.96819437, 0, -0.14848267, -115.5066, 7.07721, -8.6878195)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta78" type="StaticBody3D" parent="." unique_id=482785216 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.8965315, 0, 0.09099207, 0, 0.90113723, 0, -0.09099207, 0, -0.8965315, -206.5884, 4.077053, -91.075516)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraMedia76" type="StaticBody3D" parent="." unique_id=1817188729 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.26771733, 0, 0.85001546, 0, 0.89117837, 0, -0.85001546, 0, -0.26771733, 24.794687, 3.4995806, 116.48331)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia77" type="StaticBody3D" parent="." unique_id=579216713 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.13043837, 0, -0.8968869, 0, 0.90632236, 0, 0.8968869, 0, -0.13043837, 59.01509, 3.488973, 98.3118)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia78" type="StaticBody3D" parent="." unique_id=1226127574 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.33965328, 0, 0.90999544, 0, 0.97131664, 0, -0.90999544, 0, 0.33965328, 21.299122, 5.759212, 13.0525)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia79" type="StaticBody3D" parent="." unique_id=559296123 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.027802952, 0, -0.96407455, 0, 0.96447533, 0, 0.96407455, 0, 0.027802952, 118.37299, 3.6741033, 85.56359)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva76" type="StaticBody3D" parent="." unique_id=412434994 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.09317512, 0, 1.1475891, 0, 1.1513654, 0, -1.1475891, 0, 0.09317512, -7.5495415, 3.6968906, 163.32042)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja76" type="StaticBody3D" parent="." unique_id=584875254 instance=ExtResource("4_g3pro")]
+transform = Transform3D(1.1029251, 0, -0.17286271, 0, 1.1163894, 0, 0.17286271, 0, 1.1029251, -7.611073, 3.8637445, 67.49881)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia80" type="StaticBody3D" parent="." unique_id=1543307693 instance=ExtResource("5_37cey")]
+transform = Transform3D(0.4529131, 0, -0.84996057, 0, 0.96310085, 0, 0.84996057, 0, 0.4529131, -172.45653, 9.111115, 39.0554)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta79" type="StaticBody3D" parent="." unique_id=1143560166 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.6435499, 0, 0.7039288, 0, 0.9537674, 0, -0.7039288, 0, -0.6435499, -62.638542, 6.18667, -15.305565)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja77" type="StaticBody3D" parent="." unique_id=1311123018 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.8714672, 0, -0.51711196, 0, 1.013341, 0, 0.51711196, 0, -0.8714672, -5.2157016, 4.1537976, 84.20475)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraMedia81" type="StaticBody3D" parent="." unique_id=1050463017 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.27160373, 0, 0.9195744, 0, 0.958846, 0, -0.9195744, 0, -0.27160373, 172.07802, 6.5021152, -28.097902)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta80" type="StaticBody3D" parent="." unique_id=118465272 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.9646851, 0, 0.37125638, 0, 1.0336579, 0, -0.37125638, 0, -0.9646851, -7.9379144, 3.672075, 12.724132)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraBaja78" type="StaticBody3D" parent="." unique_id=455381458 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.14369313, 0, 1.0796645, 0, 1.0891846, 0, -1.0796645, 0, 0.14369313, -51.728596, 4.5490966, 26.571972)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva77" type="StaticBody3D" parent="." unique_id=159698523 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.9799737, 0, -0.13145506, 0, 0.9887512, 0, 0.13145506, 0, 0.9799737, 163.75674, 8.464536, -95.40563)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+madera = 2
+
+[node name="PalmeraCurva78" type="StaticBody3D" parent="." unique_id=348037583 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.5769072, 0, -0.9353209, 0, 1.09893, 0, 0.9353209, 0, 0.5769072, -109.29855, 13.289283, 125.91638)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja79" type="StaticBody3D" parent="." unique_id=472133320 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.55295753, 0, -0.6907615, 0, 0.88482404, 0, 0.6907615, 0, -0.55295753, -27.622467, 5.8273244, 64.28732)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja80" type="StaticBody3D" parent="." unique_id=166557762 instance=ExtResource("4_g3pro")]
+transform = Transform3D(0.21123539, 0, -0.8267335, 0, 0.8532929, 0, 0.8267335, 0, 0.21123539, 92.2071, 3.4298615, 104.7294)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraBaja81" type="StaticBody3D" parent="." unique_id=664486358 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.6460229, 0, -0.5425068, 0, 0.84359896, 0, 0.5425068, 0, -0.6460229, -165.28975, 8.974419, 22.387203)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraMedia82" type="StaticBody3D" parent="." unique_id=228657409 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.43735963, 0, -0.8261111, 0, 0.9347422, 0, 0.8261111, 0, -0.43735963, -203.27225, 4.203277, -86.63673)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia83" type="StaticBody3D" parent="." unique_id=262536401 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.91808075, 0, 0.33419678, 0, 0.97701573, 0, -0.33419678, 0, -0.91808075, 44.932648, 4.2677264, 34.47354)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraMedia84" type="StaticBody3D" parent="." unique_id=869907255 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.9992542, 0, 0.18451245, 0, 1.0161465, 0, -0.18451245, 0, -0.9992542, 143.8446, 7.5637136, 7.0917773)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraAlta81" type="StaticBody3D" parent="." unique_id=2128205830 instance=ExtResource("1_gheth")]
+transform = Transform3D(1.0093617, 0, -0.25889423, 0, 1.0420352, 0, 0.25889423, 0, 1.0093617, -89.80505, 5.4991574, 31.162458)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 4
+
+[node name="PalmeraMedia85" type="StaticBody3D" parent="." unique_id=1467456662 instance=ExtResource("5_37cey")]
+transform = Transform3D(-0.117131904, 0, -0.984854, 0, 0.991795, 0, 0.984854, 0, -0.117131904, 91.585045, 1.088478, 200.12344)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2
+
+[node name="PalmeraCurva79" type="StaticBody3D" parent="." unique_id=266309010 instance=ExtResource("3_pn24x")]
+transform = Transform3D(0.23508294, 0, -1.0996429, 0, 1.1244904, 0, 1.0996429, 0, 0.23508294, -190.06758, 3.6558557, 81.32601)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja82" type="StaticBody3D" parent="." unique_id=198259653 instance=ExtResource("4_g3pro")]
+transform = Transform3D(-0.10003101, 0, 0.8439263, 0, 0.84983397, 0, -0.8439263, 0, -0.10003101, 60.86734, 5.0275035, 24.620823)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 1
+
+[node name="PalmeraAlta82" type="StaticBody3D" parent="." unique_id=1180891345 instance=ExtResource("1_gheth")]
+transform = Transform3D(0.8907076, 0, 0.19911185, 0, 0.9126914, 0, -0.19911185, 0, 0.8907076, -17.31405, 3.8349545, 16.860281)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraAlta83" type="StaticBody3D" parent="." unique_id=1177703440 instance=ExtResource("1_gheth")]
+transform = Transform3D(-0.7608757, 0, 0.5350201, 0, 0.9301497, 0, -0.5350201, 0, -0.7608757, -82.174904, 2.4021301, 192.56155)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+
+[node name="PalmeraBaja83" type="StaticBody3D" parent="." unique_id=1485547986 instance=ExtResource("4_g3pro")]
+transform = Transform3D(1.0353676, 0, 0.3476169, 0, 1.0921646, 0, -0.3476169, 0, 1.0353676, 12.486938, 3.4704628, 151.32597)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_kgler")
+golpes_para_caer = 2
+madera = 2

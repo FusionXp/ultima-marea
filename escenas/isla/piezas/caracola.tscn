@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://modelos/isla/caracola.res" id="1_m5v24"]
+
+[node name="Caracola" type="Node3D" unique_id=1147075028]
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=358115352]
+visibility_range_end = 35.0
+mesh = ExtResource("1_m5v24")

@@ -1,0 +1,52 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://escenas/ventana.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/pausa.gd" id="2"]
+
+[node name="Pausa" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Papel" parent="." index="1"]
+offset_left = -310.0
+offset_top = -340.0
+offset_right = 310.0
+offset_bottom = 340.0
+
+[node name="Titulo" parent="Papel/Margen/Columna" index="0"]
+text = "Pausa"
+
+[node name="Nota" type="Label" parent="Papel/Margen/Columna"]
+layout_mode = 2
+theme_type_variation = &"Tinta"
+text = "La partida se guarda al dormir y al cumplir un objetivo."
+autowrap_mode = 3
+
+[node name="Botones" type="VBoxContainer" parent="Papel/Margen/Columna"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_constants/separation = 14
+
+[node name="Seguir" type="Button" parent="Papel/Margen/Columna/Botones"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 62)
+text = "Continuar"
+
+[node name="Ajustes" type="Button" parent="Papel/Margen/Columna/Botones"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 62)
+text = "Ajustes"
+
+[node name="Controles" type="Button" parent="Papel/Margen/Columna/Botones"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 62)
+text = "Controles"
+
+[node name="Menu" type="Button" parent="Papel/Margen/Columna/Botones"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 62)
+text = "Menú principal"
+
+[node name="Salir" type="Button" parent="Papel/Margen/Columna/Botones"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 62)
+text = "Salir del juego"

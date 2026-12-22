@@ -1,0 +1,154 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://escenas/ventana.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/ventana_ajustes.gd" id="2"]
+
+[node name="Ajustes" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Papel" parent="." index="1"]
+offset_left = -500.0
+offset_top = -380.0
+offset_right = 500.0
+offset_bottom = 380.0
+
+[node name="Titulo" parent="Papel/Margen/Columna" index="0"]
+text = "Ajustes"
+
+[node name="Lista" type="VBoxContainer" parent="Papel/Margen/Columna"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="General" type="HBoxContainer" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 52)
+theme_override_constants/separation = 24
+
+[node name="Nombre" type="Label" parent="Papel/Margen/Columna/Lista/General"]
+layout_mode = 2
+custom_minimum_size = Vector2(330, 0)
+theme_type_variation = &"Tinta"
+text = "Volumen general"
+
+[node name="Barra" type="HSlider" parent="Papel/Margen/Columna/Lista/General"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+min_value = 0.0
+max_value = 1.0
+step = 0.05
+
+[node name="Valor" type="Label" parent="Papel/Margen/Columna/Lista/General"]
+layout_mode = 2
+custom_minimum_size = Vector2(90, 0)
+theme_type_variation = &"Tinta"
+horizontal_alignment = 2
+
+[node name="Musica" type="HBoxContainer" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 52)
+theme_override_constants/separation = 24
+
+[node name="Nombre" type="Label" parent="Papel/Margen/Columna/Lista/Musica"]
+layout_mode = 2
+custom_minimum_size = Vector2(330, 0)
+theme_type_variation = &"Tinta"
+text = "Volumen de la música"
+
+[node name="Barra" type="HSlider" parent="Papel/Margen/Columna/Lista/Musica"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+min_value = 0.0
+max_value = 1.0
+step = 0.05
+
+[node name="Valor" type="Label" parent="Papel/Margen/Columna/Lista/Musica"]
+layout_mode = 2
+custom_minimum_size = Vector2(90, 0)
+theme_type_variation = &"Tinta"
+horizontal_alignment = 2
+
+[node name="Raton" type="HBoxContainer" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 52)
+theme_override_constants/separation = 24
+
+[node name="Nombre" type="Label" parent="Papel/Margen/Columna/Lista/Raton"]
+layout_mode = 2
+custom_minimum_size = Vector2(330, 0)
+theme_type_variation = &"Tinta"
+text = "Sensibilidad del ratón"
+
+[node name="Barra" type="HSlider" parent="Papel/Margen/Columna/Lista/Raton"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+min_value = 0.2
+max_value = 3.0
+step = 0.05
+
+[node name="Valor" type="Label" parent="Papel/Margen/Columna/Lista/Raton"]
+layout_mode = 2
+custom_minimum_size = Vector2(90, 0)
+theme_type_variation = &"Tinta"
+horizontal_alignment = 2
+
+[node name="Calidad" type="HBoxContainer" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 52)
+theme_override_constants/separation = 24
+
+[node name="Nombre" type="Label" parent="Papel/Margen/Columna/Lista/Calidad"]
+layout_mode = 2
+custom_minimum_size = Vector2(330, 0)
+theme_type_variation = &"Tinta"
+text = "Calidad gráfica"
+
+[node name="Boton" type="Button" parent="Papel/Margen/Columna/Lista/Calidad"]
+layout_mode = 2
+custom_minimum_size = Vector2(210, 0)
+
+[node name="Pantalla" type="HBoxContainer" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 52)
+theme_override_constants/separation = 24
+
+[node name="Nombre" type="Label" parent="Papel/Margen/Columna/Lista/Pantalla"]
+layout_mode = 2
+custom_minimum_size = Vector2(330, 0)
+theme_type_variation = &"Tinta"
+text = "Pantalla"
+
+[node name="Boton" type="Button" parent="Papel/Margen/Columna/Lista/Pantalla"]
+layout_mode = 2
+custom_minimum_size = Vector2(210, 0)
+
+[node name="Subtitulos" type="HBoxContainer" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 52)
+theme_override_constants/separation = 24
+
+[node name="Nombre" type="Label" parent="Papel/Margen/Columna/Lista/Subtitulos"]
+layout_mode = 2
+custom_minimum_size = Vector2(330, 0)
+theme_type_variation = &"Tinta"
+text = "Tamaño de subtítulos"
+
+[node name="Boton" type="Button" parent="Papel/Margen/Columna/Lista/Subtitulos"]
+layout_mode = 2
+custom_minimum_size = Vector2(210, 0)
+
+[node name="Muestra" type="Label" parent="Papel/Margen/Columna/Lista/Subtitulos"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"Tinta"
+text = "Así se verán"
+horizontal_alignment = 1
+
+[node name="Volver" type="Button" parent="Papel/Margen/Columna"]
+layout_mode = 2
+custom_minimum_size = Vector2(200, 0)
+size_flags_horizontal = 8
+text = "Volver"

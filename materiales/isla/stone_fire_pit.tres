@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/stone_fire_pit_color.jpg" id="1_v5sk6"]
+[ext_resource type="Texture2D" path="res://texturas/isla/stone_fire_pit_normal.jpg" id="2_06ivo"]
+[ext_resource type="Texture2D" path="res://texturas/isla/stone_fire_pit_orm.jpg" id="3_7p0ua"]
+
+[resource]
+resource_name = "stone_fire_pit"
+albedo_texture = ExtResource("1_v5sk6")
+orm_texture = ExtResource("3_7p0ua")
+normal_enabled = true
+normal_texture = ExtResource("2_06ivo")

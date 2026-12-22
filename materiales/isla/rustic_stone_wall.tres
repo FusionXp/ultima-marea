@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/rustic_stone_wall_color.jpg" id="1_nmp0v"]
+[ext_resource type="Texture2D" path="res://texturas/isla/rustic_stone_wall_normal.jpg" id="2_kua5r"]
+[ext_resource type="Texture2D" path="res://texturas/isla/rustic_stone_wall_orm.jpg" id="3_d2ock"]
+
+[resource]
+resource_name = "rustic_stone_wall"
+albedo_texture = ExtResource("1_nmp0v")
+orm_texture = ExtResource("3_d2ock")
+normal_enabled = true
+normal_texture = ExtResource("2_kua5r")

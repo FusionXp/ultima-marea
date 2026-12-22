@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://materiales/hojas.gdshader" id="1_s2i7d"]
+[ext_resource type="Texture2D" path="res://texturas/isla/anthurium_botany_01_color.png" id="2_70bqy"]
+[ext_resource type="Texture2D" path="res://texturas/isla/anthurium_botany_01_normal.jpg" id="3_1fol2"]
+
+[resource]
+resource_name = "anthurium_botany_01"
+render_priority = 0
+shader = ExtResource("1_s2i7d")
+shader_parameter/dibujo = ExtResource("2_70bqy")
+shader_parameter/relieve = ExtResource("3_1fol2")
+shader_parameter/tinte = Color(1, 1, 1, 1)
+shader_parameter/fuerza_relieve = null
+shader_parameter/corte = null
+shader_parameter/viento = 0.12

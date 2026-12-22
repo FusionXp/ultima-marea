@@ -1,0 +1,435 @@
+[gd_scene format=4]
+
+[ext_resource type="Script" path="res://scripts/isla.gd" id="1_uk3ca"]
+[ext_resource type="PackedScene" path="res://escenas/isla/terreno.tscn" id="2_q7cdj"]
+[ext_resource type="Script" path="res://scripts/terreno.gd" id="3_2tcfv"]
+[ext_resource type="Shape3D" path="res://modelos/isla/terreno_choque.res" id="4_jogxj"]
+[ext_resource type="Image" path="res://modelos/isla/agua_dulce.res" id="5_tmnh2"]
+[ext_resource type="PackedScene" path="res://escenas/isla/agua.tscn" id="6_pga7k"]
+[ext_resource type="PackedScene" path="res://escenas/isla/rocas.tscn" id="7_kwwl1"]
+[ext_resource type="PackedScene" path="res://escenas/isla/palmeras.tscn" id="8_f0sxi"]
+[ext_resource type="PackedScene" path="res://escenas/isla/selva.tscn" id="9_y5n6s"]
+[ext_resource type="PackedScene" path="res://escenas/isla/manglar.tscn" id="10_ppf6l"]
+[ext_resource type="PackedScene" path="res://escenas/isla/matas.scn" id="11_iyhur"]
+[ext_resource type="PackedScene" path="res://escenas/isla/hierba.scn" id="12_dat68"]
+[ext_resource type="PackedScene" path="res://escenas/isla/cuevas.tscn" id="13_6stmw"]
+[ext_resource type="PackedScene" path="res://escenas/isla/faro.tscn" id="14_7348r"]
+[ext_resource type="PackedScene" path="res://escenas/isla/bunker.tscn" id="15_b2kix"]
+[ext_resource type="PackedScene" path="res://escenas/isla/barco.tscn" id="16_65cq7"]
+[ext_resource type="PackedScene" path="res://escenas/isla/campamento.tscn" id="17_6dm66"]
+[ext_resource type="PackedScene" path="res://escenas/isla/sueltos.tscn" id="18_svmbp"]
+[ext_resource type="PackedScene" path="res://escenas/isla/cocos.tscn" id="19_guhgf"]
+[ext_resource type="PackedScene" path="res://escenas/isla/hallazgos.tscn" id="20_y726n"]
+[ext_resource type="PackedScene" path="res://escenas/isla/diarios.tscn" id="21_g8hh2"]
+[ext_resource type="Script" path="res://scripts/reloj.gd" id="22_gqrf8"]
+[ext_resource type="Shader" path="res://materiales/cielo_isla.gdshader" id="23_c8ohq"]
+[ext_resource type="Texture2D" path="res://materiales/isla/ruido.tres" id="24_xmakw"]
+[ext_resource type="Script" path="res://scripts/clima.gd" id="25_v5n2u"]
+[ext_resource type="Script" path="res://scripts/puestos.gd" id="26_507o1"]
+[ext_resource type="Script" path="res://scripts/marea.gd" id="27_1h4px"]
+[ext_resource type="PackedScene" path="res://escenas/jugador.tscn" id="28_drl83"]
+[ext_resource type="Script" path="res://scripts/jugador.gd" id="29_koyvm"]
+[ext_resource type="PackedScene" path="res://escenas/hud.tscn" id="30_mp8cr"]
+[ext_resource type="Script" path="res://scripts/hud.gd" id="31_dsl3m"]
+[ext_resource type="Script" path="res://scripts/caminos.gd" id="32_eugfs"]
+[ext_resource type="Script" path="res://scripts/constructor.gd" id="33_kosrh"]
+[ext_resource type="PackedScene" path="res://escenas/bigotes.tscn" id="34_dytfa"]
+[ext_resource type="Script" path="res://scripts/bigotes.gd" id="35_nkv6j"]
+[ext_resource type="Script" path="res://scripts/sonido_ambiente.gd" id="36_qmnxw"]
+[ext_resource type="AudioStream" path="res://sonidos/playa_olas.mp3" id="37_rayxi"]
+[ext_resource type="AudioStream" path="res://sonidos/selva_aves.mp3" id="38_hvj2p"]
+[ext_resource type="AudioStream" path="res://sonidos/selva_noche.mp3" id="39_mrryf"]
+[ext_resource type="AudioStream" path="res://sonidos/selva_ranas.mp3" id="40_2cri0"]
+[ext_resource type="AudioStream" path="res://sonidos/rio.mp3" id="41_ob5xh"]
+[ext_resource type="AudioStream" path="res://sonidos/viento.mp3" id="42_puric"]
+[ext_resource type="AudioStream" path="res://sonidos/viento_tormenta.mp3" id="43_cfh11"]
+[ext_resource type="AudioStream" path="res://sonidos/tormenta_lluvia.mp3" id="44_ksn54"]
+[ext_resource type="Script" path="res://scripts/teclas_prueba.gd" id="45_fk1d7"]
+[ext_resource type="Script" path="res://scripts/historia.gd" id="46_wuttn"]
+[ext_resource type="Script" path="res://scripts/dialogo.gd" id="47_332ln"]
+[ext_resource type="AudioStream" path="res://sonidos/radio_estatica.wav" id="48_wt084"]
+[ext_resource type="Script" path="res://scripts/senal.gd" id="49_2bbln"]
+[ext_resource type="AudioStream" path="res://sonidos/pitido.wav" id="50_hgxna"]
+[ext_resource type="Script" path="res://scripts/ahogados.gd" id="51_t2qv1"]
+[ext_resource type="Script" path="res://scripts/luz_faro.gd" id="52_tjjvs"]
+[ext_resource type="Material" path="res://materiales/haz_faro.tres" id="53_6e7ro"]
+[ext_resource type="Script" path="res://scripts/cine.gd" id="54_pbihk"]
+[ext_resource type="AudioStream" path="res://sonidos/trueno_profundo.mp3" id="55_5jatj"]
+[ext_resource type="Script" path="res://scripts/musica.gd" id="56_u43xw"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ky2d7"]
+shader = ExtResource("23_c8ohq")
+shader_parameter/ruido = ExtResource("24_xmakw")
+shader_parameter/luz = 1.0
+shader_parameter/tarde = 0.0
+shader_parameter/nublado = 0.35
+shader_parameter/relampago = 0.0
+shader_parameter/hacia_sol = Vector3(0, 1, 0)
+shader_parameter/hacia_luna = Vector3(0, -1, 0)
+
+[sub_resource type="Sky" id="Sky_ixig3"]
+sky_material = SubResource("ShaderMaterial_ky2d7")
+process_mode = 3
+
+[sub_resource type="Environment" id="Environment_dqxoa"]
+background_mode = 2
+sky = SubResource("Sky_ixig3")
+ambient_light_source = 3
+tonemap_mode = 4
+tonemap_exposure = 1.15
+ssao_enabled = true
+ssao_radius = 0.7
+ssao_intensity = 1.6
+glow_enabled = true
+glow_intensity = 0.35
+fog_enabled = true
+fog_sky_affect = 0.0
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.0
+volumetric_fog_length = 90.0
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_6g2pl"]
+emission_shape = 3
+emission_box_extents = Vector3(11, 1, 11)
+direction = Vector3(0.12, -1, 0.05)
+spread = 1.5
+initial_velocity_min = 17.0
+initial_velocity_max = 21.0
+gravity = Vector3(0, -4, 0)
+collision_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fl0h3"]
+transparency = 1
+cull_mode = 2
+albedo_color = Color(0.8, 0.86, 0.94, 0.34)
+roughness = 0.4
+distance_fade_mode = 1
+distance_fade_min_distance = 0.4
+distance_fade_max_distance = 3.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_giu08"]
+material = SubResource("StandardMaterial3D_fl0h3")
+size = Vector2(0.011, 0.6)
+
+[sub_resource type="Gradient" id="Gradient_x0hx5"]
+offsets = PackedFloat32Array(0, 0.12, 0.45, 1)
+colors = PackedColorArray(1, 0.95, 0.8, 1, 1, 0.82, 0.5, 0.35, 1, 0.75, 0.4, 0.07, 1, 0.7, 0.35, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_gw2oe"]
+gradient = SubResource("Gradient_x0hx5")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_6u062"]
+_surfaces = [{
+"aabb": AABB(-7, -7, -90, 14, 14, 90),
+"attribute_data": PackedByteArray("AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/"),
+"format": 34359738391,
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 192,
+"vertex_data": PackedByteArray("ZmbmPgAAAAAAAAAAEfnhPpXLsz0AAAAAJrLbQArNrj8AALTCZmbmPgAAAAAAAAAAJrLbQArNrj8AALTCAADgQAAAAAAAALTCEfnhPpXLsz0AAAAAodzUPixXMD4AAAAA8vLOQDJxK0AAALTCEfnhPpXLsz0AAAAA8vLOQDJxK0AAALTCJrLbQArNrj8AALTCodzUPixXMD4AAAAAEpK/Pt4AgD4AAAAAyz+6QD7leEAAALTCodzUPixXMD4AAAAAyz+6QD7leEAAALTC8vLOQDJxK0AAALTCEpK/Pt4AgD4AAAAA2uqiPtrqoj4AAAAAVWSeQFVknkAAALTCEpK/Pt4AgD4AAAAAVWSeQFVknkAAALTCyz+6QD7leEAAALTC2uqiPtrqoj4AAAAA3gCAPhKSvz4AAAAAPuV4QMs/ukAAALTC2uqiPtrqoj4AAAAAPuV4QMs/ukAAALTCVWSeQFVknkAAALTC3gCAPhKSvz4AAAAALFcwPqHc1D4AAAAAMnErQPLyzkAAALTC3gCAPhKSvz4AAAAAMnErQPLyzkAAALTCPuV4QMs/ukAAALTCLFcwPqHc1D4AAAAAlcuzPRH54T4AAAAACs2uPyay20AAALTCLFcwPqHc1D4AAAAACs2uPyay20AAALTCMnErQPLyzkAAALTClcuzPRH54T4AAAAAMyP+I2Zm5j4AAAAAABT3JQAA4EAAALTClcuzPRH54T4AAAAAABT3JQAA4EAAALTCCs2uPyay20AAALTCMyP+I2Zm5j4AAAAAlcuzvRH54T4AAAAACs2uvyay20AAALTCMyP+I2Zm5j4AAAAACs2uvyay20AAALTCABT3JQAA4EAAALTClcuzvRH54T4AAAAALFcwvqHc1D4AAAAAMnErwPLyzkAAALTClcuzvRH54T4AAAAAMnErwPLyzkAAALTCCs2uvyay20AAALTCLFcwvqHc1D4AAAAA3gCAvhKSvz4AAAAAPuV4wMs/ukAAALTCLFcwvqHc1D4AAAAAPuV4wMs/ukAAALTCMnErwPLyzkAAALTC3gCAvhKSvz4AAAAA2uqivtrqoj4AAAAAVWSewFVknkAAALTC3gCAvhKSvz4AAAAAVWSewFVknkAAALTCPuV4wMs/ukAAALTC2uqivtrqoj4AAAAAEpK/vt4AgD4AAAAAyz+6wD7leEAAALTC2uqivtrqoj4AAAAAyz+6wD7leEAAALTCVWSewFVknkAAALTCEpK/vt4AgD4AAAAAodzUvixXMD4AAAAA8vLOwDJxK0AAALTCEpK/vt4AgD4AAAAA8vLOwDJxK0AAALTCyz+6wD7leEAAALTCodzUvixXMD4AAAAAEfnhvpXLsz0AAAAAJrLbwArNrj8AALTCodzUvixXMD4AAAAAJrLbwArNrj8AALTC8vLOwDJxK0AAALTCEfnhvpXLsz0AAAAAZmbmvjMjfiQAAAAAAADgwAAUdyYAALTCEfnhvpXLsz0AAAAAAADgwAAUdyYAALTCJrLbwArNrj8AALTCZmbmvjMjfiQAAAAAEfnhvpXLs70AAAAAJrLbwArNrr8AALTCZmbmvjMjfiQAAAAAJrLbwArNrr8AALTCAADgwAAUdyYAALTCEfnhvpXLs70AAAAAodzUvixXML4AAAAA8vLOwDJxK8AAALTCEfnhvpXLs70AAAAA8vLOwDJxK8AAALTCJrLbwArNrr8AALTCodzUvixXML4AAAAAEpK/vt4AgL4AAAAAyz+6wD7leMAAALTCodzUvixXML4AAAAAyz+6wD7leMAAALTC8vLOwDJxK8AAALTCEpK/vt4AgL4AAAAA2uqivtrqor4AAAAAVWSewFVknsAAALTCEpK/vt4AgL4AAAAAVWSewFVknsAAALTCyz+6wD7leMAAALTC2uqivtrqor4AAAAA3gCAvhKSv74AAAAAPuV4wMs/usAAALTC2uqivtrqor4AAAAAPuV4wMs/usAAALTCVWSewFVknsAAALTC3gCAvhKSv74AAAAALFcwvqHc1L4AAAAAMnErwPLyzsAAALTC3gCAvhKSv74AAAAAMnErwPLyzsAAALTCPuV4wMs/usAAALTCLFcwvqHc1L4AAAAAlcuzvRH54b4AAAAACs2uvyay28AAALTCLFcwvqHc1L4AAAAACs2uvyay28AAALTCMnErwPLyzsAAALTClcuzvRH54b4AAAAAZpq+pGZm5r4AAAAAAE+5pgAA4MAAALTClcuzvRH54b4AAAAAAE+5pgAA4MAAALTCCs2uvyay28AAALTCZpq+pGZm5r4AAAAAlcuzPRH54b4AAAAACs2uPyay28AAALTCZpq+pGZm5r4AAAAACs2uPyay28AAALTCAE+5pgAA4MAAALTClcuzPRH54b4AAAAALFcwPqHc1L4AAAAAMnErQPLyzsAAALTClcuzPRH54b4AAAAAMnErQPLyzsAAALTCCs2uPyay28AAALTCLFcwPqHc1L4AAAAA3gCAPhKSv74AAAAAPuV4QMs/usAAALTCLFcwPqHc1L4AAAAAPuV4QMs/usAAALTCMnErQPLyzsAAALTC3gCAPhKSv74AAAAA2uqiPtrqor4AAAAAVWSeQFVknsAAALTC3gCAPhKSv74AAAAAVWSeQFVknsAAALTCPuV4QMs/usAAALTC2uqiPtrqor4AAAAAEpK/Pt4AgL4AAAAAyz+6QD7leMAAALTC2uqiPtrqor4AAAAAyz+6QD7leMAAALTCVWSeQFVknsAAALTCEpK/Pt4AgL4AAAAAodzUPixXML4AAAAA8vLOQDJxK8AAALTCEpK/Pt4AgL4AAAAA8vLOQDJxK8AAALTCyz+6QD7leMAAALTCodzUPixXML4AAAAAEfnhPpXLs70AAAAAJrLbQArNrr8AALTCodzUPixXML4AAAAAJrLbQArNrr8AALTC8vLOQDJxK8AAALTCEfnhPpXLs70AAAAAZmbmPjMj/qQAAAAAAADgQAAU96YAALTCEfnhPpXLs70AAAAAAADgQAAU96YAALTCJrLbQArNrr8AALTC////f/9//7/C6juV6HtGysLqO5Xoe0bK////f/9//7/C6juV6HtGyv///3//f/+/wuo7leh7RsqB2nylJnK20IHafKUmcrbQwuo7leh7RsqB2nylJnK20MLqO5Xoe0bKgdp8pSZyttC6zESz+WQ41LrMRLP5ZDjUgdp8pSZyttC6zESz+WQ41IHafKUmcrbQusxEs/lkONT/v/+/VFVU1f+//79UVVTVusxEs/lkONT/v/+/VFVU1brMRLP5ZDjU/7//v1RVVNVEs7rMd0M41ESzusx3QzjU/7//v1RVVNVEs7rMd0M41P+//79UVVTVRLO6zHdDONR8pYHaSC+20HylgdpIL7bQRLO6zHdDONR8pYHaSC+20ESzusx3QzjUfKWB2kgvttA7lcLqpRhGyjuVwuqlGEbKfKWB2kgvttA7lcLqpRhGynylgdpIL7bQO5XC6qUYRsr/f///AAD/v/9///8AAP+/O5XC6qUYRsr/f///AAD/vzuVwuqlGEbK/3///wAA/7/DasLqpRi3tcNqwuqlGLe1/3///wAA/7/DasLqpRi3tf9///8AAP+/w2rC6qUYt7WCWoHaSC9Hr4JagdpIL0evw2rC6qUYt7WCWoHaSC9Hr8NqwuqlGLe1glqB2kgvR6+6TLrMd0PGq7pMusx3Q8arglqB2kgvR6+6TLrMd0PGq4JagdpIL0evuky6zHdDxqv/P/+/VFWpqv8//79UVamquky6zHdDxqv/P/+/VFWpqrpMusx3Q8ar/z//v1RVqapEM0Sz+WTGq0QzRLP5ZMar/z//v1RVqapEM0Sz+WTGq/8//79UVamqRDNEs/lkxqt9JXylJnJHr30lfKUmckevRDNEs/lkxqt9JXylJnJHr0QzRLP5ZMarfSV8pSZyR688FTuV6Hu3tTwVO5Xoe7e1fSV8pSZyR688FTuV6Hu3tX0lfKUmckevPBU7leh7t7UAAP9//3//vwAA/3//f/+/PBU7leh7t7UAAP9//3//vzwVO5Xoe7e1AAD/f/9//788FcNq6HtGyjwVw2roe0bKAAD/f/9//788FcNq6HtGygAA/3//f/+/PBXDauh7Rsp9JYJaJnK20H0lglomcrbQPBXDauh7Rsp9JYJaJnK20DwVw2roe0bKfSWCWiZyttBEM7pM+WQ41EQzukz5ZDjUfSWCWiZyttBEM7pM+WQ41H0lglomcrbQRDO6TPlkONT/P/8/VFVU1f8//z9UVVTVRDO6TPlkONT/P/8/VFVU1UQzukz5ZDjU/z//P1RVVNW6TEQzd0M41LpMRDN3QzjU/z//P1RVVNW6TEQzd0M41P8//z9UVVTVukxEM3dDONSCWn0lSC+20IJafSVIL7bQukxEM3dDONSCWn0lSC+20LpMRDN3QzjUglp9JUgvttDDajwVpRhGysNqPBWlGEbKglp9JUgvttDDajwVpRhGyoJafSVIL7bQw2o8FaUYRsr/fwAAAAD/v/9/AAAAAP+/w2o8FaUYRsr/fwAAAAD/v8NqPBWlGEbK/38AAAAA/787lTwVpRi3tTuVPBWlGLe1/38AAAAA/787lTwVpRi3tf9/AAAAAP+/O5U8FaUYt7V8pX0lSC9Hr3ylfSVIL0evO5U8FaUYt7V8pX0lSC9HrzuVPBWlGLe1fKV9JUgvR69Es0Qzd0PGq0SzRDN3Q8arfKV9JUgvR69Es0Qzd0PGq3ylfSVIL0evRLNEM3dDxqv/v/8/VFWpqv+//z9UVamqRLNEM3dDxqv/v/8/VFWpqkSzRDN3Q8ar/7//P1RVqaq6zLpM+WTGq7rMukz5ZMar/7//P1RVqaq6zLpM+WTGq/+//z9UVamqusy6TPlkxquB2oJaJnJHr4Haglomckevusy6TPlkxquB2oJaJnJHr7rMukz5ZMargdqCWiZyR6/C6sNq6Hu3tcLqw2roe7e1gdqCWiZyR6/C6sNq6Hu3tYHaglomckevwurDauh7t7X///9//3//v////3//f/+/wurDauh7t7X///9//3//v8Lqw2roe7e1")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_x17b5"]
+_surfaces = [{
+"aabb": AABB(-7, -7, -90, 14, 14, 90),
+"attribute_data": PackedByteArray("AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAIA/"),
+"format": 34359738391,
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 192,
+"vertex_data": PackedByteArray("ZmbmPgAAAAAAAAAAEfnhPpXLsz0AAAAAJrLbQArNrj8AALTCZmbmPgAAAAAAAAAAJrLbQArNrj8AALTCAADgQAAAAAAAALTCEfnhPpXLsz0AAAAAodzUPixXMD4AAAAA8vLOQDJxK0AAALTCEfnhPpXLsz0AAAAA8vLOQDJxK0AAALTCJrLbQArNrj8AALTCodzUPixXMD4AAAAAEpK/Pt4AgD4AAAAAyz+6QD7leEAAALTCodzUPixXMD4AAAAAyz+6QD7leEAAALTC8vLOQDJxK0AAALTCEpK/Pt4AgD4AAAAA2uqiPtrqoj4AAAAAVWSeQFVknkAAALTCEpK/Pt4AgD4AAAAAVWSeQFVknkAAALTCyz+6QD7leEAAALTC2uqiPtrqoj4AAAAA3gCAPhKSvz4AAAAAPuV4QMs/ukAAALTC2uqiPtrqoj4AAAAAPuV4QMs/ukAAALTCVWSeQFVknkAAALTC3gCAPhKSvz4AAAAALFcwPqHc1D4AAAAAMnErQPLyzkAAALTC3gCAPhKSvz4AAAAAMnErQPLyzkAAALTCPuV4QMs/ukAAALTCLFcwPqHc1D4AAAAAlcuzPRH54T4AAAAACs2uPyay20AAALTCLFcwPqHc1D4AAAAACs2uPyay20AAALTCMnErQPLyzkAAALTClcuzPRH54T4AAAAAMyP+I2Zm5j4AAAAAABT3JQAA4EAAALTClcuzPRH54T4AAAAAABT3JQAA4EAAALTCCs2uPyay20AAALTCMyP+I2Zm5j4AAAAAlcuzvRH54T4AAAAACs2uvyay20AAALTCMyP+I2Zm5j4AAAAACs2uvyay20AAALTCABT3JQAA4EAAALTClcuzvRH54T4AAAAALFcwvqHc1D4AAAAAMnErwPLyzkAAALTClcuzvRH54T4AAAAAMnErwPLyzkAAALTCCs2uvyay20AAALTCLFcwvqHc1D4AAAAA3gCAvhKSvz4AAAAAPuV4wMs/ukAAALTCLFcwvqHc1D4AAAAAPuV4wMs/ukAAALTCMnErwPLyzkAAALTC3gCAvhKSvz4AAAAA2uqivtrqoj4AAAAAVWSewFVknkAAALTC3gCAvhKSvz4AAAAAVWSewFVknkAAALTCPuV4wMs/ukAAALTC2uqivtrqoj4AAAAAEpK/vt4AgD4AAAAAyz+6wD7leEAAALTC2uqivtrqoj4AAAAAyz+6wD7leEAAALTCVWSewFVknkAAALTCEpK/vt4AgD4AAAAAodzUvixXMD4AAAAA8vLOwDJxK0AAALTCEpK/vt4AgD4AAAAA8vLOwDJxK0AAALTCyz+6wD7leEAAALTCodzUvixXMD4AAAAAEfnhvpXLsz0AAAAAJrLbwArNrj8AALTCodzUvixXMD4AAAAAJrLbwArNrj8AALTC8vLOwDJxK0AAALTCEfnhvpXLsz0AAAAAZmbmvjMjfiQAAAAAAADgwAAUdyYAALTCEfnhvpXLsz0AAAAAAADgwAAUdyYAALTCJrLbwArNrj8AALTCZmbmvjMjfiQAAAAAEfnhvpXLs70AAAAAJrLbwArNrr8AALTCZmbmvjMjfiQAAAAAJrLbwArNrr8AALTCAADgwAAUdyYAALTCEfnhvpXLs70AAAAAodzUvixXML4AAAAA8vLOwDJxK8AAALTCEfnhvpXLs70AAAAA8vLOwDJxK8AAALTCJrLbwArNrr8AALTCodzUvixXML4AAAAAEpK/vt4AgL4AAAAAyz+6wD7leMAAALTCodzUvixXML4AAAAAyz+6wD7leMAAALTC8vLOwDJxK8AAALTCEpK/vt4AgL4AAAAA2uqivtrqor4AAAAAVWSewFVknsAAALTCEpK/vt4AgL4AAAAAVWSewFVknsAAALTCyz+6wD7leMAAALTC2uqivtrqor4AAAAA3gCAvhKSv74AAAAAPuV4wMs/usAAALTC2uqivtrqor4AAAAAPuV4wMs/usAAALTCVWSewFVknsAAALTC3gCAvhKSv74AAAAALFcwvqHc1L4AAAAAMnErwPLyzsAAALTC3gCAvhKSv74AAAAAMnErwPLyzsAAALTCPuV4wMs/usAAALTCLFcwvqHc1L4AAAAAlcuzvRH54b4AAAAACs2uvyay28AAALTCLFcwvqHc1L4AAAAACs2uvyay28AAALTCMnErwPLyzsAAALTClcuzvRH54b4AAAAAZpq+pGZm5r4AAAAAAE+5pgAA4MAAALTClcuzvRH54b4AAAAAAE+5pgAA4MAAALTCCs2uvyay28AAALTCZpq+pGZm5r4AAAAAlcuzPRH54b4AAAAACs2uPyay28AAALTCZpq+pGZm5r4AAAAACs2uPyay28AAALTCAE+5pgAA4MAAALTClcuzPRH54b4AAAAALFcwPqHc1L4AAAAAMnErQPLyzsAAALTClcuzPRH54b4AAAAAMnErQPLyzsAAALTCCs2uPyay28AAALTCLFcwPqHc1L4AAAAA3gCAPhKSv74AAAAAPuV4QMs/usAAALTCLFcwPqHc1L4AAAAAPuV4QMs/usAAALTCMnErQPLyzsAAALTC3gCAPhKSv74AAAAA2uqiPtrqor4AAAAAVWSeQFVknsAAALTC3gCAPhKSv74AAAAAVWSeQFVknsAAALTCPuV4QMs/usAAALTC2uqiPtrqor4AAAAAEpK/Pt4AgL4AAAAAyz+6QD7leMAAALTC2uqiPtrqor4AAAAAyz+6QD7leMAAALTCVWSeQFVknsAAALTCEpK/Pt4AgL4AAAAAodzUPixXML4AAAAA8vLOQDJxK8AAALTCEpK/Pt4AgL4AAAAA8vLOQDJxK8AAALTCyz+6QD7leMAAALTCodzUPixXML4AAAAAEfnhPpXLs70AAAAAJrLbQArNrr8AALTCodzUPixXML4AAAAAJrLbQArNrr8AALTC8vLOQDJxK8AAALTCEfnhPpXLs70AAAAAZmbmPjMj/qQAAAAAAADgQAAU96YAALTCEfnhPpXLs70AAAAAAADgQAAU96YAALTCJrLbQArNrr8AALTC////f/9//7/C6juV6HtGysLqO5Xoe0bK////f/9//7/C6juV6HtGyv///3//f/+/wuo7leh7RsqB2nylJnK20IHafKUmcrbQwuo7leh7RsqB2nylJnK20MLqO5Xoe0bKgdp8pSZyttC6zESz+WQ41LrMRLP5ZDjUgdp8pSZyttC6zESz+WQ41IHafKUmcrbQusxEs/lkONT/v/+/VFVU1f+//79UVVTVusxEs/lkONT/v/+/VFVU1brMRLP5ZDjU/7//v1RVVNVEs7rMd0M41ESzusx3QzjU/7//v1RVVNVEs7rMd0M41P+//79UVVTVRLO6zHdDONR8pYHaSC+20HylgdpIL7bQRLO6zHdDONR8pYHaSC+20ESzusx3QzjUfKWB2kgvttA7lcLqpRhGyjuVwuqlGEbKfKWB2kgvttA7lcLqpRhGynylgdpIL7bQO5XC6qUYRsr/f///AAD/v/9///8AAP+/O5XC6qUYRsr/f///AAD/vzuVwuqlGEbK/3///wAA/7/DasLqpRi3tcNqwuqlGLe1/3///wAA/7/DasLqpRi3tf9///8AAP+/w2rC6qUYt7WCWoHaSC9Hr4JagdpIL0evw2rC6qUYt7WCWoHaSC9Hr8NqwuqlGLe1glqB2kgvR6+6TLrMd0PGq7pMusx3Q8arglqB2kgvR6+6TLrMd0PGq4JagdpIL0evuky6zHdDxqv/P/+/VFWpqv8//79UVamquky6zHdDxqv/P/+/VFWpqrpMusx3Q8ar/z//v1RVqapEM0Sz+WTGq0QzRLP5ZMar/z//v1RVqapEM0Sz+WTGq/8//79UVamqRDNEs/lkxqt9JXylJnJHr30lfKUmckevRDNEs/lkxqt9JXylJnJHr0QzRLP5ZMarfSV8pSZyR688FTuV6Hu3tTwVO5Xoe7e1fSV8pSZyR688FTuV6Hu3tX0lfKUmckevPBU7leh7t7UAAP9//3//vwAA/3//f/+/PBU7leh7t7UAAP9//3//vzwVO5Xoe7e1AAD/f/9//788FcNq6HtGyjwVw2roe0bKAAD/f/9//788FcNq6HtGygAA/3//f/+/PBXDauh7Rsp9JYJaJnK20H0lglomcrbQPBXDauh7Rsp9JYJaJnK20DwVw2roe0bKfSWCWiZyttBEM7pM+WQ41EQzukz5ZDjUfSWCWiZyttBEM7pM+WQ41H0lglomcrbQRDO6TPlkONT/P/8/VFVU1f8//z9UVVTVRDO6TPlkONT/P/8/VFVU1UQzukz5ZDjU/z//P1RVVNW6TEQzd0M41LpMRDN3QzjU/z//P1RVVNW6TEQzd0M41P8//z9UVVTVukxEM3dDONSCWn0lSC+20IJafSVIL7bQukxEM3dDONSCWn0lSC+20LpMRDN3QzjUglp9JUgvttDDajwVpRhGysNqPBWlGEbKglp9JUgvttDDajwVpRhGyoJafSVIL7bQw2o8FaUYRsr/fwAAAAD/v/9/AAAAAP+/w2o8FaUYRsr/fwAAAAD/v8NqPBWlGEbK/38AAAAA/787lTwVpRi3tTuVPBWlGLe1/38AAAAA/787lTwVpRi3tf9/AAAAAP+/O5U8FaUYt7V8pX0lSC9Hr3ylfSVIL0evO5U8FaUYt7V8pX0lSC9HrzuVPBWlGLe1fKV9JUgvR69Es0Qzd0PGq0SzRDN3Q8arfKV9JUgvR69Es0Qzd0PGq3ylfSVIL0evRLNEM3dDxqv/v/8/VFWpqv+//z9UVamqRLNEM3dDxqv/v/8/VFWpqkSzRDN3Q8ar/7//P1RVqaq6zLpM+WTGq7rMukz5ZMar/7//P1RVqaq6zLpM+WTGq/+//z9UVamqusy6TPlkxquB2oJaJnJHr4Haglomckevusy6TPlkxquB2oJaJnJHr7rMukz5ZMargdqCWiZyR6/C6sNq6Hu3tcLqw2roe7e1gdqCWiZyR6/C6sNq6Hu3tYHaglomckevwurDauh7t7X///9//3//v////3//f/+/wurDauh7t7X///9//3//v8Lqw2roe7e1")
+}]
+
+[node name="Isla" type="Node3D" unique_id=1874544423]
+script = ExtResource("1_uk3ca")
+
+[node name="Terreno" type="StaticBody3D" parent="." unique_id=1561987597 instance=ExtResource("2_q7cdj")]
+collision_mask = 0
+script = ExtResource("3_2tcfv")
+forma = ExtResource("4_jogxj")
+agua_dulce = ExtResource("5_tmnh2")
+
+[node name="Agua" type="Node3D" parent="." unique_id=1588733505 instance=ExtResource("6_pga7k")]
+
+[node name="Rocas" type="Node3D" parent="." unique_id=1499175801 instance=ExtResource("7_kwwl1")]
+
+[node name="Palmeras" type="Node3D" parent="." unique_id=1662586031 instance=ExtResource("8_f0sxi")]
+
+[node name="Selva" type="Node3D" parent="." unique_id=161250140 instance=ExtResource("9_y5n6s")]
+
+[node name="Manglar" type="Node3D" parent="." unique_id=199414707 instance=ExtResource("10_ppf6l")]
+
+[node name="Matas" type="Node3D" parent="." unique_id=734094375 instance=ExtResource("11_iyhur")]
+
+[node name="Hierba" type="Node3D" parent="." unique_id=1117839747 instance=ExtResource("12_dat68")]
+
+[node name="Cuevas" type="Node3D" parent="." unique_id=1510277154 instance=ExtResource("13_6stmw")]
+
+[node name="Faro" type="Node3D" parent="." unique_id=1696951924 instance=ExtResource("14_7348r")]
+
+[node name="Bunker" type="Node3D" parent="." unique_id=1866428982 instance=ExtResource("15_b2kix")]
+
+[node name="Barco" type="Node3D" parent="." unique_id=222354163 instance=ExtResource("16_65cq7")]
+
+[node name="Campamento" type="Node3D" parent="." unique_id=897392381 instance=ExtResource("17_6dm66")]
+
+[node name="Sueltos" type="Node3D" parent="." unique_id=616111863 instance=ExtResource("18_svmbp")]
+
+[node name="Cocos" type="Node3D" parent="." unique_id=1327450780 instance=ExtResource("19_guhgf")]
+
+[node name="Hallazgos" type="Node3D" parent="." unique_id=829661013 instance=ExtResource("20_y726n")]
+
+[node name="Diarios" type="Node3D" parent="." unique_id=1844157298 instance=ExtResource("21_g8hh2")]
+
+[node name="Lugares" type="Node3D" parent="." unique_id=624643780]
+
+[node name="Inicio" type="Marker3D" parent="Lugares" unique_id=1460363003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.4510994, 1.7546449, 213.36995)
+
+[node name="Barco" type="Marker3D" parent="Lugares" unique_id=494227471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -94.45516, 0.47922772, 202.5598)
+
+[node name="Caja" type="Marker3D" parent="Lugares" unique_id=1359739675]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 211.0548, 1.2792734, -56.55196)
+
+[node name="CofreGaviota" type="Marker3D" parent="Lugares" unique_id=357485349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -73.70532, 1.5604284, 202.50377)
+
+[node name="Diario0" type="Marker3D" parent="Lugares" unique_id=743008851]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48.92688, 1.2003117, 211.92549)
+
+[node name="CajaCuerdas" type="Marker3D" parent="Lugares" unique_id=1178323709]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -108.74998, 1.5230061, 188.36053)
+
+[node name="Campamento" type="Marker3D" parent="Lugares" unique_id=1153650969]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.900002, 11.774155, -25.5)
+
+[node name="Faro" type="Marker3D" parent="Lugares" unique_id=1725821576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47.5, 33.80492, -112.5)
+
+[node name="Lago" type="Marker3D" parent="Lugares" unique_id=1103273819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -79.75, 6.6240993, -21.75)
+
+[node name="Selva" type="Marker3D" parent="Lugares" unique_id=557237706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -46, 7.7039304, 136.25)
+
+[node name="Bunker" type="Marker3D" parent="Lugares" unique_id=1505982474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.75, 3.244031, 101.5)
+
+[node name="Cueva1" type="Marker3D" parent="Lugares" unique_id=1038172374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -161.75, 5.292183, 88)
+
+[node name="Cueva2" type="Marker3D" parent="Lugares" unique_id=911363379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.25, 18.023918, -194.75)
+
+[node name="Manglar" type="Marker3D" parent="Lugares" unique_id=161809838]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -216, 0.5, -50)
+
+[node name="Reloj" type="Node" parent="." unique_id=835453205]
+script = ExtResource("22_gqrf8")
+cielo = SubResource("ShaderMaterial_ky2d7")
+
+[node name="Sol" type="DirectionalLight3D" parent="Reloj" unique_id=1797022862 groups=["luz_cielo"]]
+light_color = Color(1, 0.94, 0.84, 1)
+light_energy = 1.8
+light_angular_distance = 0.5
+shadow_enabled = true
+directional_shadow_fade_start = 0.85
+directional_shadow_max_distance = 90.0
+sky_mode = 1
+
+[node name="Luna" type="DirectionalLight3D" parent="Reloj" unique_id=901628206 groups=["luz_cielo"]]
+light_color = Color(0.62, 0.74, 1, 1)
+light_energy = 0.16
+light_angular_distance = 0.5
+shadow_enabled = true
+directional_shadow_fade_start = 0.85
+directional_shadow_max_distance = 90.0
+sky_mode = 1
+
+[node name="Ambiente" type="WorldEnvironment" parent="Reloj" unique_id=142724722 groups=["ambiente"]]
+environment = SubResource("Environment_dqxoa")
+
+[node name="Clima" type="Node3D" parent="." unique_id=709224390]
+script = ExtResource("25_v5n2u")
+
+[node name="Gotas" type="GPUParticles3D" parent="Clima" unique_id=1648478175]
+cast_shadow = 0
+emitting = false
+amount = 16000
+lifetime = 1.2
+visibility_aabb = AABB(-20, -30, -20, 40, 34, 40)
+transform_align = 2
+process_material = SubResource("ParticleProcessMaterial_6g2pl")
+draw_pass_1 = SubResource("QuadMesh_giu08")
+
+[node name="Techo" type="GPUParticlesCollisionHeightField3D" parent="Clima" unique_id=1017136845]
+size = Vector3(40, 50, 40)
+resolution = 1
+
+[node name="Trueno" type="AudioStreamPlayer" parent="Clima" unique_id=145323403]
+volume_db = -5.0
+
+[node name="Puestos" type="Node3D" parent="." unique_id=74532332]
+script = ExtResource("26_507o1")
+
+[node name="Marea" type="Node" parent="." unique_id=410120839]
+script = ExtResource("27_1h4px")
+
+[node name="Jugador" type="CharacterBody3D" parent="." unique_id=650811587 instance=ExtResource("28_drl83")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.45, 1.95, 213.37)
+collision_layer = 8
+collision_mask = 3
+floor_max_angle = 0.87
+script = ExtResource("29_koyvm")
+
+[node name="Hud" type="CanvasLayer" parent="." unique_id=400365705 instance=ExtResource("30_mp8cr")]
+process_mode = 3
+script = ExtResource("31_dsl3m")
+
+[node name="Caminos" type="Node" parent="." unique_id=1862097415]
+script = ExtResource("32_eugfs")
+
+[node name="Constructor" type="Node3D" parent="." unique_id=374730015]
+script = ExtResource("33_kosrh")
+
+[node name="Bigotes" type="CharacterBody3D" parent="." unique_id=78161579 instance=ExtResource("34_dytfa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 1.9, 211.5)
+collision_layer = 0
+collision_mask = 3
+floor_max_angle = 0.87266463
+floor_snap_length = 0.35
+script = ExtResource("35_nkv6j")
+
+[node name="Sonidos" type="Node" parent="." unique_id=801740792]
+script = ExtResource("36_qmnxw")
+
+[node name="Olas" type="AudioStreamPlayer" parent="Sonidos" unique_id=2109240539]
+stream = ExtResource("37_rayxi")
+volume_db = -60.0
+autoplay = true
+
+[node name="Aves" type="AudioStreamPlayer" parent="Sonidos" unique_id=1671697298]
+stream = ExtResource("38_hvj2p")
+volume_db = -60.0
+autoplay = true
+
+[node name="Grillos" type="AudioStreamPlayer" parent="Sonidos" unique_id=783555928]
+stream = ExtResource("39_mrryf")
+volume_db = -60.0
+autoplay = true
+
+[node name="Ranas" type="AudioStreamPlayer" parent="Sonidos" unique_id=1127150026]
+stream = ExtResource("40_2cri0")
+volume_db = -60.0
+autoplay = true
+
+[node name="Rio" type="AudioStreamPlayer" parent="Sonidos" unique_id=870820348]
+stream = ExtResource("41_ob5xh")
+volume_db = -60.0
+autoplay = true
+
+[node name="Viento" type="AudioStreamPlayer" parent="Sonidos" unique_id=839967030]
+stream = ExtResource("42_puric")
+volume_db = -60.0
+autoplay = true
+
+[node name="VientoFuerte" type="AudioStreamPlayer" parent="Sonidos" unique_id=821955661]
+stream = ExtResource("43_cfh11")
+volume_db = -60.0
+autoplay = true
+
+[node name="Lluvia" type="AudioStreamPlayer" parent="Sonidos" unique_id=440451402]
+stream = ExtResource("44_ksn54")
+volume_db = -60.0
+autoplay = true
+
+[node name="TeclasPrueba" type="Node" parent="." unique_id=403478972]
+script = ExtResource("45_fk1d7")
+
+[node name="Historia" type="Node" parent="." unique_id=1460701235 groups=["historia"]]
+script = ExtResource("46_wuttn")
+
+[node name="Dialogo" type="Node" parent="." unique_id=81227735]
+script = ExtResource("47_332ln")
+
+[node name="Estatica" type="AudioStreamPlayer" parent="Dialogo" unique_id=26217047]
+stream = ExtResource("48_wt084")
+volume_db = -14.0
+
+[node name="Senal" type="Node" parent="." unique_id=2135464842]
+script = ExtResource("49_2bbln")
+
+[node name="Pitido" type="AudioStreamPlayer" parent="Senal" unique_id=1220788153]
+stream = ExtResource("50_hgxna")
+volume_db = -12.0
+
+[node name="Ahogados" type="Node3D" parent="." unique_id=1938576025]
+script = ExtResource("51_t2qv1")
+
+[node name="LuzFaro" type="Node3D" parent="." unique_id=1425168204]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47.5, 50.737675, -112.5)
+script = ExtResource("52_tjjvs")
+
+[node name="Brillo" type="OmniLight3D" parent="LuzFaro" unique_id=508520013]
+light_color = Color(1, 0.85, 0.55, 1)
+light_energy = 6.0
+omni_range = 26.0
+
+[node name="Destello" type="Sprite3D" parent="LuzFaro" unique_id=1528895408]
+pixel_size = 0.14
+billboard = 1
+texture = SubResource("GradientTexture2D_gw2oe")
+
+[node name="Haces" type="Node3D" parent="LuzFaro" unique_id=5419157]
+
+[node name="Haz0" type="SpotLight3D" parent="LuzFaro/Haces" unique_id=808352538]
+transform = Transform3D(1, 0, 0, 0, 0.9959527, 0.08987855, 0, -0.08987855, 0.9959527, 0, 0, 0)
+light_color = Color(1, 0.88, 0.62, 1)
+light_energy = 40.0
+spot_range = 160.0
+spot_angle = 5.0
+
+[node name="Cono" type="MeshInstance3D" parent="LuzFaro/Haces/Haz0" unique_id=399506428]
+material_override = ExtResource("53_6e7ro")
+cast_shadow = 0
+mesh = SubResource("ArrayMesh_6u062")
+
+[node name="Haz1" type="SpotLight3D" parent="LuzFaro/Haces" unique_id=1555216644]
+transform = Transform3D(-1, 7.857433e-09, -8.7068955e-08, 0, 0.9959527, 0.08987855, 8.742278e-08, 0.08987855, -0.9959527, 0, 0, 0)
+light_color = Color(1, 0.88, 0.62, 1)
+light_energy = 40.0
+spot_range = 160.0
+spot_angle = 5.0
+
+[node name="Cono" type="MeshInstance3D" parent="LuzFaro/Haces/Haz1" unique_id=261505312]
+material_override = ExtResource("53_6e7ro")
+cast_shadow = 0
+mesh = SubResource("ArrayMesh_x17b5")
+
+[node name="Cine" type="Node3D" parent="." unique_id=610856094]
+script = ExtResource("54_pbihk")
+
+[node name="Camara" type="Camera3D" parent="Cine" unique_id=1133839591]
+physics_interpolation_mode = 2
+fov = 60.0
+far = 1500.0
+
+[node name="Trueno" type="AudioStreamPlayer" parent="Cine" unique_id=1342314063]
+stream = ExtResource("55_5jatj")
+volume_db = -6.0
+
+[node name="Musica" type="Node" parent="." unique_id=23296614]
+process_mode = 3
+script = ExtResource("56_u43xw")
+
+[node name="A" type="AudioStreamPlayer" parent="Musica" unique_id=1470262040]
+volume_db = -60.0
+bus = &"Musica"
+
+[node name="B" type="AudioStreamPlayer" parent="Musica" unique_id=1733856847]
+volume_db = -60.0
+bus = &"Musica"

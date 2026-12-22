@@ -1,0 +1,14 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/concrete_moss_color.jpg" id="1_xqgh1"]
+[ext_resource type="Texture2D" path="res://texturas/isla/concrete_moss_normal.jpg" id="2_17yq4"]
+[ext_resource type="Texture2D" path="res://texturas/isla/concrete_moss_orm.jpg" id="3_y26rc"]
+
+[resource]
+albedo_color = Color(0.42, 0.46, 0.38, 1)
+albedo_texture = ExtResource("1_xqgh1")
+orm_texture = ExtResource("3_y26rc")
+normal_enabled = true
+normal_texture = ExtResource("2_17yq4")
+uv1_scale = Vector3(0.4, 0.4, 0.4)
+uv1_triplanar = true

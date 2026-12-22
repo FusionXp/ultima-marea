@@ -1,0 +1,82 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/cangrejo.gd" id="1_ex2pr"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/cangrejo_cuerpo.res" id="2_2jion"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/cangrejo_pata0.res" id="3_82nf0"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/cangrejo_pata1.res" id="4_tsnn4"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/cangrejo_pata2.res" id="5_amdx5"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/cangrejo_pata3.res" id="6_s0jtl"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/cangrejo_pata4.res" id="7_7qn5e"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/cangrejo_pata5.res" id="8_irje8"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/cangrejo_pata6.res" id="9_5onfh"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/cangrejo_pata7.res" id="10_lduxu"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/cangrejo_pinzad.res" id="11_wfwyk"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/cangrejo_pinzai.res" id="12_2mmro"]
+
+[node name="Cangrejo" type="Node3D" unique_id=2111443333]
+script = ExtResource("1_ex2pr")
+
+[node name="Cuerpo" type="MeshInstance3D" parent="." unique_id=437069112]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
+visibility_range_end = 40.0
+mesh = ExtResource("2_2jion")
+
+[node name="Pata0" type="MeshInstance3D" parent="." unique_id=746835341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.049999997, -0.030000003)
+cast_shadow = 0
+visibility_range_end = 40.0
+mesh = ExtResource("3_82nf0")
+
+[node name="Pata1" type="MeshInstance3D" parent="." unique_id=292059220]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.049999997, -0.030000003)
+cast_shadow = 0
+visibility_range_end = 40.0
+mesh = ExtResource("4_tsnn4")
+
+[node name="Pata2" type="MeshInstance3D" parent="." unique_id=1210841569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.05, -0.0050000036)
+cast_shadow = 0
+visibility_range_end = 40.0
+mesh = ExtResource("5_amdx5")
+
+[node name="Pata3" type="MeshInstance3D" parent="." unique_id=952213089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.05, -0.0050000036)
+cast_shadow = 0
+visibility_range_end = 40.0
+mesh = ExtResource("6_s0jtl")
+
+[node name="Pata4" type="MeshInstance3D" parent="." unique_id=226581046]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.05, 0.019999996)
+cast_shadow = 0
+visibility_range_end = 40.0
+mesh = ExtResource("7_7qn5e")
+
+[node name="Pata5" type="MeshInstance3D" parent="." unique_id=1058099122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.05, 0.019999996)
+cast_shadow = 0
+visibility_range_end = 40.0
+mesh = ExtResource("8_irje8")
+
+[node name="Pata6" type="MeshInstance3D" parent="." unique_id=405662092]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.050000004, 0.044999998)
+cast_shadow = 0
+visibility_range_end = 40.0
+mesh = ExtResource("9_5onfh")
+
+[node name="Pata7" type="MeshInstance3D" parent="." unique_id=538381238]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.050000004, 0.044999998)
+cast_shadow = 0
+visibility_range_end = 40.0
+mesh = ExtResource("10_lduxu")
+
+[node name="PinzaD" type="MeshInstance3D" parent="." unique_id=643357809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08, 0.049999997, -0.040000003)
+cast_shadow = 0
+visibility_range_end = 40.0
+mesh = ExtResource("11_wfwyk")
+
+[node name="PinzaI" type="MeshInstance3D" parent="." unique_id=1967968928]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08, 0.049999997, -0.040000003)
+cast_shadow = 0
+visibility_range_end = 40.0
+mesh = ExtResource("12_2mmro")

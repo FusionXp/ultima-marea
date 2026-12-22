@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/diario.gd" id="1_xbpfk"]
+[ext_resource type="ArrayMesh" path="res://modelos/historia/botella_cinta.res" id="2_mff6m"]
+[ext_resource type="ArrayMesh" path="res://modelos/historia/botella_corcho.res" id="3_n48us"]
+[ext_resource type="ArrayMesh" path="res://modelos/historia/botella_rollo.res" id="4_q73ft"]
+[ext_resource type="ArrayMesh" path="res://modelos/historia/botella_vidrio.res" id="5_tsbjk"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_c04d0"]
+radius = 0.28
+
+[node name="Botella" type="Area3D" unique_id=934198387]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_xbpfk")
+texto = "Leer el mensaje de la botella"
+gesto = ""
+
+[node name="Cinta" type="MeshInstance3D" parent="." unique_id=1299167977]
+mesh = ExtResource("2_mff6m")
+
+[node name="Corcho" type="MeshInstance3D" parent="." unique_id=649388661]
+mesh = ExtResource("3_n48us")
+
+[node name="Rollo" type="MeshInstance3D" parent="." unique_id=1560153809]
+mesh = ExtResource("4_q73ft")
+
+[node name="Vidrio" type="MeshInstance3D" parent="." unique_id=58485553]
+mesh = ExtResource("5_tsbjk")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=2016944083]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
+shape = SubResource("SphereShape3D_c04d0")
+
+[node name="Brillo" type="OmniLight3D" parent="." unique_id=312001396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+light_color = Color(1, 0.85, 0.55, 1)
+light_energy = 0.5
+distance_fade_enabled = true
+omni_range = 1.8

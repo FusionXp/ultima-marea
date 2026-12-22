@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://materiales/hojas.gdshader" id="1_v6m0c"]
+[ext_resource type="Texture2D" path="res://texturas/isla/shrub_04_color.png" id="2_238q4"]
+[ext_resource type="Texture2D" path="res://texturas/isla/shrub_04_normal.jpg" id="3_03dnk"]
+
+[resource]
+resource_name = "shrub_04"
+render_priority = 0
+shader = ExtResource("1_v6m0c")
+shader_parameter/dibujo = ExtResource("2_238q4")
+shader_parameter/relieve = ExtResource("3_03dnk")
+shader_parameter/tinte = Color(1, 1, 1, 1)
+shader_parameter/fuerza_relieve = null
+shader_parameter/corte = null
+shader_parameter/viento = 0.12

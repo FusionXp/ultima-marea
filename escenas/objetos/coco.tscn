@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/coco.gd" id="1_kijq6"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/coco.res" id="2_0c2vb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_opp4k"]
+size = Vector3(0.28, 0.24, 0.28)
+
+[node name="Coco" type="Area3D" unique_id=760387220]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_kijq6")
+texto = "Abrir y comer coco"
+gesto = "comer"
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=297830730]
+transform = Transform3D(0.3623577, -0.9320391, 0, 0.9320391, 0.3623577, 0, 0, 0, 1, 0, 0.1, 0)
+visibility_range_end = 90.0
+mesh = ExtResource("2_0c2vb")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=1151866397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 0)
+shape = SubResource("BoxShape3D_opp4k")

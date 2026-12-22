@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/dark_wooden_planks_color.jpg" id="1_x3o6y"]
+[ext_resource type="Texture2D" path="res://texturas/isla/dark_wooden_planks_normal.jpg" id="2_mno7k"]
+[ext_resource type="Texture2D" path="res://texturas/isla/dark_wooden_planks_orm.jpg" id="3_3oxui"]
+
+[resource]
+resource_name = "dark_wooden_planks"
+albedo_texture = ExtResource("1_x3o6y")
+orm_texture = ExtResource("3_3oxui")
+normal_enabled = true
+normal_texture = ExtResource("2_mno7k")

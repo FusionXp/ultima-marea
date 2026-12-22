@@ -1,0 +1,3992 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://escenas/objetos/arbusto.tscn" id="1_3uxnh"]
+[ext_resource type="Script" path="res://scripts/recogible.gd" id="2_6btf7"]
+[ext_resource type="PackedScene" path="res://escenas/objetos/rama.tscn" id="3_wtxm2"]
+[ext_resource type="PackedScene" path="res://escenas/objetos/piedra.tscn" id="4_4grif"]
+[ext_resource type="PackedScene" path="res://escenas/objetos/planta.tscn" id="5_r7bdb"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/caracola.tscn" id="6_2e1oq"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/tocon.tscn" id="7_us0dp"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/tronco_caido.tscn" id="8_2m7mg"]
+
+[node name="Sueltos" type="Node3D" unique_id=616111863]
+
+[node name="Arbusto" type="Area3D" parent="." unique_id=1065151147 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.6104175, 0, 0.79207987, 0, 1, 0, -0.79207987, 0, -0.6104175, 54.24247, 3.6597917, 89.544525)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto2" type="Area3D" parent="." unique_id=303066102 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.18671529, 0, -0.98241407, 0, 0.99999994, 0, 0.98241407, 0, -0.18671529, 47.498222, 3.3444285, 57.697823)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto3" type="Area3D" parent="." unique_id=9430770 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.9999013, 0, -0.014046532, 0, 0.99999994, 0, 0.014046532, 0, -0.9999013, 100.73594, 8.814327, -23.702389)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto4" type="Area3D" parent="." unique_id=2006461697 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.8282576, 0, 0.56034744, 0, 0.99999994, 0, -0.56034744, 0, 0.8282576, -45.43773, 17.368397, -91.6921)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto5" type="Area3D" parent="." unique_id=975339499 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.3514663, 0, 0.93620056, 0, 1, 0, -0.93620056, 0, -0.3514663, 72.3251, 11.886379, -208.76813)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto6" type="Area3D" parent="." unique_id=653552059 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.99121135, 0, 0.13228767, 0, 0.99999994, 0, -0.13228767, 0, 0.99121135, 2.0078588, 3.6141655, 43.95278)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto7" type="Area3D" parent="." unique_id=1331093788 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.8531726, 0, -0.5216287, 0, 1, 0, 0.5216287, 0, 0.8531726, 47.63222, 2.406042, 203.9924)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto8" type="Area3D" parent="." unique_id=577141127 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.39809027, 0, 0.91734624, 0, 1, 0, -0.91734624, 0, -0.39809027, 200.5725, 2.0663188, 78.27122)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto9" type="Area3D" parent="." unique_id=1365733180 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.5152875, 0, 0.85701734, 0, 0.99999994, 0, -0.85701734, 0, -0.5152875, -88.22589, 5.658416, 172.05544)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto10" type="Area3D" parent="." unique_id=2142453022 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.95619535, 0, -0.29272923, 0, 1, 0, 0.29272923, 0, 0.95619535, 122.17353, 4.625712, 129.48122)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto11" type="Area3D" parent="." unique_id=1913838994 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.5780499, 0, 0.81600136, 0, 1, 0, -0.8160013, 0, 0.57804996, 47.56342, 3.3001416, 85.48296)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto12" type="Area3D" parent="." unique_id=659787872 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.9859576, 0, 0.16699542, 0, 0.99999994, 0, -0.1669954, 0, -0.9859577, 54.17749, 3.40903, 75.751976)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto13" type="Area3D" parent="." unique_id=2069555058 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.98575777, 0, 0.16817118, 0, 0.99999994, 0, -0.16817118, 0, 0.98575777, -147.88057, 8.155629, 35.48553)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto14" type="Area3D" parent="." unique_id=1919759953 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.87323475, 0, -0.4872998, 0, 1, 0, 0.4872998, 0, 0.87323475, 8.625247, 4.205315, 133.73819)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto15" type="Area3D" parent="." unique_id=53662047 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.11214457, 0, -0.9936919, 0, 0.99999994, 0, 0.9936919, 0, -0.11214457, -51.126266, 16.517479, -141.11697)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto16" type="Area3D" parent="." unique_id=526760073 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.82798696, 0, -0.5607475, 0, 0.99999994, 0, 0.5607476, 0, -0.8279868, 103.74776, 3.7173655, 104.37941)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto17" type="Area3D" parent="." unique_id=1374177595 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.9289929, 0, -0.37009752, 0, 0.99999994, 0, 0.37009752, 0, 0.9289929, 12.934144, 3.571823, 148.84325)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto18" type="Area3D" parent="." unique_id=636858526 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.72417593, 0, 0.68961525, 0, 1, 0, -0.68961525, 0, -0.72417593, 51.035385, 19.476198, -49.43726)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto19" type="Area3D" parent="." unique_id=1442894115 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.725234, 0, -0.6885025, 0, 0.99999994, 0, 0.6885025, 0, 0.725234, 39.615242, 3.4515493, 132.9909)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto20" type="Area3D" parent="." unique_id=227119499 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.99435556, 0, -0.10609915, 0, 1, 0, 0.10609915, 0, 0.99435556, 171.19304, 1.6517125, 133.49129)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto21" type="Area3D" parent="." unique_id=447009242 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.91051894, 0, 0.41346726, 0, 1, 0, -0.41346723, 0, 0.910519, -59.89995, 16.235193, -143.90482)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto22" type="Area3D" parent="." unique_id=382393393 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.96244645, 0, -0.2714716, 0, 0.99999994, 0, 0.2714716, 0, 0.96244645, -88.77728, 8.944828, 74.45566)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto23" type="Area3D" parent="." unique_id=2116948443 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.98824674, 0, 0.15286703, 0, 1, 0, -0.15286703, 0, -0.98824674, 90.63053, 3.470495, 80.421364)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto24" type="Area3D" parent="." unique_id=1598404983 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.29960296, 0, -0.95406395, 0, 1, 0, 0.95406395, 0, -0.29960296, 88.72079, 5.122032, 147.08571)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto25" type="Area3D" parent="." unique_id=532096746 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.9760744, 0, -0.2174367, 0, 0.99999994, 0, 0.2174367, 0, 0.9760744, 141.20282, 7.4059873, 35.21754)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto26" type="Area3D" parent="." unique_id=1845048234 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.96888626, 0, -0.24750635, 0, 1, 0, 0.24750635, 0, 0.96888626, 87.66747, 3.4555087, 98.81361)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto27" type="Area3D" parent="." unique_id=1750608718 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.90833294, 0, -0.41824788, 0, 1, 0, 0.41824788, 0, 0.90833294, 123.568565, 4.0509505, 77.590126)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto28" type="Area3D" parent="." unique_id=1827916883 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.14658657, 0, -0.98919785, 0, 1, 0, 0.98919785, 0, 0.14658657, 9.841953, 3.9768987, 98.21998)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto29" type="Area3D" parent="." unique_id=2050919452 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.670319, 0, 0.742073, 0, 0.99999994, 0, -0.74207306, 0, -0.67031896, 167.86131, 6.8917313, -20.897985)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto30" type="Area3D" parent="." unique_id=1893295405 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.53686047, 0, -0.843671, 0, 1, 0, 0.843671, 0, 0.53686047, -55.48401, 5.7195663, -2.358278)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto31" type="Area3D" parent="." unique_id=1138583789 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.39868486, 0, -0.91708785, 0, 1, 0, 0.917088, 0, 0.3986848, -36.173866, 8.416004, 119.13394)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto32" type="Area3D" parent="." unique_id=903122399 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.24484432, 0, 0.9695624, 0, 0.99999994, 0, -0.9695624, 0, 0.24484432, -11.43744, 20.842245, -123.289116)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto33" type="Area3D" parent="." unique_id=343871515 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.44769225, 0, -0.8941877, 0, 1, 0, 0.8941876, 0, 0.44769228, 44.53835, 3.3253927, 159.82904)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto34" type="Area3D" parent="." unique_id=953363645 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.19195639, 0, 0.98140347, 0, 1, 0, -0.98140347, 0, -0.19195639, -58.003742, 5.5004992, 7.575294)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto35" type="Area3D" parent="." unique_id=957477324 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.05039748, 0, -0.9987292, 0, 1, 0, 0.9987292, 0, -0.05039748, 23.033789, 6.6480403, 6.017171)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto36" type="Area3D" parent="." unique_id=892067598 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.19206682, 0, 0.9813818, 0, 0.99999994, 0, -0.98138183, 0, -0.1920668, -73.42827, 8.157889, 102.360214)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto37" type="Area3D" parent="." unique_id=1065722211 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.7849137, 0, -0.61960506, 0, 0.99999994, 0, 0.61960506, 0, 0.7849137, 52.346592, 7.4708567, -0.30978295)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto38" type="Area3D" parent="." unique_id=1149526214 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.8895108, 0, -0.4569142, 0, 1, 0, 0.45691413, 0, -0.8895109, 34.377464, 3.4131806, 44.01895)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto39" type="Area3D" parent="." unique_id=185967448 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.9368493, 0, 0.34973326, 0, 1, 0, -0.34973326, 0, -0.9368493, -1.4872173, 4.557191, 8.010537)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto40" type="Area3D" parent="." unique_id=1036195329 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.8104229, 0, 0.58584535, 0, 0.99999994, 0, -0.58584535, 0, 0.8104229, 27.88984, 3.5050387, 71.76031)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto41" type="Area3D" parent="." unique_id=554714933 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.91221625, 0, 0.40970898, 0, 1, 0, -0.409709, 0, 0.9122162, 39.67572, 3.3340688, 183.62276)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto42" type="Area3D" parent="." unique_id=974044396 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.6071091, 0, 0.7946184, 0, 1, 0, -0.7946185, 0, 0.60710907, 56.9794, 20.063713, -175.90115)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto43" type="Area3D" parent="." unique_id=1975637003 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.95887643, 0, -0.28382388, 0, 0.99999994, 0, 0.28382388, 0, 0.95887643, 175.60657, 7.049025, 45.15731)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto44" type="Area3D" parent="." unique_id=986365719 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.9699022, 0, -0.24349456, 0, 1, 0, 0.24349456, 0, -0.9699022, -95.56649, 15.443337, -196.4535)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto45" type="Area3D" parent="." unique_id=590496641 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.5933885, 0, 0.80491614, 0, 1, 0, -0.8049161, 0, 0.59338856, -117.350296, 15.74559, -88.87796)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto46" type="Area3D" parent="." unique_id=334198905 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.019145738, 0, -0.9998167, 0, 0.99999994, 0, 0.9998167, 0, -0.019145738, -112.78243, 16.22966, -176.2463)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto47" type="Area3D" parent="." unique_id=478353671 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.7808931, 0, 0.6246647, 0, 1, 0, -0.6246647, 0, -0.7808931, -56.466473, 16.698027, -52.92793)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto48" type="Area3D" parent="." unique_id=367655513 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.98270255, 0, -0.18519105, 0, 0.99999994, 0, 0.18519105, 0, -0.98270255, 107.01559, 5.330287, 160.91159)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto49" type="Area3D" parent="." unique_id=2007657871 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.28087857, 0, -0.9597433, 0, 1, 0, 0.95974326, 0, -0.2808786, -210.41225, 1.728533, -79.86598)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto50" type="Area3D" parent="." unique_id=2035606520 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.31810546, 0, -0.94805527, 0, 0.99999994, 0, 0.9480553, 0, 0.31810543, -13.556692, 17.524384, -176.76976)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto51" type="Area3D" parent="." unique_id=303746047 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.12281183, 0, -0.99243, 0, 1, 0, 0.9924299, 0, -0.12281184, 97.70981, 10.706611, -32.90537)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto52" type="Area3D" parent="." unique_id=478602241 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.9937721, 0, 0.11143141, 0, 0.99999994, 0, -0.111431405, 0, 0.99377215, 117.70546, 6.083543, 34.4251)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto53" type="Area3D" parent="." unique_id=284566288 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.41942406, 0, -0.9077904, 0, 0.99999994, 0, 0.9077904, 0, 0.41942406, -86.110855, 16.196394, -107.615875)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto54" type="Area3D" parent="." unique_id=138361051 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.23276797, 0, -0.9725323, 0, 1, 0, 0.9725322, 0, -0.23276798, 33.786034, 20.565756, -183.146)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto55" type="Area3D" parent="." unique_id=305681379 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.355973, 0, 0.9344962, 0, 1, 0, -0.9344962, 0, -0.355973, 6.523477, 20.910168, -158.0817)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto56" type="Area3D" parent="." unique_id=1113725855 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.593087, 0, -0.8051383, 0, 1, 0, 0.80513823, 0, 0.5930871, -24.661613, 7.7690187, 72.75)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto57" type="Area3D" parent="." unique_id=79465708 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.96635866, 0, 0.25719798, 0, 1, 0, -0.25719798, 0, 0.96635866, 180.93758, 6.514015, -12.154029)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto58" type="Area3D" parent="." unique_id=1509723207 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.81455404, 0, 0.5800876, 0, 1, 0, -0.58008766, 0, -0.814554, 82.84218, 3.5661676, 118.290115)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto59" type="Area3D" parent="." unique_id=1726566280 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.53549886, 0, -0.84453595, 0, 0.99999994, 0, 0.84453595, 0, 0.53549886, 192.5, 3.160742, -89.62194)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto60" type="Area3D" parent="." unique_id=1895320624 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.7633514, 0, -0.6459834, 0, 0.99999994, 0, 0.64598334, 0, 0.76335144, -110.19542, 8.49471, 24.791336)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto61" type="Area3D" parent="." unique_id=1991332054 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.30370188, 0, 0.95276713, 0, 1, 0, -0.9527671, 0, -0.3037019, 98.777756, 21.081919, -69.40677)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto62" type="Area3D" parent="." unique_id=696816355 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.78463507, 0, 0.61995786, 0, 1, 0, -0.6199578, 0, 0.7846351, 16.740639, 3.5288332, 135.93073)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto63" type="Area3D" parent="." unique_id=583405391 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.22681205, 0, -0.9739385, 0, 1, 0, 0.9739385, 0, 0.22681205, -58.321568, 14.1318865, -231.60547)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto64" type="Area3D" parent="." unique_id=719714290 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.1007411, 0, 0.9949127, 0, 1, 0, -0.9949127, 0, 0.1007411, 65.270226, 3.4858563, 79.4819)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto65" type="Area3D" parent="." unique_id=123123682 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.5791903, 0, 0.81519234, 0, 0.99999994, 0, -0.81519234, 0, 0.5791903, -90.71646, 16.972929, -150.71689)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto66" type="Area3D" parent="." unique_id=1303620787 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.40547082, 0, -0.914108, 0, 1, 0, 0.914108, 0, 0.40547082, 72.51938, 21.739492, -152.61426)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto67" type="Area3D" parent="." unique_id=327966155 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.95610327, 0, -0.29302973, 0, 1, 0, 0.2930297, 0, -0.9561033, 128.61551, 13.15672, -67.651794)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto68" type="Area3D" parent="." unique_id=681459847 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.41370612, 0, 0.91041034, 0, 1, 0, -0.91041046, 0, 0.41370606, 61.073654, 4.113282, 164.19664)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto69" type="Area3D" parent="." unique_id=492557130 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.96803236, 0, -0.25082532, 0, 1, 0, 0.25082532, 0, -0.96803236, -215.31639, 1.736917, -17.40724)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto70" type="Area3D" parent="." unique_id=1017750412 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.51419663, 0, 0.85767233, 0, 1, 0, -0.85767233, 0, 0.51419663, -26.741993, 15.415427, -221.83997)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto71" type="Area3D" parent="." unique_id=614735220 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.8611742, 0, -0.50830984, 0, 0.99999994, 0, 0.5083099, 0, 0.86117417, -104.86078, 16.543194, -169.49611)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto72" type="Area3D" parent="." unique_id=899657493 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.70215964, 0, -0.7120195, 0, 1, 0, 0.71201944, 0, 0.7021597, 215.82567, 1.8729936, 23.983112)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto73" type="Area3D" parent="." unique_id=123532284 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.7803454, 0, -0.6253488, 0, 0.99999994, 0, 0.6253488, 0, 0.7803454, 19.844992, 3.3646202, 198.01878)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto74" type="Area3D" parent="." unique_id=804040001 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.80712146, 0, -0.59038544, 0, 0.99999994, 0, 0.59038544, 0, -0.80712146, -78.94575, 16.250185, -123.70429)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto75" type="Area3D" parent="." unique_id=797914066 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.107605554, 0, -0.9941937, 0, 1, 0, 0.9941937, 0, -0.107605554, -83.63203, 16.49356, -162.33658)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto76" type="Area3D" parent="." unique_id=2030742930 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.12512845, 0, -0.99214053, 0, 1, 0, 0.99214053, 0, 0.12512845, 51.37396, 3.5549564, 151.08694)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto77" type="Area3D" parent="." unique_id=679451381 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.116359025, 0, 0.9932072, 0, 1, 0, -0.9932072, 0, -0.116359025, 16.430468, 21.449532, -166.50096)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto78" type="Area3D" parent="." unique_id=148263830 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.8038749, 0, -0.59479827, 0, 1, 0, 0.5947982, 0, 0.80387497, -54.181587, 5.2627654, 78.74979)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto79" type="Area3D" parent="." unique_id=406914208 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.98838806, 0, -0.1519506, 0, 0.99999994, 0, 0.1519506, 0, -0.98838806, 136.14268, 5.313642, 61.311256)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto80" type="Area3D" parent="." unique_id=2093691746 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.9996484, 0, 0.026513243, 0, 0.99999994, 0, -0.026513241, 0, -0.99964845, 171.59668, 7.3406677, -83.22495)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto81" type="Area3D" parent="." unique_id=227870852 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.97545683, 0, -0.22019072, 0, 1, 0, 0.22019072, 0, -0.97545683, -50.43814, 4.4640436, 20.515373)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto82" type="Area3D" parent="." unique_id=206910924 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.5341636, 0, -0.8453811, 0, 1, 0, 0.84538114, 0, -0.53416353, 141.25867, 12.3230915, -76.291245)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto83" type="Area3D" parent="." unique_id=1403732261 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.4786186, 0, 0.87802285, 0, 0.99999994, 0, -0.8780229, 0, 0.47861856, 121.33238, 3.6762156, 86.04898)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto84" type="Area3D" parent="." unique_id=1412894693 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.88776046, 0, 0.46030575, 0, 0.99999994, 0, -0.46030575, 0, -0.88776046, 151.29305, 8.047995, 10.207291)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto85" type="Area3D" parent="." unique_id=76243216 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.99600714, 0, -0.08927326, 0, 1, 0, 0.08927327, 0, -0.9960071, 65.63368, 20.09605, -53.77319)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto86" type="Area3D" parent="." unique_id=123805415 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.86891437, 0, -0.49496242, 0, 1, 0, 0.49496242, 0, 0.86891437, -16.60357, 15.735439, -218.04942)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto87" type="Area3D" parent="." unique_id=478812783 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.9412405, 0, -0.33773702, 0, 1, 0, 0.33773702, 0, -0.9412405, -145.74236, 7.6774945, 121.46079)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto88" type="Area3D" parent="." unique_id=603941586 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.8285353, 0, 0.55993676, 0, 1, 0, -0.55993676, 0, -0.8285353, 143.96086, 11.788224, -76.198044)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto89" type="Area3D" parent="." unique_id=962757903 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.29818377, 0, 0.9545085, 0, 0.99999994, 0, -0.9545085, 0, 0.29818377, -26.831758, 6.9082212, 141.89505)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto90" type="Area3D" parent="." unique_id=1696730686 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.80270416, 0, 0.5963774, 0, 0.99999994, 0, -0.59637743, 0, -0.8027041, 137.87273, 10.653697, -136.47794)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto91" type="Area3D" parent="." unique_id=1163194653 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.99721533, 0, -0.0745763, 0, 1, 0, 0.0745763, 0, -0.99721533, 74.82619, 3.4556062, 116.59149)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto92" type="Area3D" parent="." unique_id=1760215881 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.9929375, 0, 0.118638724, 0, 0.99999994, 0, -0.11863873, 0, 0.99293745, -54.134068, 5.09301, 170.04811)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto93" type="Area3D" parent="." unique_id=1009878766 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.82288307, 0, 0.5682108, 0, 1, 0, -0.5682108, 0, 0.82288307, -116.93733, 16.943737, -127.59721)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto94" type="Area3D" parent="." unique_id=1531036261 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.99778426, 0, -0.066532366, 0, 1, 0, 0.066532366, 0, 0.99778426, -58.271965, 16.170036, -145.68106)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto95" type="Area3D" parent="." unique_id=1821467987 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.99434453, 0, -0.1062023, 0, 1, 0, 0.1062023, 0, -0.99434453, 149.13293, 4.351159, 95.259384)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto96" type="Area3D" parent="." unique_id=7620039 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.11565711, 0, 0.9932892, 0, 1, 0, -0.9932891, 0, -0.11565712, 86.236786, 4.993353, 31.565712)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto97" type="Area3D" parent="." unique_id=408688792 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.1599634, 0, -0.9871229, 0, 1, 0, 0.98712295, 0, -0.15996338, -89.50064, 16.22191, -174.94398)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto98" type="Area3D" parent="." unique_id=1877024297 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.051906127, 0, -0.998652, 0, 1, 0, 0.998652, 0, -0.051906127, 114.20752, 11.713413, -154.68735)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto99" type="Area3D" parent="." unique_id=817251237 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.5061161, 0, 0.8624653, 0, 0.99999994, 0, -0.8624653, 0, -0.5061161, -24.201132, 16.350012, -207.40877)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto100" type="Area3D" parent="." unique_id=1889711456 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.90621096, 0, -0.42282584, 0, 1, 0, 0.42282587, 0, 0.9062109, -76.96763, 16.171467, -114.569626)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto101" type="Area3D" parent="." unique_id=945152610 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.0022630552, 0, -0.99999744, 0, 1, 0, 0.99999744, 0, -0.0022630552, -144.16704, 7.8284817, 90.83668)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto102" type="Area3D" parent="." unique_id=1831629534 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.998016, 0, -0.062960744, 0, 0.99999994, 0, 0.062960744, 0, 0.998016, 35.703594, 3.5994387, 51.757587)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto103" type="Area3D" parent="." unique_id=1773591935 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.6034812, 0, 0.7973772, 0, 1, 0, -0.7973772, 0, -0.6034812, 73.04604, 11.830457, -207.90533)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto104" type="Area3D" parent="." unique_id=1629399947 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.97850204, 0, 0.20623711, 0, 1, 0, -0.20623711, 0, -0.97850204, -129.66786, 12.831318, -77.231766)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto105" type="Area3D" parent="." unique_id=2067330616 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.23966436, 0, -0.9708558, 0, 1, 0, 0.9708557, 0, 0.23966438, -79.21623, 5.0701, 35.564186)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto106" type="Area3D" parent="." unique_id=515086922 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.015140237, 0, 0.9998854, 0, 0.99999994, 0, -0.9998854, 0, -0.015140237, -65.35545, 16.00091, -95.269615)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto107" type="Area3D" parent="." unique_id=277767 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.32172328, 0, -0.94683367, 0, 0.99999994, 0, 0.94683367, 0, 0.32172328, -191.65683, 6.5535693, 31.620901)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto108" type="Area3D" parent="." unique_id=761858218 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.9594635, 0, -0.28183296, 0, 1, 0, 0.28183296, 0, -0.9594635, -55.338516, 15.942266, -189.02715)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto109" type="Area3D" parent="." unique_id=1438303019 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.9471255, 0, 0.3208633, 0, 1, 0, -0.3208633, 0, 0.9471255, 50.79898, 20.044516, -181.82516)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto110" type="Area3D" parent="." unique_id=1181536176 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.50697625, 0, 0.86196005, 0, 1, 0, -0.86196005, 0, 0.50697625, -37.15323, 8.274803, 85.42684)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto111" type="Area3D" parent="." unique_id=1545753160 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.05277278, 0, -0.9986065, 0, 1, 0, 0.99860656, 0, -0.052772775, -141.24261, 14.440194, -186.94455)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto112" type="Area3D" parent="." unique_id=1087617649 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.9447989, 0, -0.32765064, 0, 0.99999994, 0, 0.3276506, 0, 0.94479895, -138.19981, 16.678501, -125.33595)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto113" type="Area3D" parent="." unique_id=1901112343 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.8620731, 0, -0.5067838, 0, 1, 0, 0.5067837, 0, -0.8620732, -115.718315, 15.155821, -190.33977)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto114" type="Area3D" parent="." unique_id=836531133 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.9720227, 0, -0.23488656, 0, 0.99999994, 0, 0.23488654, 0, 0.9720228, -202.18161, 3.7837708, -24.637665)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto115" type="Area3D" parent="." unique_id=1586978076 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.6642362, 0, 0.7475228, 0, 1, 0, -0.7475228, 0, -0.6642362, -109.70525, 7.682137, -4.9670057)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto116" type="Area3D" parent="." unique_id=740223062 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.6039391, 0, 0.79703045, 0, 1, 0, -0.79703045, 0, 0.6039391, -24.680933, 4.1173205, 25.524773)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto117" type="Area3D" parent="." unique_id=592105486 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.16829959, 0, 0.9857359, 0, 0.99999994, 0, -0.98573583, 0, 0.1682996, -84.21936, 15.994915, -175.1902)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto118" type="Area3D" parent="." unique_id=69464741 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.75639904, 0, 0.6541104, 0, 1, 0, -0.6541104, 0, -0.75639904, 138.18396, 4.3989205, 77.04219)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto119" type="Area3D" parent="." unique_id=2007669515 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.10839154, 0, -0.9941082, 0, 1, 0, 0.9941082, 0, 0.10839154, 107.7088, 11.353216, -39.437855)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto120" type="Area3D" parent="." unique_id=2047567845 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.6985072, 0, -0.71560305, 0, 1, 0, 0.71560305, 0, 0.6985072, -111.36605, 3.9290519, 177.94476)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto121" type="Area3D" parent="." unique_id=1194874675 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.39033568, 0, 0.9206726, 0, 1, 0, -0.9206726, 0, 0.39033568, -20.85378, 6.0309267, 83.939354)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto122" type="Area3D" parent="." unique_id=1117410534 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.80616236, 0, 0.5916944, 0, 0.99999994, 0, -0.5916944, 0, -0.80616236, -162.12152, 7.408325, 110.47195)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto123" type="Area3D" parent="." unique_id=532185469 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.046829894, 0, 0.9989028, 0, 0.99999994, 0, -0.99890286, 0, -0.04682989, -22.943281, 20.015099, -40.529705)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto124" type="Area3D" parent="." unique_id=104499096 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.12937179, 0, 0.9915961, 0, 1, 0, -0.99159616, 0, 0.12937178, 134.28871, 4.3439007, 131.68246)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto125" type="Area3D" parent="." unique_id=1877830138 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.99795645, 0, 0.06389568, 0, 1, 0, -0.06389568, 0, 0.9979565, -91.23784, 9.157435, 8.270015)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto126" type="Area3D" parent="." unique_id=1173767307 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.9868031, 0, 0.16192488, 0, 1, 0, -0.16192488, 0, -0.9868031, -76.09746, 7.022291, -1.0243706)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto127" type="Area3D" parent="." unique_id=1084578801 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.1589796, 0, -0.98728186, 0, 1, 0, 0.98728186, 0, 0.1589796, 30.6311, 20.368515, -184.00781)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto128" type="Area3D" parent="." unique_id=1494095381 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.8142832, 0, -0.5804678, 0, 0.99999994, 0, 0.5804678, 0, -0.8142832, -46.53573, 17.299858, -46.587765)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto129" type="Area3D" parent="." unique_id=276796975 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.75245315, 0, -0.65864575, 0, 1, 0, 0.65864575, 0, -0.75245315, 104.48846, 5.073061, -193.41347)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto130" type="Area3D" parent="." unique_id=1587564235 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.8256364, 0, 0.5642025, 0, 0.99999994, 0, -0.5642024, 0, 0.82563645, 5.1991286, 3.528733, 194.96086)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto131" type="Area3D" parent="." unique_id=1165475252 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.97937375, 0, 0.20205718, 0, 1, 0, -0.20205718, 0, -0.97937375, 76.65724, 5.2646794, 16.790178)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto132" type="Area3D" parent="." unique_id=1963267259 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.52871835, 0, 0.84879726, 0, 1, 0, -0.8487972, 0, -0.5287184, -154.28157, 10.801718, 53.918873)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto133" type="Area3D" parent="." unique_id=671567512 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.6574587, 0, -0.75349057, 0, 1, 0, 0.75349057, 0, 0.6574587, 4.2984548, 15.73379, -221.3066)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto134" type="Area3D" parent="." unique_id=31882071 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.38461933, 0, -0.9230752, 0, 1, 0, 0.9230752, 0, -0.38461933, -37.063614, 7.395804, 139.4834)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto135" type="Area3D" parent="." unique_id=1482618408 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.98660004, 0, 0.16315709, 0, 1, 0, -0.16315709, 0, -0.98660004, -205.53127, 2.86142, -78.38057)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto136" type="Area3D" parent="." unique_id=1928437973 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.50156385, 0, 0.8651206, 0, 1, 0, -0.86512053, 0, -0.5015639, 81.10151, 5.142161, 169.42703)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto137" type="Area3D" parent="." unique_id=499021212 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.9724587, 0, 0.23307511, 0, 1, 0, -0.23307511, 0, 0.9724587, 161.86728, 7.3426495, 45.006805)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto138" type="Area3D" parent="." unique_id=72221750 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.10635534, 0, -0.9943282, 0, 1, 0, 0.99432814, 0, -0.10635535, 51.174763, 3.4610994, 55.03966)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto139" type="Area3D" parent="." unique_id=513681246 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.9643507, 0, -0.2646272, 0, 1, 0, 0.26462716, 0, 0.96435076, 70.97296, 11.131924, -226.22485)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto140" type="Area3D" parent="." unique_id=481118344 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.37190306, 0, 0.92827153, 0, 1, 0, -0.9282716, 0, 0.37190303, -57.704693, 14.563458, -222.87585)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto141" type="Area3D" parent="." unique_id=2122280104 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.08041753, 0, 0.99676126, 0, 1, 0, -0.99676126, 0, -0.08041753, -30.62029, 14.488419, -236.93547)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto142" type="Area3D" parent="." unique_id=1232288553 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.99262965, 0, -0.12118693, 0, 0.99999994, 0, 0.12118692, 0, 0.9926297, -35.653347, 6.949662, 38.678585)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto143" type="Area3D" parent="." unique_id=2117931351 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.9019039, 0, -0.4319366, 0, 1, 0, 0.43193656, 0, 0.901904, 25.943285, 8.055964, -5.195337)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto144" type="Area3D" parent="." unique_id=1436492241 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.8257881, 0, -0.56398046, 0, 1, 0, 0.5639805, 0, -0.825788, -71.87409, 16.030909, -110.92054)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto145" type="Area3D" parent="." unique_id=988584089 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.68200153, 0, -0.7313507, 0, 1, 0, 0.7313507, 0, 0.68200153, 130.19745, 15.540955, -81.49898)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto146" type="Area3D" parent="." unique_id=612114041 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.883683, 0, -0.46808574, 0, 1, 0, 0.46808574, 0, 0.883683, -90.07402, 8.34786, 5.0072584)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto147" type="Area3D" parent="." unique_id=630373654 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.6209542, 0, 0.78384686, 0, 1, 0, -0.78384686, 0, -0.6209542, -118.37943, 12.403224, 128.64777)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto148" type="Area3D" parent="." unique_id=970795631 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.678698, 0, -0.7344174, 0, 1, 0, 0.73441744, 0, -0.67869794, 152.07513, 7.204793, -19.313065)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto149" type="Area3D" parent="." unique_id=672707303 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.33338967, 0, -0.94278914, 0, 1, 0, 0.94278914, 0, -0.33338967, -137.72116, 16.244373, -109.18643)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto150" type="Area3D" parent="." unique_id=380161527 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.052505013, 0, 0.9986206, 0, 1, 0, -0.9986206, 0, 0.052505013, -45.57984, 8.887913, 119.83798)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto151" type="Area3D" parent="." unique_id=1051475792 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.72992617, 0, -0.683526, 0, 0.99999994, 0, 0.683526, 0, 0.72992617, 66.63675, 3.4844089, 72.21777)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto152" type="Area3D" parent="." unique_id=145377368 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.28109965, 0, -0.9596786, 0, 1, 0, 0.9596786, 0, 0.28109965, -32.63508, 3.8042052, 7.538706)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto153" type="Area3D" parent="." unique_id=26432960 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.9999201, 0, -0.012640465, 0, 0.99999994, 0, 0.012640465, 0, -0.9999201, -166.15668, 9.196607, 30.23373)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto154" type="Area3D" parent="." unique_id=953949796 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.79629385, 0, 0.60491, 0, 0.99999994, 0, -0.60491, 0, -0.79629385, 141.55821, 10.275879, -62.537857)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto155" type="Area3D" parent="." unique_id=2008552134 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.053085554, 0, 0.99859, 0, 1, 0, -0.99858993, 0, -0.053085558, 85.39994, 9.637233, -24.352463)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto156" type="Area3D" parent="." unique_id=122091612 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.3336411, 0, 0.94270015, 0, 1, 0, -0.9427001, 0, -0.33364114, 118.26405, 5.5880513, -173.83325)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto157" type="Area3D" parent="." unique_id=1064610848 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.99528956, 0, 0.09694613, 0, 0.99999994, 0, -0.09694613, 0, 0.99528956, -178.35175, 6.8323674, 68.530106)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto158" type="Area3D" parent="." unique_id=926797096 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.6757977, 0, -0.73708713, 0, 1, 0, 0.7370872, 0, 0.67579764, -112.95512, 5.6863136, -19.157093)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto159" type="Area3D" parent="." unique_id=962440231 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.80756867, 0, -0.58977354, 0, 0.99999994, 0, 0.58977354, 0, -0.80756867, 87.10451, 5.793875, 5.210293)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto160" type="Area3D" parent="." unique_id=647634393 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.11816817, 0, -0.9929936, 0, 1, 0, 0.99299353, 0, 0.118168175, -91.2871, 16.050234, -82.74752)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto161" type="Area3D" parent="." unique_id=339635353 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.51547843, 0, -0.8569025, 0, 1, 0, 0.85690254, 0, -0.5154784, 109.96203, 3.8014925, 79.53166)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto162" type="Area3D" parent="." unique_id=457120983 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.13724437, 0, 0.9905372, 0, 0.99999994, 0, -0.99053717, 0, 0.13724439, 84.124565, 2.125495, 195.5252)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto163" type="Area3D" parent="." unique_id=911431638 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.8737769, 0, 0.48632696, 0, 1, 0, -0.48632696, 0, 0.8737769, -80.28855, 16.701752, -137.32626)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto164" type="Area3D" parent="." unique_id=28256772 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.9406744, 0, 0.33931056, 0, 1, 0, -0.33931056, 0, 0.9406744, -85.7989, 15.369075, -63.70953)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto165" type="Area3D" parent="." unique_id=928187479 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.9999809, 0, 0.006175868, 0, 1, 0, -0.006175868, 0, -0.9999809, 178.02853, 5.134837, 76.234535)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto166" type="Area3D" parent="." unique_id=650808993 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.4969953, 0, 0.86775315, 0, 1, 0, -0.8677532, 0, -0.49699527, -176.54445, 6.199474, 105.52224)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto167" type="Area3D" parent="." unique_id=893099648 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.9504139, 0, -0.31098786, 0, 1, 0, 0.3109879, 0, -0.9504138, 155.92923, 8.0919695, -54.1748)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto168" type="Area3D" parent="." unique_id=198903847 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.97257257, 0, -0.23259948, 0, 1, 0, 0.23259947, 0, 0.9725726, 132.77258, 2.4725444, 165.40775)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto169" type="Area3D" parent="." unique_id=1415127909 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.96584755, 0, 0.2591109, 0, 1, 0, -0.2591109, 0, -0.96584755, -123.15509, 9.511435, -60.508835)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto170" type="Area3D" parent="." unique_id=1461446795 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.08546118, 0, -0.9963414, 0, 1, 0, 0.99634147, 0, -0.08546118, 127.91974, 3.695214, 95.83194)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto171" type="Area3D" parent="." unique_id=1084418065 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.26151574, 0, 0.96519923, 0, 1, 0, -0.96519923, 0, 0.26151574, 189.31429, 5.9704523, 19.921703)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto172" type="Area3D" parent="." unique_id=2117385533 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.5460851, 0, 0.8377297, 0, 0.99999994, 0, -0.8377297, 0, -0.5460851, -89.86016, 10.779592, -50.91043)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto173" type="Area3D" parent="." unique_id=1065924817 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.9786475, 0, 0.2055458, 0, 1, 0, -0.2055458, 0, -0.9786475, -120.42037, 15.833012, -179.64297)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto174" type="Area3D" parent="." unique_id=2139068261 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.8398225, 0, -0.5428611, 0, 0.99999994, 0, 0.54286116, 0, -0.8398224, 95.92289, 4.063208, 55.915688)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto175" type="Area3D" parent="." unique_id=921608368 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.4490651, 0, -0.893499, 0, 1, 0, 0.89349896, 0, -0.44906512, -20.796822, 17.891985, -153.92662)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto176" type="Area3D" parent="." unique_id=1926916776 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.21543849, 0, 0.97651744, 0, 0.99999994, 0, -0.97651744, 0, -0.21543849, -159.09473, 14.427933, -173.32649)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto177" type="Area3D" parent="." unique_id=1510586043 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.5383963, 0, 0.8426918, 0, 0.99999994, 0, -0.8426918, 0, -0.5383963, -20.594992, 19.02989, -27.532692)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto178" type="Area3D" parent="." unique_id=1618319651 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.071102664, 0, -0.99746895, 0, 1, 0, 0.997469, 0, 0.07110266, -82.03223, 11.302167, 109.52843)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto179" type="Area3D" parent="." unique_id=620790070 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.089585595, 0, 0.9959791, 0, 1, 0, -0.9959791, 0, -0.089585595, -43.382515, 17.039656, -106.34083)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto180" type="Area3D" parent="." unique_id=2016054251 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.5679391, 0, 0.8230706, 0, 0.99999994, 0, -0.8230706, 0, -0.5679391, -188.11539, 11.709785, -117.31993)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto181" type="Area3D" parent="." unique_id=1988254962 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.9233204, 0, 0.38403034, 0, 1, 0, -0.3840303, 0, 0.9233205, -131.94984, 15.359143, -178.91068)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto182" type="Area3D" parent="." unique_id=1697649883 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.37789214, 0, 0.9258496, 0, 0.99999994, 0, -0.9258496, 0, -0.37789214, -77.01574, 15.773003, -199.77489)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto183" type="Area3D" parent="." unique_id=895254904 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.36035144, 0, 0.9328166, 0, 1, 0, -0.93281657, 0, -0.36035147, -126.17471, 2.5759163, 173.23953)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto184" type="Area3D" parent="." unique_id=1831080981 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.8185063, 0, -0.5744974, 0, 1, 0, 0.5744974, 0, -0.8185063, -213.12688, 2.148639, -10.746087)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto185" type="Area3D" parent="." unique_id=195654735 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.38886005, 0, 0.9212968, 0, 1, 0, -0.9212968, 0, -0.38886005, 60.646133, 3.9096448, 167.59164)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto186" type="Area3D" parent="." unique_id=628944797 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.99398327, 0, 0.10953141, 0, 1, 0, -0.1095314, 0, -0.9939833, 52.776802, 3.8330362, 154.7303)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto187" type="Area3D" parent="." unique_id=1717911977 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.94045556, 0, -0.33991647, 0, 0.99999994, 0, 0.33991644, 0, -0.9404556, -157.78175, 16.43794, -132.15681)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto188" type="Area3D" parent="." unique_id=495201696 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.05650988, 0, -0.99840206, 0, 0.99999994, 0, 0.998402, 0, -0.056509882, 61.17467, 8.364944, -9.076)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto189" type="Area3D" parent="." unique_id=635427423 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.45554754, 0, -0.89021146, 0, 1, 0, 0.89021146, 0, 0.45554754, -22.281511, 5.4983826, 47.965298)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto190" type="Area3D" parent="." unique_id=890149288 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.8187716, 0, -0.5741193, 0, 1, 0, 0.5741194, 0, 0.8187715, 0.16435272, 3.52802, 176.44673)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto191" type="Area3D" parent="." unique_id=1081633494 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.39776427, 0, 0.9174876, 0, 0.99999994, 0, -0.9174876, 0, -0.39776427, -170.14148, 14.270026, -119.74408)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto192" type="Area3D" parent="." unique_id=1611128726 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.30260554, 0, 0.9531158, 0, 0.99999994, 0, -0.9531159, 0, -0.3026055, -183.08008, 10.408194, -101.16183)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto193" type="Area3D" parent="." unique_id=1904114094 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.8279747, 0, 0.5607653, 0, 1, 0, -0.5607653, 0, -0.8279747, -44.387535, 18.256979, -66.52533)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto194" type="Area3D" parent="." unique_id=2000744317 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.8365743, 0, -0.54785335, 0, 1, 0, 0.5478534, 0, -0.83657426, 80.554794, 4.514828, 137.41652)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto195" type="Area3D" parent="." unique_id=2079247502 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.54495174, 0, 0.8384674, 0, 0.99999994, 0, -0.8384674, 0, -0.54495174, 28.285398, 4.1832213, 33.362366)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto196" type="Area3D" parent="." unique_id=1253865926 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.62800866, 0, -0.7782063, 0, 1, 0, 0.7782062, 0, -0.6280087, 79.70426, 3.3845417, 84.871605)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto197" type="Area3D" parent="." unique_id=1894277497 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.63217247, 0, -0.77482766, 0, 1, 0, 0.7748277, 0, 0.6321724, 6.733605, 3.2163973, 73.50784)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto198" type="Area3D" parent="." unique_id=654533993 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.88963366, 0, -0.4566749, 0, 0.99999994, 0, 0.4566749, 0, -0.88963366, -14.420959, 1.8640616, 212.80872)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto199" type="Area3D" parent="." unique_id=2004827 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.5319842, 0, -0.84675425, 0, 1, 0, 0.84675425, 0, 0.5319842, -105.47894, 16.23251, -177.52505)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto200" type="Area3D" parent="." unique_id=1666224921 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.58823436, 0, -0.8086904, 0, 1, 0, 0.8086905, 0, -0.5882343, -41.657032, 7.928946, 88.41162)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto201" type="Area3D" parent="." unique_id=1630530956 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.8339686, 0, 0.5518119, 0, 1, 0, -0.5518119, 0, 0.8339686, -121.14771, 16.542892, -106.28132)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto202" type="Area3D" parent="." unique_id=1170850708 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.48174217, 0, -0.876313, 0, 0.99999994, 0, 0.87631303, 0, 0.48174214, -143.46907, 14.374707, -189.53004)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto203" type="Area3D" parent="." unique_id=369078550 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.33354703, 0, -0.9427334, 0, 1, 0, 0.94273347, 0, -0.333547, 193.53148, 3.7134078, 68.575294)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto204" type="Area3D" parent="." unique_id=716012266 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.8387228, 0, -0.5445586, 0, 1, 0, 0.5445586, 0, 0.8387228, 1.2763016, 3.4541607, 188.90361)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto205" type="Area3D" parent="." unique_id=649945537 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.6802303, 0, 0.7329984, 0, 1, 0, -0.7329983, 0, 0.6802304, 103.79053, 7.8541555, -178.2337)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto206" type="Area3D" parent="." unique_id=1253019671 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.32271472, 0, 0.94649625, 0, 1, 0, -0.9464962, 0, 0.32271475, 35.46638, 3.515614, 140.07974)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto207" type="Area3D" parent="." unique_id=784500158 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.2454838, 0, -0.9694007, 0, 1, 0, 0.9694007, 0, -0.2454838, 50.758266, 17.012707, -203.50334)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto208" type="Area3D" parent="." unique_id=1039549174 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.8934006, 0, 0.4492608, 0, 0.99999994, 0, -0.44926077, 0, -0.89340067, -46.852867, 7.978659, 90.8241)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto209" type="Area3D" parent="." unique_id=1464896604 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.50999707, 0, 0.86017615, 0, 1, 0, -0.86017615, 0, 0.50999707, 71.78159, 3.386714, 90.77722)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto210" type="Area3D" parent="." unique_id=343227227 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.090368986, 0, 0.9959083, 0, 1, 0, -0.9959084, 0, 0.09036898, 26.817472, 3.4284484, 66.96887)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto211" type="Area3D" parent="." unique_id=2102236877 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.51240575, 0, -0.8587435, 0, 1, 0, 0.8587435, 0, 0.51240575, -59.668545, 4.407121, 21.521492)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto212" type="Area3D" parent="." unique_id=1016018501 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.99654233, 0, -0.08308628, 0, 1, 0, 0.08308629, 0, -0.9965423, 162.97235, 1.8515326, 141.64845)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto213" type="Area3D" parent="." unique_id=2063409650 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.4292, 0, -0.9032095, 0, 1, 0, 0.9032095, 0, -0.4292, 41.44958, 3.2338464, 162.81456)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto214" type="Area3D" parent="." unique_id=473981788 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.39731124, 0, -0.9176839, 0, 0.99999994, 0, 0.91768384, 0, -0.39731127, 134.43076, 3.7249496, 101.30362)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto215" type="Area3D" parent="." unique_id=1279280288 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.9077268, 0, -0.41956154, 0, 1, 0, 0.4195615, 0, 0.9077269, 113.27863, 5.251366, 151.87994)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto216" type="Area3D" parent="." unique_id=1394384562 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.6112573, 0, 0.79143196, 0, 1, 0, -0.79143196, 0, -0.6112573, 89.44618, 21.53213, -66.25563)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto217" type="Area3D" parent="." unique_id=1000853348 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.39555976, 0, -0.91844016, 0, 1, 0, 0.91844016, 0, 0.39555976, -90.004135, 11.956742, 151.29443)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto218" type="Area3D" parent="." unique_id=911791633 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.81945086, 0, 0.5731494, 0, 1, 0, -0.57314944, 0, 0.8194508, -25.548119, 19.316507, -36.791553)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto219" type="Area3D" parent="." unique_id=1649677440 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(-0.47149983, 0, 0.8818661, 0, 0.99999994, 0, -0.8818661, 0, -0.47149983, -53.439552, 17.110815, -62.020485)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto220" type="Area3D" parent="." unique_id=336590650 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.1692383, 0, 0.9855751, 0, 1, 0, -0.98557514, 0, 0.16923828, 52.68354, 20.836012, -53.75106)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Arbusto221" type="Area3D" parent="." unique_id=1524824265 instance=ExtResource("1_3uxnh")]
+transform = Transform3D(0.6492642, 0, 0.7605629, 0, 1, 0, -0.76056296, 0, 0.64926416, -60.22222, 16.508265, -83.94704)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Rama" type="Area3D" parent="." unique_id=1882562566 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.4651881, -0.0021297089, -0.88520926, -0.0026961204, 0.99998903, -0.0038226987, 0.8852078, 0.004164905, 0.4651772, 8.945175, 3.478791, 155.27461)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama2" type="Area3D" parent="." unique_id=781147470 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.010432712, 0.27578557, -0.96116257, 0.14626814, 0.95045495, 0.27430087, 0.9891899, -0.14344917, -0.030422822, 138.88892, 10.790737, -133.43628)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama3" type="Area3D" parent="." unique_id=1856684029 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.41246766, -0.017840568, -0.91079754, -0.13140216, 0.9881872, -0.07886381, 0.9014455, 0.15220954, 0.40525094, 118.14165, 4.1065464, 69.91959)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama4" type="Area3D" parent="." unique_id=512657295 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.8998637, 0.0010560356, -0.43616986, 0.010804126, 0.9996363, 0.024710309, 0.43603733, -0.026948346, 0.899525, 6.0687695, 3.7497976, 175.92194)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama5" type="Area3D" parent="." unique_id=843635641 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.9394525, -0.1488726, -0.30865148, 0.12437076, 0.9874131, -0.09770994, 0.31931287, 0.053406633, 0.94614327, -215.44156, 1.9334953, 23.92644)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama6" type="Area3D" parent="." unique_id=832864069 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.909567, 0.063253544, 0.41071516, -0.049862556, 0.9978193, -0.043247186, -0.41255507, 0.018856905, 0.91073745, 122.61825, 4.919847, 145.18301)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama7" type="Area3D" parent="." unique_id=53339631 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.27326035, 0.20428208, -0.93999875, 0.17499937, 0.9503267, 0.25739938, 0.94588786, -0.23483624, 0.22393735, 103.64296, 8.664584, -175.1421)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama8" type="Area3D" parent="." unique_id=371500818 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.12232817, -0.033346977, 0.99192935, 0.019563116, 0.99932224, 0.031182922, -0.9922969, 0.015590678, 0.12289762, -153.40134, 6.9199724, 118.84722)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama9" type="Area3D" parent="." unique_id=331350961 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.4991284, 0.025224632, -0.8661608, -0.103562385, 0.99414825, -0.030726286, 0.8603172, 0.10503804, 0.49881995, -33.097134, 4.897318, 164.42453)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama10" type="Area3D" parent="." unique_id=1232639050 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.7593393, 0.010037112, -0.6506174, -0.012223328, 0.99948454, 0.02968502, 0.65058005, 0.030493714, -0.75882524, 116.609604, 5.230868, 142.58713)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama11" type="Area3D" parent="." unique_id=1624365174 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.23406386, 0.15133692, -0.96037036, 0.25197273, 0.963501, 0.09041883, 0.9390015, -0.22082336, -0.26365355, 136.47891, 4.276615, -165.31003)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama12" type="Area3D" parent="." unique_id=499658906 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.5474194, 0.25271967, -0.7977874, 0.22023264, 0.9632134, 0.15400514, 0.80735964, -0.09139342, -0.5829388, 82.46079, 9.780824, -208.30226)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama13" type="Area3D" parent="." unique_id=954124372 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.58582526, 0.029563373, 0.809898, 0.17957291, 0.9792293, 0.09414645, -0.79029256, 0.2005891, -0.5789661, -48.800873, 4.200066, -14.412034)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama14" type="Area3D" parent="." unique_id=876936804 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.9452253, 0.19497445, 0.26179013, -0.2445988, 0.954152, 0.17252645, -0.21614933, -0.22710994, 0.9495791, 140.7936, 3.2868805, -166.27348)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama15" type="Area3D" parent="." unique_id=556615337 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.09902066, 0.053333085, 0.9936551, -0.023608927, 0.9984075, -0.051235463, -0.9948053, -0.01838576, 0.10012212, 73.479996, 3.5925663, 64.91325)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama16" type="Area3D" parent="." unique_id=1724585147 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.9787338, -0.060699947, -0.1959482, 0.038153443, 0.99241585, -0.11685499, 0.20155516, 0.10689383, 0.9736268, -171.11122, 6.511028, -66.822685)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama17" type="Area3D" parent="." unique_id=1797489988 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.15863155, -0.09848496, 0.9824137, -0.08505647, 0.9926768, 0.085779645, -0.9836674, -0.069953285, -0.16584665, -188.08374, 5.7058697, -13.986305)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama18" type="Area3D" parent="." unique_id=131432712 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.65053946, 0.04100527, -0.75836474, -0.09083423, 0.98717296, 0.13129638, 0.7540209, 0.15429895, -0.63847023, 99.57132, 9.462678, -27.623564)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama19" type="Area3D" parent="." unique_id=561484576 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.62933075, 0.17471324, -0.7572437, 0.27891722, 0.96026045, -0.010249004, 0.7253606, -0.21765833, -0.65305203, 134.82991, 2.2790906, -175.87273)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama20" type="Area3D" parent="." unique_id=1066808574 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.9911768, -0.12613356, 0.04072957, -0.11951861, 0.9833643, 0.13678463, -0.057305135, 0.13070981, -0.9897632, -130.72614, 2.4434633, 169.49184)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama21" type="Area3D" parent="." unique_id=391530861 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.93733037, 0.0303859, 0.3471143, -0.011254115, 0.9983107, -0.05700066, -0.34825993, 0.049521994, 0.936089, -27.800964, 3.523271, 182.17836)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama22" type="Area3D" parent="." unique_id=808078570 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.37182316, -0.08310012, 0.9245766, -0.054476082, 0.996222, 0.06763171, -0.92670375, -0.025220271, -0.3749454, 58.897305, 3.7775164, 172.94269)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama23" type="Area3D" parent="." unique_id=1077264247 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.99838793, -0.043601055, -0.03633732, -0.04513564, 0.9980747, 0.042539418, 0.034412604, 0.04411095, -0.99843377, 162.17178, 5.3803473, 71.87088)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama24" type="Area3D" parent="." unique_id=2007570028 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.6598167, -0.006699392, -0.7513967, -0.06722196, 0.9964772, 0.05014446, 0.74841374, 0.08359651, -0.65794265, 35.233448, 6.3826947, 10.848054)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama25" type="Area3D" parent="." unique_id=1557130914 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.9404159, -0.25174397, -0.22856697, -0.31436986, 0.89987445, 0.30232042, 0.12957424, 0.3561615, -0.925397, -64.63122, 8.635763, -38.17151)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama26" type="Area3D" parent="." unique_id=230048117 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.95122874, 0.19978444, 0.2350535, -0.1856112, 0.9792637, -0.081185564, -0.24639897, 0.03359747, 0.96858597, 217.95567, 1.1292667, -4.902929)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama27" type="Area3D" parent="." unique_id=604869743 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.9036433, 0.0118683325, 0.42812145, -0.008898857, 0.99887985, -0.0464738, -0.42819348, -0.04580553, -0.9025255, -63.948242, 14.717804, -224.21452)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama28" type="Area3D" parent="." unique_id=1897474968 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.24079241, -0.09933538, 0.96547985, -0.049889736, 0.99470055, 0.08989921, -0.9692936, -0.026520487, -0.24447216, 69.86955, 3.6744008, 130.8885)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama29" type="Area3D" parent="." unique_id=335532007 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.52826357, -0.054260515, 0.8473449, -0.11187089, 0.99370396, -0.006111365, -0.8416784, -0.09802164, -0.5310079, -161.57536, 8.455368, -8.268657)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama30" type="Area3D" parent="." unique_id=2069133970 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.9881054, -0.10929977, -0.108172305, -0.1225718, 0.9845825, 0.124793634, 0.09286465, 0.13656813, -0.9862684, 11.4824505, 6.030079, 3.6367552)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama31" type="Area3D" parent="." unique_id=1457802264 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.5770008, 0.12056998, 0.80779517, -0.012170572, 0.9902032, -0.13910253, -0.81665295, 0.07043093, 0.57281536, 176.07146, 7.099774, 43.847713)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama32" type="Area3D" parent="." unique_id=453222394 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.9011461, 0.0698951, -0.4278437, -0.030323766, 0.97433686, 0.22304292, 0.43245354, 0.21396811, -0.87590045, -70.92692, 8.641649, 139.98065)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama33" type="Area3D" parent="." unique_id=381444126 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.8369656, -0.06914165, -0.54287004, 0.07919068, 0.99684757, -0.004870061, 0.5414955, -0.038914178, 0.83980256, 80.116035, 4.548363, 139.07625)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama34" type="Area3D" parent="." unique_id=795735078 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.5958111, 0.02075353, 0.8028564, 0.022936964, 0.999698, -0.008819964, -0.80279696, 0.0131600555, -0.59610724, 51.87128, 3.418623, 73.63094)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama35" type="Area3D" parent="." unique_id=1441553509 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.99313706, -0.116885215, -0.0040675234, -0.11672184, 0.9883499, 0.097675346, -0.007396668, 0.09747978, -0.99521, -148.52708, 13.866937, -97.301155)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama36" type="Area3D" parent="." unique_id=906288427 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.67728454, 0.049328763, -0.73406565, 0.03613511, 0.9943152, 0.10015739, 0.7348333, -0.09436059, 0.6716519, -64.6075, 4.736396, 22.551056)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama37" type="Area3D" parent="." unique_id=153342403 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.84001, 0.038056586, -0.5412346, 0.051184952, 0.9986466, -0.0092211235, 0.5401512, -0.035448905, -0.840821, 63.306534, 3.4576764, 125.87798)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama38" type="Area3D" parent="." unique_id=644748058 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.9049943, -0.1097875, 0.4110135, -0.032515466, 0.9811515, 0.1904849, -0.42417935, 0.15902343, -0.8915063, -185.18655, 8.290345, -91.2612)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama39" type="Area3D" parent="." unique_id=1991976591 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.6816479, -0.024198217, -0.73128015, -0.08966667, 0.99468225, 0.050666705, 0.72616535, 0.10010831, -0.68019277, 90.07478, 3.8711507, 60.12295)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama40" type="Area3D" parent="." unique_id=1454275611 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.042018384, -0.01031575, 0.9990636, 0.09226143, 0.99571425, 0.006400857, -0.9948479, 0.091906086, 0.04279005, -61.540066, 6.2113185, 163.7063)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama41" type="Area3D" parent="." unique_id=613710519 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.047099657, 0.22656396, -0.9728568, -0.013380347, 0.9739934, 0.22618087, 0.9988006, 0.0023641216, 0.048906256, 211.47733, 2.6991138, 12.436192)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama42" type="Area3D" parent="." unique_id=1956751632 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.4529133, 0.038202256, 0.8907357, -0.019028392, 0.9992682, -0.033181656, -0.89135146, -0.0019208537, 0.45330882, 62.617916, 3.531168, 102.87857)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama43" type="Area3D" parent="." unique_id=2755326 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.010917929, -0.041460197, -0.99908054, 0.026113944, 0.99878746, -0.04173341, 0.99959934, -0.026545575, -0.009822, 30.227884, 3.7046685, 172.22585)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama44" type="Area3D" parent="." unique_id=1330489479 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.5888594, -0.13339138, 0.7971521, 0.006453894, 0.98547935, 0.16967264, -0.8082097, 0.105058044, -0.5794478, -197.7266, 2.3543835, 82.294014)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama45" type="Area3D" parent="." unique_id=454738939 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.71279365, -0.047257952, -0.6997799, -0.029682128, 0.9988661, -0.037221894, 0.70074546, -0.0057605705, -0.7133881, 107.28239, 5.6492615, 27.259441)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama46" type="Area3D" parent="." unique_id=304290355 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.8692283, 0.05699504, 0.4911148, -0.04866475, 0.99837255, -0.029731363, -0.4920101, 0.0019433639, 0.87058735, 171.0437, 3.8606484, 106.63191)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama47" type="Area3D" parent="." unique_id=1660350224 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.9029304, -0.028162237, 0.4288631, 0.019098237, 0.9994943, 0.025424466, -0.42936227, -0.014765993, 0.9030116, 38.07954, 3.3494778, 70.60826)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama48" type="Area3D" parent="." unique_id=1232860071 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.76310956, -0.04099564, -0.64496744, -0.03827408, 0.99910116, -0.018220253, 0.6451346, 0.010781483, -0.7639927, 83.7751, 3.946415, 54.408688)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama49" type="Area3D" parent="." unique_id=508545201 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.4365678, 0.065791704, 0.8972626, 0.09301989, 0.9952783, -0.027719393, -0.89484966, 0.07136186, -0.4406264, -14.405005, 5.4615865, 145.16875)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama50" type="Area3D" parent="." unique_id=861925600 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.10712077, -0.10436421, -0.9887534, -0.13109806, 0.98431, -0.11809826, 0.98556507, 0.14227442, 0.091758095, -175.94244, 13.925028, -121.74779)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama51" type="Area3D" parent="." unique_id=488366210 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.05471506, -0.20598449, -0.9770244, -0.09033637, 0.97549856, -0.2006038, 0.9944071, 0.07728478, -0.07198236, -204.18854, 0.8333908, 89.92366)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama52" type="Area3D" parent="." unique_id=1039227293 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.21006307, 0.021720918, 0.9774465, 0.077121004, 0.9970061, -0.0055814944, -0.97464144, 0.07420919, -0.21110931, 118.41451, 5.0908313, 154.54019)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama53" type="Area3D" parent="." unique_id=2013949637 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.0429369, -0.029579775, 0.99863976, 0.13000569, 0.9912283, 0.0237706, -0.9905832, 0.12880822, 0.046405807, -80.90677, 3.2561865, 188.54288)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama54" type="Area3D" parent="." unique_id=503962248 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.07566823, -0.04039386, 0.9963146, -0.03502014, 0.99845505, 0.043140355, -0.9965179, -0.038155425, 0.07413673, 149.6105, 7.0091, -28.006542)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Piedra" type="Area3D" parent="." unique_id=508941356 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.8041883, 0.16990536, 0.5695729, -0.21026534, 0.97763026, 0.00524655, -0.55594033, -0.123980656, 0.8219241, 59.655495, 14.665222, -210.48695)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra2" type="Area3D" parent="." unique_id=1222686896 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.6815661, 0.013528997, -0.73163146, -0.20247577, 0.9573059, 0.20632248, 0.70318645, 0.28876007, -0.649728, 51.81968, 17.951382, -44.44326)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra3" type="Area3D" parent="." unique_id=1551575010 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.6002763, -0.12581831, 0.7898343, 0.05922913, 0.99183017, 0.11298137, -0.79759663, -0.021038827, 0.60282415, -186.18594, 5.7889767, -28.49586)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra4" type="Area3D" parent="." unique_id=1122617589 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.32081246, 0.23157461, -0.9183967, 0.053097323, 0.9637276, 0.26155266, 0.94565326, -0.13267376, 0.29687983, 193.43105, 2.5583148, -93.09991)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra5" type="Area3D" parent="." unique_id=1372878775 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.6093264, 0.1115918, -0.7850278, 0.08244768, 0.9757639, 0.20269959, 0.78862137, -0.18823393, 0.58535826, -146.5586, 7.301169, 32.62287)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra6" type="Area3D" parent="." unique_id=876079765 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.6773773, 0.22575176, 0.70014006, -0.34254992, 0.9390635, 0.028623268, -0.65101427, -0.25922167, 0.71343154, 108.37258, 11.671019, -158.78166)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra7" type="Area3D" parent="." unique_id=1958516530 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.97966385, 0.07866966, -0.18458025, 0.0792896, 0.99684346, 0.004031794, 0.18431479, -0.0106854895, -0.98280925, -68.63017, 6.793729, -8.57172)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra8" type="Area3D" parent="." unique_id=156553771 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.7786251, 0.21379729, -0.5899437, -0.24857534, 0.9683429, 0.022853151, 0.5761538, 0.12885143, 0.8071209, -16.105274, 6.141832, 131.36609)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra9" type="Area3D" parent="." unique_id=1415016869 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.9955332, -0.092762426, 0.01756783, -0.093602985, 0.99406904, -0.055364873, -0.012327856, -0.056761976, -0.9983116, 126.97593, 6.526511, 8.953227)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra10" type="Area3D" parent="." unique_id=1286034234 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.07534174, 0.13905872, -0.98741394, -0.0030561169, 0.99025595, 0.13922578, 0.99715304, -0.0074718595, 0.07503258, 177.68663, 6.025895, -55.54279)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra11" type="Area3D" parent="." unique_id=132185989 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.23676053, -0.12607315, -0.9633535, 0.3325603, 0.94216543, -0.04156793, 0.91287905, -0.3105315, 0.26499453, -49.850178, 10.961143, 98.75038)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra12" type="Area3D" parent="." unique_id=790951697 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.72698724, 0.04440038, 0.6852139, -0.024255618, 0.99894494, -0.038995136, -0.68622243, 0.011728681, 0.7272972, 28.563452, 3.4698634, 72.46388)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra13" type="Area3D" parent="." unique_id=1188102828 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.36119756, 0.06812276, -0.9299976, -0.07827748, 0.9960228, 0.0425573, 0.92919797, 0.057426278, 0.36509353, -141.62756, 8.07157, 9.61325)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra14" type="Area3D" parent="." unique_id=482760531 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.9752097, -0.04066028, -0.21751508, -0.047152683, 0.9985813, 0.024739224, 0.21620058, 0.03438235, -0.97574335, 94.53731, 3.8242617, 62.767967)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra15" type="Area3D" parent="." unique_id=222373783 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.6933222, -0.047466803, 0.7190626, 0.08372539, 0.99637663, -0.014955394, -0.7157474, 0.07057272, 0.6947843, -164.86253, 5.570877, 123.458176)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra16" type="Area3D" parent="." unique_id=900589125 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.72459215, 0.24502347, -0.6441504, -0.13942668, 0.96745527, 0.21116462, 0.67492694, -0.06319649, 0.7351733, 89.48571, 8.26408, -203.11404)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra17" type="Area3D" parent="." unique_id=1950724801 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.9936054, 0.022399431, -0.110664226, -0.034695994, 0.9932734, -0.11047264, 0.1074453, 0.11360582, 0.987699, 69.035095, 6.471819, 6.7886786)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra18" type="Area3D" parent="." unique_id=879712710 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.46609402, -0.0043081446, 0.8847247, 0.042145424, 0.9987448, 0.027066574, -0.88373077, 0.049902666, -0.4653274, 78.20078, 5.1321545, 170.81876)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra19" type="Area3D" parent="." unique_id=750633471 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.56625473, -0.07534822, 0.820779, 0.02002272, 0.9942614, 0.1050877, -0.82398707, 0.07594063, -0.56149644, 152.96683, 5.933969, 64.65336)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra20" type="Area3D" parent="." unique_id=1559047381 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.70988685, 0.21898979, -0.6694058, 0.031238154, 0.9397094, 0.34054428, 0.70362264, -0.2626589, 0.6602465, 130.73735, 11.634807, -141.35733)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra21" type="Area3D" parent="." unique_id=1205588601 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.90296674, 0.020760527, -0.4292087, 0.00452328, 0.9992361, 0.03881631, 0.42968667, 0.033108406, -0.90237087, -3.5468986, 3.5333776, 188.82039)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra22" type="Area3D" parent="." unique_id=881747302 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.9220824, 0.026690545, -0.3860721, -0.04209335, 0.98478264, 0.16861598, 0.38469753, 0.1717289, -0.9069272, 117.88498, 6.83974, -19.65979)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra23" type="Area3D" parent="." unique_id=527452070 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.5877551, 0.022495257, -0.80872613, 0.046601567, 0.99889505, -0.0060835276, 0.8076956, -0.041263532, -0.5881539, 164.23785, 7.7558203, 0.035164185)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra24" type="Area3D" parent="." unique_id=1567454965 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.5477381, -0.14735135, 0.82357186, 0.050025575, 0.9768393, 0.20804438, -0.8351529, 0.15515348, -0.5276807, -192.20563, 5.5873485, -81.715614)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra25" type="Area3D" parent="." unique_id=1171995944 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.93704414, 0.07149021, -0.34181488, -0.08860445, 0.99546236, -0.034698516, 0.33778325, 0.06280036, 0.9391265, 44.189003, 3.5435915, 145.89847)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra26" type="Area3D" parent="." unique_id=1469165773 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.112833716, 0.043157585, -0.9926762, -0.14515308, 0.98905426, 0.026501121, 0.9829543, 0.14109978, 0.11786312, -65.99691, 4.8784947, 14.210822)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra27" type="Area3D" parent="." unique_id=1795378715 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.66140735, -0.11283248, 0.7414912, 0.08806259, 0.99346405, 0.07262361, -0.74483913, 0.017263843, 0.66702074, -12.537514, 17.674112, -178.56898)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra28" type="Area3D" parent="." unique_id=879269486 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.59522843, 0.050056446, -0.80199593, 0.06785442, 0.9913621, 0.112236165, 0.80068654, -0.121225126, 0.58669037, -167.64253, 7.571165, 107.01446)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra29" type="Area3D" parent="." unique_id=421587448 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.44964585, 0.014856892, -0.89308333, -0.03860983, 0.9992504, -0.002816081, 0.8923721, 0.035748035, 0.44988245, 170.28627, 4.992886, 78.81818)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra30" type="Area3D" parent="." unique_id=32562403 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.22461236, -0.023937145, 0.9741541, 0.035430234, 0.99883664, 0.032712854, -0.9738039, 0.041862223, -0.22350293, 129.34158, 4.790088, 65.13257)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra31" type="Area3D" parent="." unique_id=1171311771 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.9693696, 0.19796222, -0.14537384, -0.20743163, 0.9768123, -0.05300808, 0.13150935, 0.08153956, 0.9879557, 181.21213, 0.731819, 128.18211)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra32" type="Area3D" parent="." unique_id=448285102 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.80220383, -0.13076973, 0.5825532, -0.09982799, 0.99136144, 0.08506976, -0.5886454, 0.010088171, -0.80832845, -180.72319, 14.334301, -136.90642)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra33" type="Area3D" parent="." unique_id=158668431 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.7054816, -0.027033152, -0.7082124, 0.007623678, 0.99892503, -0.045724213, 0.7086871, -0.037656777, -0.7045172, 134.47365, 4.064606, 115.92149)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra34" type="Area3D" parent="." unique_id=605282773 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.3140576, 0.19551313, 0.9290546, -0.10074412, 0.9799041, -0.17215851, -0.94404364, -0.039529104, 0.3274431, 218.1018, 1.50743, 19.717592)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra35" type="Area3D" parent="." unique_id=104774353 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.97223616, -0.077057876, 0.22095007, -0.080213875, 0.9967634, -0.00533312, -0.21982399, -0.022908311, -0.97527057, 71.891975, 4.00869, 138.86128)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra36" type="Area3D" parent="." unique_id=929209730 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.9451219, -0.032584354, 0.32508898, -0.052376084, 0.9972562, -0.0523144, -0.3224924, -0.06647038, -0.9442353, -2.8227909, 16.073172, -214.84001)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra37" type="Area3D" parent="." unique_id=1134820507 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.39313653, -0.09258314, -0.9148071, 0.058559954, 0.995419, -0.07557546, 0.91761345, -0.023859583, 0.3967573, -157.98296, 15.397681, -157.91945)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra38" type="Area3D" parent="." unique_id=324508256 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.96075743, 0.008668777, 0.27725473, 0.003313953, 0.99979895, -0.019776504, -0.27737042, -0.018081613, -0.9605929, 98.89108, 4.3676305, 117.93223)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra39" type="Area3D" parent="." unique_id=74275660 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.64740944, 0.17579836, 0.74159014, 0.13419138, 0.9841257, -0.116143554, -0.7502358, 0.024322573, -0.6607229, 214.91702, 1.6498426, 30.582317)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra40" type="Area3D" parent="." unique_id=7206513 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.029140323, 0.2516942, -0.96736795, 0.20034249, 0.94961196, 0.24103937, 0.97929245, -0.18678094, -0.078097045, 111.20801, 6.207254, -178.69017)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra41" type="Area3D" parent="." unique_id=345285950 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.46628225, -0.009429064, 0.88458574, 0.014679873, 0.999723, 0.018394392, -0.88451415, 0.021562586, -0.4660147, -91.66167, 15.889108, -101.473885)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra42" type="Area3D" parent="." unique_id=807878623 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.5521265, 0.046258323, -0.832476, 0.073373385, 0.9972817, 0.006752368, 0.8305256, -0.057353426, -0.5540198, -38.484684, 4.168468, 13.071771)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Planta" type="Area3D" parent="." unique_id=1830057086 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.5872401, 0, 0.8094127, 0, 1, 0, -0.8094128, 0, 0.58724004, -180.1701, 4.4110184, 113.01845)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta2" type="Area3D" parent="." unique_id=797039661 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.32808506, 0, -0.9446482, 0, 1, 0, 0.9446482, 0, -0.32808506, -94.13627, 15.437592, -202.2293)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta3" type="Area3D" parent="." unique_id=496057443 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.900153, 0, 0.43557382, 0, 1, 0, -0.4355738, 0, 0.90015304, 156.2909, 7.824634, 1.1283011)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta4" type="Area3D" parent="." unique_id=641513267 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.97443074, 0, -0.22468804, 0, 1, 0, 0.22468804, 0, 0.97443074, -34.828568, 4.3876834, 173.15529)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta5" type="Area3D" parent="." unique_id=305784235 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.99958706, 0, 0.028734932, 0, 1, 0, -0.028734932, 0, -0.99958706, -111.89089, 10.527281, 5.6427093)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta6" type="Area3D" parent="." unique_id=77622578 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.56292367, 0, -0.8265089, 0, 1, 0, 0.8265088, 0, -0.5629237, 105.82369, 5.524067, 29.474485)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta7" type="Area3D" parent="." unique_id=784338196 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.3250454, 0, 0.94569844, 0, 1, 0, -0.94569844, 0, -0.3250454, -40.792717, 17.608614, -39.595016)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta8" type="Area3D" parent="." unique_id=393437251 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.13312477, 0, 0.9910993, 0, 0.99999994, 0, -0.9910993, 0, 0.13312477, -169.16507, 14.543189, -158.40784)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta9" type="Area3D" parent="." unique_id=365687046 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.8006132, 0, -0.59918135, 0, 1, 0, 0.59918135, 0, 0.8006132, 184.5527, 6.3260303, 0.66437554)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta10" type="Area3D" parent="." unique_id=1444492630 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.5705053, 0, -0.82129383, 0, 1, 0, 0.8212939, 0, 0.57050526, -65.49609, 8.6508665, 139.12521)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta11" type="Area3D" parent="." unique_id=1021252986 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.22589152, 0, 0.97415245, 0, 1, 0, -0.97415245, 0, -0.22589152, 205.53522, 3.6968093, -7.130958)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta12" type="Area3D" parent="." unique_id=1159998613 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.22118427, 0, -0.97523195, 0, 1, 0, 0.975232, 0, -0.22118425, -25.643738, 6.4062734, 144.1008)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta13" type="Area3D" parent="." unique_id=1345578151 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.88977605, 0, -0.4563974, 0, 1, 0, 0.4563974, 0, 0.88977605, 64.145744, 4.1882234, 38.46224)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta14" type="Area3D" parent="." unique_id=399672117 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.8827984, 0, 0.46975198, 0, 1, 0, -0.46975195, 0, 0.88279843, 68.661644, 3.3470936, 90.34244)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta15" type="Area3D" parent="." unique_id=726481185 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.9988807, 0, 0.047301188, 0, 1, 0, -0.04730119, 0, -0.9988806, 0.5418834, 3.271247, 66.16068)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta16" type="Area3D" parent="." unique_id=70484740 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.9791373, 0, -0.20319974, 0, 0.99999994, 0, 0.20319974, 0, -0.9791373, 22.9715, 8.6304, -9.007594)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta17" type="Area3D" parent="." unique_id=688171695 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.048033625, 0, 0.9988457, 0, 1, 0, -0.9988457, 0, -0.048033625, 143.68456, 7.5648675, 4.3356934)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta18" type="Area3D" parent="." unique_id=1834072767 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.37865302, 0, 0.9255387, 0, 1, 0, -0.9255387, 0, -0.37865302, -110.19639, 16.119297, -99.41926)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta19" type="Area3D" parent="." unique_id=1049931222 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.47455186, 0, -0.88022757, 0, 1, 0, 0.88022757, 0, -0.47455186, -37.778206, 19.043888, -70.02789)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta20" type="Area3D" parent="." unique_id=1000341935 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.7855048, 0, -0.6188554, 0, 1, 0, 0.6188554, 0, 0.7855048, -35.475227, 7.948802, 127.80335)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta21" type="Area3D" parent="." unique_id=73720906 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.9006718, 0, -0.43449995, 0, 1, 0, 0.43449992, 0, -0.90067184, 174.36684, 7.565618, 29.887596)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta22" type="Area3D" parent="." unique_id=1173612349 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.9182532, 0, -0.39599377, 0, 0.99999994, 0, 0.3959938, 0, -0.9182531, -74.44816, 16.04429, -189.38806)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta23" type="Area3D" parent="." unique_id=1756391294 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.54090625, 0, 0.8410828, 0, 0.99999994, 0, -0.8410828, 0, -0.54090625, 155.95166, 8.05556, 30.89765)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta24" type="Area3D" parent="." unique_id=708839443 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.3901278, 0, 0.9207607, 0, 1, 0, -0.9207607, 0, 0.3901278, -31.003618, 7.361677, 43.61892)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta25" type="Area3D" parent="." unique_id=170131109 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.99811405, 0, 0.0613865, 0, 1, 0, -0.061386503, 0, -0.998114, -45.339825, 11.052027, 109.34204)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta26" type="Area3D" parent="." unique_id=1034839272 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.9547656, 0, -0.2973594, 0, 0.99999994, 0, 0.2973594, 0, -0.9547656, 181.74521, 5.811113, 53.70458)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta27" type="Area3D" parent="." unique_id=110321571 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.46603125, 0, 0.88476825, 0, 1, 0, -0.88476825, 0, 0.46603125, -63.76239, 9.062905, 102.48127)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta28" type="Area3D" parent="." unique_id=638985331 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.53186303, 0, -0.84683037, 0, 0.99999994, 0, 0.8468303, 0, 0.5318631, -123.71575, 16.556429, -163.04373)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta29" type="Area3D" parent="." unique_id=1177040360 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.99785554, 0, 0.06545478, 0, 1, 0, -0.06545479, 0, 0.9978555, -176.65778, 14.612847, -153.80841)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta30" type="Area3D" parent="." unique_id=1967877951 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.010794442, 0, -0.9999417, 0, 1, 0, 0.99994177, 0, 0.010794441, 202.79611, 3.3317478, 49.4606)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta31" type="Area3D" parent="." unique_id=1699992563 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.9030535, 0, -0.429528, 0, 1, 0, 0.429528, 0, 0.9030535, 19.081413, 3.5317767, 76.39131)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta32" type="Area3D" parent="." unique_id=692307929 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.9463235, 0, 0.32322073, 0, 1, 0, -0.32322073, 0, 0.9463235, 177.89061, 4.096565, 89.88917)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta33" type="Area3D" parent="." unique_id=2126892313 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.95961064, 0, -0.28133148, 0, 1, 0, 0.28133148, 0, 0.95961064, -145.18028, 7.184889, 133.89157)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta34" type="Area3D" parent="." unique_id=1397613584 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.29460186, 0, -0.95562005, 0, 1, 0, 0.95562, 0, 0.2946019, -142.9085, 16.426985, -137.90128)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta35" type="Area3D" parent="." unique_id=910304112 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.43006217, 0, 0.90279925, 0, 1, 0, -0.90279925, 0, -0.43006217, 168.37396, 7.034219, -12.69564)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta36" type="Area3D" parent="." unique_id=566570326 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.6863784, 0, -0.7272446, 0, 1, 0, 0.7272446, 0, -0.6863784, -109.023125, 8.683453, 24.586536)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta37" type="Area3D" parent="." unique_id=1961248695 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.3869144, 0, -0.9221156, 0, 1, 0, 0.92211556, 0, -0.38691443, 30.370571, 4.735835, 24.678825)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta38" type="Area3D" parent="." unique_id=459775984 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.95002156, 0, 0.31218436, 0, 1, 0, -0.31218436, 0, -0.95002156, 175.38295, 4.8957224, 82.3921)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta39" type="Area3D" parent="." unique_id=1499689861 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.8630832, 0, 0.5050617, 0, 1, 0, -0.5050616, 0, -0.86308324, -55.860634, 5.2246957, -7.2617292)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta40" type="Area3D" parent="." unique_id=347012833 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.5269309, 0, -0.849908, 0, 1, 0, 0.84990793, 0, 0.5269309, 162.62958, 8.452639, -102.79282)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta41" type="Area3D" parent="." unique_id=1776625071 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.914402, 0, 0.4048072, 0, 1, 0, -0.40480718, 0, -0.91440207, -63.697113, 14.604632, -226.3092)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta42" type="Area3D" parent="." unique_id=1836950442 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.40453807, 0, 0.9145211, 0, 1, 0, -0.91452116, 0, -0.40453804, 4.2949734, 3.216677, 67.241516)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta43" type="Area3D" parent="." unique_id=905468401 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.5852212, 0, 0.81087375, 0, 1, 0, -0.81087375, 0, 0.5852212, -161.18156, 9.392295, 12.007685)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta44" type="Area3D" parent="." unique_id=772626173 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.23962668, 0, 0.97086513, 0, 1, 0, -0.97086513, 0, -0.23962668, -36.910206, 18.047153, -95.381195)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta45" type="Area3D" parent="." unique_id=1934732490 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.92293406, 0, -0.3849581, 0, 0.99999994, 0, 0.3849581, 0, 0.92293406, -6.30903, 18.865147, -156.49883)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta46" type="Area3D" parent="." unique_id=700873585 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.041509457, 0, 0.9991381, 0, 1, 0, -0.9991381, 0, 0.041509457, -44.950417, 6.2860003, 156.74788)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta47" type="Area3D" parent="." unique_id=1046300645 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.7513519, 0, -0.65990174, 0, 1, 0, 0.6599017, 0, -0.75135195, -161.00542, 8.942196, -78.759346)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta48" type="Area3D" parent="." unique_id=1757821215 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.6979162, 0, 0.71617943, 0, 1, 0, -0.71617943, 0, -0.6979162, -104.60739, 9.25552, 158.37355)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta49" type="Area3D" parent="." unique_id=1759010277 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.40823287, 0, -0.91287786, 0, 1, 0, 0.91287786, 0, -0.40823287, 15.915486, 3.3321283, 178.52649)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta50" type="Area3D" parent="." unique_id=675077692 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.9763739, 0, 0.21608776, 0, 1, 0, -0.21608774, 0, -0.976374, -135.51968, 14.8408375, -190.45691)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta51" type="Area3D" parent="." unique_id=977578933 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.61943, 0, -0.7850519, 0, 1, 0, 0.7850519, 0, -0.61943, -99.692825, 7.9654307, 58.128628)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta52" type="Area3D" parent="." unique_id=1750964053 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.9500986, 0, -0.31194985, 0, 1, 0, 0.31194985, 0, -0.9500986, 77.86494, 12.799547, -35.084087)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta53" type="Area3D" parent="." unique_id=1023952595 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.017760133, 0, 0.9998423, 0, 0.99999994, 0, -0.9998423, 0, 0.017760133, -185.37378, 14.022167, -142.45973)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta54" type="Area3D" parent="." unique_id=1850353668 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.5923708, 0, -0.8056654, 0, 1, 0, 0.8056654, 0, -0.5923708, 93.596634, 3.5514982, 71.36227)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta55" type="Area3D" parent="." unique_id=353917663 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(0.5104755, 0, 0.8598923, 0, 1, 0, -0.8598923, 0, 0.5104755, 162.61583, 7.168433, -31.63638)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Planta56" type="Area3D" parent="." unique_id=991459542 instance=ExtResource("5_r7bdb")]
+transform = Transform3D(-0.50475734, 0, -0.8632612, 0, 1, 0, 0.8632613, 0, -0.5047573, -41.51595, 17.085083, -144.77872)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "fibra"
+cantidad = 2
+texto = "Arrancar fibra"
+se_queda = true
+
+[node name="Rama55" type="Area3D" parent="." unique_id=841376010 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.9976474, -0.030201284, 0.061543297, -0.023926761, 0.99467415, 0.1002541, -0.06424333, 0.09854571, -0.9930567, -3.4499998, 2.3742127, 207.37)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama56" type="Area3D" parent="." unique_id=1166269860 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(0.9158963, -0.036142748, 0.3997845, 0.06885812, 0.995322, -0.067769565, -0.39546496, 0.089598306, 0.91410047, -1.4499998, 2.3495836, 208.37)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Rama57" type="Area3D" parent="." unique_id=1304025163 instance=ExtResource("3_wtxm2")]
+transform = Transform3D(-0.04830969, -0.003436852, 0.9988265, 0.12194036, 0.99249375, 0.009312884, -0.991361, 0.12224717, -0.047527973, -10.45, 2.508551, 205.37)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+
+[node name="Piedra43" type="Area3D" parent="." unique_id=1119807484 instance=ExtResource("4_4grif")]
+transform = Transform3D(-0.008870918, -0.015763085, 0.99983644, 0.12234562, 0.9923465, 0.016730499, -0.99244785, 0.122474015, -0.0068744803, -5.45, 2.5447834, 205.37)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Piedra44" type="Area3D" parent="." unique_id=1337161077 instance=ExtResource("4_4grif")]
+transform = Transform3D(0.0735695, -0.005452982, 0.99727523, 0.06845823, 0.9976539, 0.0004048543, -0.9949377, 0.06824191, 0.07377021, -12.45, 2.1525636, 209.37)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_6btf7")
+tipo = "piedra"
+texto = "Recoger piedra"
+
+[node name="Caracola" type="Node3D" parent="." unique_id=1147075028 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.11526381, 0, -0.025786784, 0, 0.1181131, 0, 0.025786784, 0, -0.11526381, 7.0769653, 1.4860061, 215.30219)
+
+[node name="Caracola2" type="Node3D" parent="." unique_id=2109377788 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(0.10472325, 0, 0.0043334924, 0, 0.104812875, 0, -0.0043334924, 0, 0.10472325, 216.89519, 1.4380639, -8.457477)
+
+[node name="Caracola3" type="Node3D" parent="." unique_id=1234428497 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.06787398, 0, -0.06384523, 0, 0.0931831, 0, 0.06384523, 0, -0.06787398, -212.83524, 0.6621291, 71.75724)
+
+[node name="Caracola4" type="Node3D" parent="." unique_id=478385279 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.09604477, 0, 0.05214319, 0, 0.10928637, 0, -0.05214319, 0, -0.09604477, 153.29616, 1.2521571, 158.43517)
+
+[node name="Caracola5" type="Node3D" parent="." unique_id=661812339 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.024482269, 0, -0.09403801, 0, 0.09717267, 0, 0.09403801, 0, -0.024482269, 189.44012, 0.9977927, 110.9982)
+
+[node name="Caracola6" type="Node3D" parent="." unique_id=44139985 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.07940362, 0, 0.08733093, 0, 0.11803231, 0, -0.08733093, 0, -0.07940362, -18.953619, 0.9399683, 218.6875)
+
+[node name="Caracola7" type="Node3D" parent="." unique_id=887042238 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.03847546, 0, -0.1081367, 0, 0.11477764, 0, 0.1081367, 0, -0.03847546, 17.967257, 0.5587428, 220.29987)
+
+[node name="Caracola8" type="Node3D" parent="." unique_id=607542434 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(0.0061286385, 0, -0.11110538, 0, 0.11127429, 0, 0.11110538, 0, 0.0061286385, 208.00522, 0.94404227, 73.77802)
+
+[node name="Caracola9" type="Node3D" parent="." unique_id=529656183 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(0.11829018, 0, -0.025772315, 0, 0.121065184, 0, 0.025772315, 0, 0.11829018, 190.94987, 0.54948324, 113.516136)
+
+[node name="Caracola10" type="Node3D" parent="." unique_id=2095940061 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.07825475, 0, -0.0034450963, 0, 0.078330554, 0, 0.0034450963, 0, -0.07825475, 204.16824, 0.59678847, 89.04884)
+
+[node name="Caracola11" type="Node3D" parent="." unique_id=1251321290 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(0.111269645, 0, -0.017134093, 0, 0.112581134, 0, 0.017134093, 0, 0.111269645, 194.59909, 1.2070969, 97.82626)
+
+[node name="Caracola12" type="Node3D" parent="." unique_id=616909533 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(0.10851955, 0, 0.0563411, 0, 0.12227351, 0, -0.0563411, 0, 0.10851955, -168.14192, 0.65618217, 150.91798)
+
+[node name="Caracola13" type="Node3D" parent="." unique_id=2137712881 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(0.09031345, 0, -0.049756963, 0, 0.10311292, 0, 0.049756963, 0, 0.09031345, 216.49821, 1.2260141, 37.286083)
+
+[node name="Caracola14" type="Node3D" parent="." unique_id=2030717562 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(0.12116384, 0, -0.015434279, 0, 0.12214292, 0, 0.015434279, 0, 0.12116384, -218.69446, 0.50414354, 44.41977)
+
+[node name="Caracola15" type="Node3D" parent="." unique_id=882081857 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(0.11268889, 0, 0.024323927, 0, 0.11528417, 0, -0.024323927, 0, 0.11268889, 65.473595, 0.6090679, 211.56468)
+
+[node name="Caracola16" type="Node3D" parent="." unique_id=2102215061 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(0.112509675, 0, 0.052085284, 0, 0.12398106, 0, -0.052085284, 0, 0.112509675, -128.72922, 1.026235, 180.63947)
+
+[node name="Caracola17" type="Node3D" parent="." unique_id=2040686377 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(0.06103144, 0, 0.09116088, 0, 0.1097048, 0, -0.09116088, 0, 0.06103144, 221.51639, 0.6377588, -12.723631)
+
+[node name="Caracola18" type="Node3D" parent="." unique_id=1934269615 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.11838366, 0, -0.05230064, 0, 0.12942198, 0, 0.05230064, 0, -0.11838366, -27.847338, 1.077361, 216.52515)
+
+[node name="Caracola19" type="Node3D" parent="." unique_id=695973138 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.10201309, 0, -0.080324166, 0, 0.12984084, 0, 0.080324166, 0, -0.10201309, 160.62527, 0.7361136, -159.97379)
+
+[node name="Caracola20" type="Node3D" parent="." unique_id=90986424 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(0.016797721, 0, -0.112838455, 0, 0.114081904, 0, 0.112838455, 0, 0.016797721, 210.97986, 0.58439165, 71.91194)
+
+[node name="Caracola21" type="Node3D" parent="." unique_id=1954289452 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.0059641865, 0, 0.10188181, 0, 0.102056235, 0, -0.10188181, 0, -0.0059641865, 206.05452, 0.6221363, 81.13733)
+
+[node name="Caracola22" type="Node3D" parent="." unique_id=1670794034 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.09608434, 0, -0.07326589, 0, 0.120830834, 0, 0.07326589, 0, -0.09608434, -136.53352, 0.53775066, 176.99612)
+
+[node name="Caracola23" type="Node3D" parent="." unique_id=1975699489 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.06932897, 0, -0.05791648, 0, 0.090337284, 0, 0.05791648, 0, -0.06932897, 192.21327, 0.38369632, 112.127)
+
+[node name="Caracola24" type="Node3D" parent="." unique_id=1918212905 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(0.012473446, 0, -0.07041505, 0, 0.071511306, 0, 0.07041505, 0, 0.012473446, 201.06279, 0.60776687, -97.412636)
+
+[node name="Caracola25" type="Node3D" parent="." unique_id=458232297 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.08470158, 0, 0.034331497, 0, 0.091394804, 0, -0.034331497, 0, -0.08470158, -184.7429, 1.5219494, 122.653786)
+
+[node name="Caracola26" type="Node3D" parent="." unique_id=694331530 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.0679086, 0, 0.06855914, 0, 0.096498355, 0, -0.06855914, 0, -0.0679086, -29.852955, 1.2764344, 214.95953)
+
+[node name="Caracola27" type="Node3D" parent="." unique_id=1995816530 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.109245144, 0, 0.05590018, 0, 0.12271647, 0, -0.05590018, 0, -0.109245144, -217.82065, 0.8821542, 39.6967)
+
+[node name="Caracola28" type="Node3D" parent="." unique_id=1468098971 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(0.08427307, 0, 0.08744727, 0, 0.12144536, 0, -0.08744727, 0, 0.08427307, 217.82016, 1.2365643, -15.721661)
+
+[node name="Caracola29" type="Node3D" parent="." unique_id=750114370 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(0.11523743, 0, -0.026391864, 0, 0.11822096, 0, 0.026391864, 0, 0.11523743, 84.84463, 1.4752111, 199.85033)
+
+[node name="Caracola30" type="Node3D" parent="." unique_id=1908978249 instance=ExtResource("6_2e1oq")]
+transform = Transform3D(-0.07267742, 0, 0.015534339, 0, 0.074319065, 0, -0.015534339, 0, -0.07267742, 182.52731, 0.62423533, -132.35355)
+
+[node name="Tocon" type="StaticBody3D" parent="." unique_id=1080182700 instance=ExtResource("7_us0dp")]
+transform = Transform3D(-0.107046604, 0, 0.5985806, 0, 0.60807705, 0, -0.5985806, 0, -0.107046604, -151.91765, 6.9510007, 121.57886)
+collision_mask = 0
+
+[node name="TroncoCaido" type="StaticBody3D" parent="." unique_id=725576314 instance=ExtResource("8_2m7mg")]
+transform = Transform3D(-0.44027, -0.028714618, -0.15286353, -0.030389236, 0.4659463, 0, 0.15253945, 0.009948695, -0.44120538, -178.28656, 6.5451965, -18.35476)
+collision_mask = 0
+
+[node name="Tocon2" type="StaticBody3D" parent="." unique_id=725362437 instance=ExtResource("7_us0dp")]
+transform = Transform3D(0.29305032, 0, -0.550431, 0, 0.62358063, 0, 0.550431, 0, 0.29305032, -63.476215, 7.132002, -31.667376)
+collision_mask = 0
+
+[node name="TroncoCaido2" type="StaticBody3D" parent="." unique_id=1681708420 instance=ExtResource("8_2m7mg")]
+transform = Transform3D(-0.40951467, 0.032640174, -0.4461186, 0.048184518, 0.6045392, 0, 0.44470826, -0.035445265, -0.4108134, 154.61272, 9.864242, -82.28394)
+collision_mask = 0
+
+[node name="Tocon3" type="StaticBody3D" parent="." unique_id=1817977080 instance=ExtResource("7_us0dp")]
+transform = Transform3D(-0.13053569, 0, -0.5242155, 0, 0.54022354, 0, 0.5242155, 0, -0.13053569, -110.633354, 14.935756, -77.103485)
+collision_mask = 0
+
+[node name="TroncoCaido3" type="StaticBody3D" parent="." unique_id=1629997635 instance=ExtResource("8_2m7mg")]
+transform = Transform3D(0.39410773, 0.04198925, 0.5174406, -0.06905244, 0.64812076, 0, -0.5145286, -0.05481919, 0.39633825, -126.2951, 7.027098, -17.028532)
+collision_mask = 0
+
+[node name="Tocon4" type="StaticBody3D" parent="." unique_id=293843859 instance=ExtResource("7_us0dp")]
+transform = Transform3D(0.48416165, 0, 0.5491737, 0, 0.7321231, 0, -0.5491737, 0, 0.48416165, 130.13997, 14.785437, -78.72406)
+collision_mask = 0
+
+[node name="TroncoCaido4" type="StaticBody3D" parent="." unique_id=1489048531 instance=ExtResource("8_2m7mg")]
+transform = Transform3D(0.42091617, -0.005974444, 0.19765382, 0.0066002356, 0.46500492, 0, -0.1976339, 0.002805197, 0.42095858, -9.898294, 3.6099896, 20.038446)
+collision_mask = 0
+
+[node name="Tocon5" type="StaticBody3D" parent="." unique_id=1129539299 instance=ExtResource("7_us0dp")]
+transform = Transform3D(-0.59889984, 0, -0.215394, 0, 0.63645554, 0, 0.215394, 0, -0.59889984, 45.219604, 3.6079874, 137.28552)
+collision_mask = 0
+
+[node name="TroncoCaido5" type="StaticBody3D" parent="." unique_id=123904307 instance=ExtResource("8_2m7mg")]
+transform = Transform3D(-0.5317755, -0.011858523, 0.12174795, -0.012165194, 0.54552764, 0, -0.121717684, -0.0027142884, -0.5319077, -146.46179, 8.786916, -5.160308)
+collision_mask = 0
+
+[node name="Tocon6" type="StaticBody3D" parent="." unique_id=753394833 instance=ExtResource("7_us0dp")]
+transform = Transform3D(0.5827833, 0, -0.4344463, 0, 0.7268975, 0, 0.4344463, 0, 0.5827833, -100.55776, 8.2366905, 36.937813)
+collision_mask = 0
+
+[node name="TroncoCaido6" type="StaticBody3D" parent="." unique_id=463960382 instance=ExtResource("8_2m7mg")]
+transform = Transform3D(-0.3596025, 0.008099684, -0.524086, 0.014313651, 0.6354847, 0, 0.52395314, -0.011801515, -0.3596937, 149.7022, 7.4029145, -2.192106)
+collision_mask = 0

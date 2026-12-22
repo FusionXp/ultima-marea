@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/arbol_grande_color.jpg" id="1_qw1bt"]
+[ext_resource type="Texture2D" path="res://texturas/arbol_grande_normal.jpg" id="2_wstc7"]
+[ext_resource type="Texture2D" path="res://texturas/arbol_grande_orm.jpg" id="3_sg026"]
+
+[resource]
+resource_name = "arbol_grande_tronco"
+albedo_texture = ExtResource("1_qw1bt")
+orm_texture = ExtResource("3_sg026")
+normal_enabled = true
+normal_texture = ExtResource("2_wstc7")

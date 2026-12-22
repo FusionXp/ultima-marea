@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/vintage_radio_transceiver_accessories_color.jpg" id="1_cmdf6"]
+[ext_resource type="Texture2D" path="res://texturas/isla/vintage_radio_transceiver_accessories_normal.jpg" id="2_6iqg7"]
+[ext_resource type="Texture2D" path="res://texturas/isla/vintage_radio_transceiver_accessories_orm.jpg" id="3_yenpy"]
+
+[resource]
+resource_name = "vintage_radio_transceiver_accessories"
+albedo_texture = ExtResource("1_cmdf6")
+orm_texture = ExtResource("3_yenpy")
+normal_enabled = true
+normal_texture = ExtResource("2_6iqg7")

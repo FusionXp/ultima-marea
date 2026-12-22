@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/circulo_piedras.tscn" id="1_70p7u"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/barril.tscn" id="2_jhw7k"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/tronco_caido.tscn" id="3_jpgvl"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/caja_madera.tscn" id="4_64nrn"]
+
+[node name="Campamento" type="Node3D" unique_id=897392381]
+
+[node name="CirculoPiedras" type="StaticBody3D" parent="." unique_id=1820049444 instance=ExtResource("1_70p7u")]
+transform = Transform3D(0.74933547, 0, 0.5008452, 0, 0.90130436, 0, -0.5008452, 0, 0.74933547, 22.87394, 11.099419, -22.680922)
+collision_mask = 0
+
+[node name="Barril" type="StaticBody3D" parent="." unique_id=1820210939 instance=ExtResource("2_jhw7k")]
+transform = Transform3D(0.84989756, 0, 0.49212256, 0, 0.98209494, 0, -0.49212256, 0, 0.84989756, 26.138334, 11.719775, -25.217402)
+collision_mask = 0
+
+[node name="TroncoCaido" type="StaticBody3D" parent="." unique_id=725576314 instance=ExtResource("3_jpgvl")]
+transform = Transform3D(0.661533, -0.013846919, -0.07245492, 0.013929688, 0.66548723, 0, 0.07243905, -0.0015162625, 0.6616779, 20.705044, 11.758907, -26.662868)
+collision_mask = 0
+
+[node name="TroncoCaido2" type="StaticBody3D" parent="." unique_id=1340117030 instance=ExtResource("3_jpgvl")]
+transform = Transform3D(-0.3584296, 0.051553383, 0.4586419, 0.08319376, 0.57841223, 0, -0.4539702, 0.0652951, -0.36211812, 21.387014, 10.784786, -21.519434)
+collision_mask = 0
+
+[node name="CajaMadera" type="StaticBody3D" parent="." unique_id=150469495 instance=ExtResource("4_64nrn")]
+transform = Transform3D(0.870435, 0, 0.4276079, 0, 0.9697967, 0, -0.4276079, 0, 0.870435, 25.795969, 11.347096, -23.107239)
+collision_mask = 0

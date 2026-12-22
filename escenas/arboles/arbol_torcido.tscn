@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/arbol.gd" id="1_tetiq"]
+[ext_resource type="ArrayMesh" path="res://modelos/arboles/arbol_torcido_tronco.res" id="2_l1p4k"]
+[ext_resource type="ArrayMesh" path="res://modelos/arboles/arbol_torcido_copa.res" id="3_40m47"]
+[ext_resource type="ArrayMesh" path="res://modelos/arboles/arbol_torcido_copalejos.res" id="4_ko0fh"]
+[ext_resource type="QuadMesh" path="res://modelos/arboles/arbol_torcido_silueta.res" id="5_kd7pq"]
+[ext_resource type="Shape3D" path="res://modelos/arboles/arbol_torcido_choque.res" id="6_1j7kg"]
+
+[node name="ArbolTorcido" type="StaticBody3D" unique_id=1142440087]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_tetiq")
+nombre = "árbol"
+
+[node name="Modelo" type="Node3D" parent="." unique_id=482536222]
+
+[node name="Tronco" type="MeshInstance3D" parent="Modelo" unique_id=753611005]
+visibility_range_end = 70.0
+mesh = ExtResource("2_l1p4k")
+
+[node name="Copa" type="MeshInstance3D" parent="Modelo" unique_id=26219486]
+visibility_range_end = 38.0
+mesh = ExtResource("3_40m47")
+
+[node name="CopaLejos" type="MeshInstance3D" parent="Modelo" unique_id=2054894429]
+visibility_range_begin = 38.0
+visibility_range_end = 70.0
+mesh = ExtResource("4_ko0fh")
+
+[node name="Silueta" type="MeshInstance3D" parent="Modelo" unique_id=432312950]
+cast_shadow = 0
+visibility_range_begin = 70.0
+mesh = ExtResource("5_kd7pq")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=579077619]
+shape = ExtResource("6_1j7kg")

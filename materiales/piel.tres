@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/piel_color.jpg" id="1_7ikx0"]
+
+[resource]
+resource_name = "piel"
+albedo_texture = ExtResource("1_7ikx0")
+roughness = 0.6
+use_z_clip_scale = true

@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://materiales/suelo_isla.gdshader" id="1_0axd8"]
+[ext_resource type="Texture2D" path="res://texturas/arena_color.jpg" id="2_2h06d"]
+[ext_resource type="Texture2D" path="res://texturas/arena_normal.jpg" id="3_cdga1"]
+[ext_resource type="Texture2D" path="res://texturas/isla/mezcla_suelo.png" id="4_3klk5"]
+[ext_resource type="Texture2D" path="res://texturas/pasto_color.jpg" id="5_7kje4"]
+[ext_resource type="Texture2D" path="res://texturas/pasto_normal.jpg" id="6_bojr5"]
+[ext_resource type="Texture2D" path="res://texturas/isla/roca_color.jpg" id="7_67nkc"]
+[ext_resource type="Texture2D" path="res://texturas/isla/roca_normal.jpg" id="8_kitl6"]
+[ext_resource type="Texture2D" path="res://texturas/isla/tierra_color.jpg" id="9_ja3sa"]
+[ext_resource type="Texture2D" path="res://texturas/isla/tierra_normal.jpg" id="10_75ttg"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_0axd8")
+shader_parameter/mezcla = ExtResource("4_3klk5")
+shader_parameter/arena = ExtResource("2_2h06d")
+shader_parameter/arena_relieve = ExtResource("3_cdga1")
+shader_parameter/pasto = ExtResource("5_7kje4")
+shader_parameter/pasto_relieve = ExtResource("6_bojr5")
+shader_parameter/tierra = ExtResource("9_ja3sa")
+shader_parameter/tierra_relieve = ExtResource("10_75ttg")
+shader_parameter/roca = ExtResource("7_67nkc")
+shader_parameter/roca_relieve = ExtResource("8_kitl6")

@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/island_tree_02_branches_color.jpg" id="1_3oi18"]
+
+[resource]
+resource_name = "arbol_ancho_ramas"
+albedo_texture = ExtResource("1_3oi18")
+roughness = 0.85

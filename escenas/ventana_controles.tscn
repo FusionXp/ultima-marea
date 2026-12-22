@@ -1,0 +1,161 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://escenas/ventana.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/ventana_controles.gd" id="2"]
+
+[node name="Controles" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Papel" parent="." index="1"]
+offset_left = -430.0
+offset_top = -400.0
+offset_right = 430.0
+offset_bottom = 400.0
+
+[node name="Titulo" parent="Papel/Margen/Columna" index="0"]
+text = "Controles"
+
+[node name="Lista" type="GridContainer" parent="Papel/Margen/Columna"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 40
+theme_override_constants/v_separation = 11
+columns = 2
+
+[node name="Tecla0" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(210, 0)
+theme_type_variation = &"Tinta"
+theme_override_colors/font_color = Color(0.13, 0.33, 0.38, 1)
+text = "WASD"
+
+[node name="Que0" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+theme_type_variation = &"Tinta"
+text = "Caminar"
+
+[node name="Tecla1" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(210, 0)
+theme_type_variation = &"Tinta"
+theme_override_colors/font_color = Color(0.13, 0.33, 0.38, 1)
+text = "Mouse"
+
+[node name="Que1" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+theme_type_variation = &"Tinta"
+text = "Mirar"
+
+[node name="Tecla2" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(210, 0)
+theme_type_variation = &"Tinta"
+theme_override_colors/font_color = Color(0.13, 0.33, 0.38, 1)
+text = "Shift"
+
+[node name="Que2" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+theme_type_variation = &"Tinta"
+text = "Correr"
+
+[node name="Tecla3" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(210, 0)
+theme_type_variation = &"Tinta"
+theme_override_colors/font_color = Color(0.13, 0.33, 0.38, 1)
+text = "Espacio"
+
+[node name="Que3" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+theme_type_variation = &"Tinta"
+text = "Saltar / Nadar hacia arriba"
+
+[node name="Tecla4" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(210, 0)
+theme_type_variation = &"Tinta"
+theme_override_colors/font_color = Color(0.13, 0.33, 0.38, 1)
+text = "E"
+
+[node name="Que4" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+theme_type_variation = &"Tinta"
+text = "Recoger, comer, leer, usar"
+
+[node name="Tecla5" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(210, 0)
+theme_type_variation = &"Tinta"
+theme_override_colors/font_color = Color(0.13, 0.33, 0.38, 1)
+text = "Clic izquierdo"
+
+[node name="Que5" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+theme_type_variation = &"Tinta"
+text = "Talar con el hacha"
+
+[node name="Tecla6" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(210, 0)
+theme_type_variation = &"Tinta"
+theme_override_colors/font_color = Color(0.13, 0.33, 0.38, 1)
+text = "Tab"
+
+[node name="Que6" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+theme_type_variation = &"Tinta"
+text = "Fabricar"
+
+[node name="Tecla7" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(210, 0)
+theme_type_variation = &"Tinta"
+theme_override_colors/font_color = Color(0.13, 0.33, 0.38, 1)
+text = "F"
+
+[node name="Que7" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+theme_type_variation = &"Tinta"
+text = "Encender / apagar antorcha"
+
+[node name="Tecla8" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(210, 0)
+theme_type_variation = &"Tinta"
+theme_override_colors/font_color = Color(0.13, 0.33, 0.38, 1)
+text = "Q"
+
+[node name="Que8" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+theme_type_variation = &"Tinta"
+text = "Pedirle a Bigotes que te guíe"
+
+[node name="Tecla9" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(210, 0)
+theme_type_variation = &"Tinta"
+theme_override_colors/font_color = Color(0.13, 0.33, 0.38, 1)
+text = "R"
+
+[node name="Que9" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+theme_type_variation = &"Tinta"
+text = "Radio: rastrear la señal del canal 7"
+
+[node name="Tecla10" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+custom_minimum_size = Vector2(210, 0)
+theme_type_variation = &"Tinta"
+theme_override_colors/font_color = Color(0.13, 0.33, 0.38, 1)
+text = "Esc"
+
+[node name="Que10" type="Label" parent="Papel/Margen/Columna/Lista"]
+layout_mode = 2
+theme_type_variation = &"Tinta"
+text = "Pausa"
+
+[node name="Volver" type="Button" parent="Papel/Margen/Columna"]
+layout_mode = 2
+custom_minimum_size = Vector2(200, 0)
+size_flags_horizontal = 8
+text = "Volver"

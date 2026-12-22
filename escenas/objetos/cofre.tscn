@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/cofre.gd" id="1_3hf8l"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/cofre_cuerpo.res" id="2_1id16"]
+[ext_resource type="ArrayMesh" path="res://modelos/supervivencia/cofre_tapa.res" id="3_52yb8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jxptm"]
+size = Vector3(1, 0.7, 0.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d54s1"]
+size = Vector3(0.94, 0.4, 0.5)
+
+[node name="Cofre" type="Area3D" unique_id=688097552]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_3hf8l")
+texto = "Abrir cofre"
+
+[node name="Cuerpo" type="MeshInstance3D" parent="." unique_id=1192771249]
+mesh = ExtResource("2_1id16")
+
+[node name="Tapa" type="MeshInstance3D" parent="." unique_id=1030796731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36, -0.25)
+mesh = ExtResource("3_52yb8")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=1404961112]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+shape = SubResource("BoxShape3D_jxptm")
+
+[node name="Cuerpo2" type="StaticBody3D" parent="." unique_id=86874386]
+collision_mask = 0
+
+[node name="Forma" type="CollisionShape3D" parent="Cuerpo2" unique_id=932743150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+shape = SubResource("BoxShape3D_d54s1")

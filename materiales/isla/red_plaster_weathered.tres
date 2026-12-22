@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/red_plaster_weathered_color.jpg" id="1_a18rw"]
+[ext_resource type="Texture2D" path="res://texturas/isla/red_plaster_weathered_normal.jpg" id="2_8l8dv"]
+[ext_resource type="Texture2D" path="res://texturas/isla/red_plaster_weathered_orm.jpg" id="3_dlyo5"]
+
+[resource]
+resource_name = "red_plaster_weathered"
+albedo_texture = ExtResource("1_a18rw")
+orm_texture = ExtResource("3_dlyo5")
+normal_enabled = true
+normal_texture = ExtResource("2_8l8dv")

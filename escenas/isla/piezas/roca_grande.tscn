@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://modelos/isla/roca_grande.res" id="1_77mcm"]
+[ext_resource type="Shape3D" path="res://modelos/isla/roca_grande_choque.res" id="2_t8l01"]
+
+[node name="RocaGrande" type="StaticBody3D" unique_id=160866388]
+collision_mask = 0
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=938542066]
+mesh = ExtResource("1_77mcm")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=1408414589]
+shape = ExtResource("2_t8l01")

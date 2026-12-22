@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/pachira_aquatica_01_bark_color.jpg" id="1_rasvp"]
+[ext_resource type="Texture2D" path="res://texturas/isla/pachira_aquatica_01_bark_normal.jpg" id="2_oxea3"]
+[ext_resource type="Texture2D" path="res://texturas/isla/pachira_aquatica_01_bark_orm.jpg" id="3_2c3jt"]
+
+[resource]
+resource_name = "pachira_tronco"
+albedo_texture = ExtResource("1_rasvp")
+orm_texture = ExtResource("3_2c3jt")
+normal_enabled = true
+normal_texture = ExtResource("2_oxea3")

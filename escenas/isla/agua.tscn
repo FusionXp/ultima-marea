@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://modelos/isla/agua_mar.res" id="1_nt588"]
+[ext_resource type="Script" path="res://scripts/mar.gd" id="2_u5vsn"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/agua_rio.res" id="3_1cnuq"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/agua_lago.res" id="4_cxgic"]
+
+[node name="Agua" type="Node3D" unique_id=1588733505]
+
+[node name="Mar" type="MeshInstance3D" parent="." unique_id=208853142]
+cast_shadow = 0
+mesh = ExtResource("1_nt588")
+script = ExtResource("2_u5vsn")
+
+[node name="Rio" type="MeshInstance3D" parent="." unique_id=1698099144]
+cast_shadow = 0
+mesh = ExtResource("3_1cnuq")
+
+[node name="Lago" type="MeshInstance3D" parent="." unique_id=1719488719]
+cast_shadow = 0
+mesh = ExtResource("4_cxgic")

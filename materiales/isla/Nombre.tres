@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/nombre_gaviota.png" id="1_g65gv"]
+
+[resource]
+resource_name = "Nombre"
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_texture = ExtResource("1_g65gv")
+roughness = 0.9

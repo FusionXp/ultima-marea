@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/palma_color.jpg" id="1_40tsp"]
+[ext_resource type="Texture2D" path="res://texturas/palma_normal.jpg" id="2_kdrsm"]
+
+[resource]
+albedo_color = Color(0.42, 0.29, 0.18, 1)
+albedo_texture = ExtResource("1_40tsp")
+roughness = 0.9
+normal_enabled = true
+normal_texture = ExtResource("2_kdrsm")
+use_z_clip_scale = true

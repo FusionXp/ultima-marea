@@ -1,0 +1,1175 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/roca_musgo_4.tscn" id="1_ilmsy"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/roca_musgo_2.tscn" id="2_oi4i8"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/roca_musgo_3.tscn" id="3_q4oht"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/roca_musgo_5.tscn" id="4_0ps8r"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/roca_grande.tscn" id="5_mvg7l"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/roca_redonda.tscn" id="6_pjj71"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/roca_musgo_1.tscn" id="7_vhmfv"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/roca_plana.tscn" id="8_x60dj"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/pared_2.tscn" id="9_vjcee"]
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/pared_1.tscn" id="10_cqqar"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xcmwv"]
+albedo_color = Color(0.09, 0.2, 0.06, 1)
+roughness = 0.45
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_6ftvp"]
+material = SubResource("StandardMaterial3D_xcmwv")
+top_radius = 0.26
+bottom_radius = 0.26
+height = 0.008
+radial_segments = 16
+
+[node name="Rocas" type="Node3D" unique_id=1499175801]
+
+[node name="Grandes" type="Node3D" parent="." unique_id=1892954356]
+
+[node name="RocaMusgo4" type="StaticBody3D" parent="Grandes" unique_id=460406256 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(0.21905795, 0, 1.9780426, 0, 1.9901354, 0, -1.9780426, 0, 0.21905795, -109.64201, 16.650038, -118.72958)
+collision_mask = 0
+
+[node name="RocaMusgo2" type="StaticBody3D" parent="Grandes" unique_id=791548570 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(-1.5741391, 0, 0.5706263, 0, 1.674374, 0, -0.5706263, 0, -1.5741391, -116.89334, 5.607871, -22.49697)
+collision_mask = 0
+
+[node name="RocaMusgo3" type="StaticBody3D" parent="Grandes" unique_id=81353255 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-1.5679042, 0, 0.6869884, 0, 1.7118051, 0, -0.6869884, 0, -1.5679042, -176.83582, 6.255469, 70.1534)
+collision_mask = 0
+
+[node name="RocaMusgo5" type="StaticBody3D" parent="Grandes" unique_id=2121468250 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(0.29841492, 0, -2.4465806, 0, 2.4647126, 0, 2.4465806, 0, 0.29841492, -19.879177, 19.381504, -36.59528)
+collision_mask = 0
+
+[node name="RocaMusgo6" type="StaticBody3D" parent="Grandes" unique_id=704255431 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(2.280247, 0, 2.067368, 0, 3.0779111, 0, -2.067368, 0, 2.280247, -180.50067, 9.441621, 51.58541)
+collision_mask = 0
+
+[node name="RocaMusgo7" type="StaticBody3D" parent="Grandes" unique_id=1131987572 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(0.24407783, 0, -3.1674285, 0, 3.1768186, 0, 3.1674285, 0, 0.24407783, 37.211967, 25.254507, -69.56786)
+collision_mask = 0
+
+[node name="RocaMusgo8" type="StaticBody3D" parent="Grandes" unique_id=1013550526 instance=ExtResource("3_q4oht")]
+transform = Transform3D(3.174333, 0, 0.20236616, 0, 3.180777, 0, -0.20236616, 0, 3.174333, -51.416946, 4.136299, 11.888954)
+collision_mask = 0
+
+[node name="RocaMusgo9" type="StaticBody3D" parent="Grandes" unique_id=561986022 instance=ExtResource("3_q4oht")]
+transform = Transform3D(1.1164988, 0, -1.106671, 0, 1.5720339, 0, 1.106671, 0, 1.1164988, 166.28668, 7.537164, 3.0620167)
+collision_mask = 0
+
+[node name="RocaGrande" type="StaticBody3D" parent="Grandes" unique_id=160866388 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(2.079906, 0, 2.0858994, 0, 2.9456723, 0, -2.0858994, 0, 2.079906, -2.9281957, 25.425797, -87.76696)
+collision_mask = 0
+
+[node name="RocaRedonda" type="StaticBody3D" parent="Grandes" unique_id=187333010 instance=ExtResource("6_pjj71")]
+transform = Transform3D(-1.9558944, 0, 0.06588379, 0, 1.9570037, 0, -0.06588379, 0, -1.9558944, 76.40744, 26.065325, -78.18355)
+collision_mask = 0
+
+[node name="RocaMusgo10" type="StaticBody3D" parent="Grandes" unique_id=1905935174 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(-1.870959, 0, 0.29463136, 0, 1.8940157, 0, -0.29463136, 0, -1.870959, -95.607285, 14.402778, -210.3349)
+collision_mask = 0
+
+[node name="RocaMusgo1" type="StaticBody3D" parent="Grandes" unique_id=1149765988 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(-0.31216925, 0, -2.8531356, 0, 2.8701622, 0, 2.8531356, 0, -0.31216925, 145.63683, 7.221399, 24.024628)
+collision_mask = 0
+
+[node name="RocaRedonda2" type="StaticBody3D" parent="Grandes" unique_id=204435266 instance=ExtResource("6_pjj71")]
+transform = Transform3D(1.9951824, 0, -2.4706886, 0, 3.1756976, 0, 2.4706886, 0, 1.9951824, -69.60393, 15.684176, -84.61267)
+collision_mask = 0
+
+[node name="RocaMusgo11" type="StaticBody3D" parent="Grandes" unique_id=895219954 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(-0.7342696, 0, -1.5743449, 0, 1.7371567, 0, 1.5743449, 0, -0.7342696, -11.367666, 3.197631, 176.79984)
+collision_mask = 0
+
+[node name="RocaMusgo12" type="StaticBody3D" parent="Grandes" unique_id=1154364820 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-1.6196488, 0, -0.7795965, 0, 1.7975074, 0, 0.7795965, 0, -1.6196488, -66.7238, 6.3286414, -13.363579)
+collision_mask = 0
+
+[node name="RocaMusgo13" type="StaticBody3D" parent="Grandes" unique_id=742256406 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-0.98492914, 0, -1.3851159, 0, 1.6995975, 0, 1.3851159, 0, -0.98492914, -154.57568, 5.9306087, 127.61853)
+collision_mask = 0
+
+[node name="RocaMusgo14" type="StaticBody3D" parent="Grandes" unique_id=1986582093 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(1.5932972, 0, -1.9970063, 0, 2.554727, 0, 1.9970063, 0, 1.5932972, 206.30084, 2.5957246, -22.065323)
+collision_mask = 0
+
+[node name="RocaMusgo15" type="StaticBody3D" parent="Grandes" unique_id=771877540 instance=ExtResource("3_q4oht")]
+transform = Transform3D(1.9587377, 0, -0.48383167, 0, 2.0176091, 0, 0.48383167, 0, 1.9587377, -69.13359, 7.37155, 147.03505)
+collision_mask = 0
+
+[node name="RocaMusgo16" type="StaticBody3D" parent="Grandes" unique_id=149607311 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(-0.6952537, 0, -1.8515862, 0, 1.9778142, 0, 1.8515862, 0, -0.6952537, -6.3769107, -0.632429, 226.0701)
+collision_mask = 0
+
+[node name="RocaMusgo17" type="StaticBody3D" parent="Grandes" unique_id=1818739059 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(1.5790087, 0, -1.8067998, 0, 2.3995404, 0, 1.8067998, 0, 1.5790087, -101.365105, 7.753451, 73.77935)
+collision_mask = 0
+
+[node name="RocaMusgo18" type="StaticBody3D" parent="Grandes" unique_id=1717597402 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(-1.551162, 0, -0.45038867, 0, 1.6152256, 0, 0.45038867, 0, -1.551162, -87.521835, 17.727585, 91.11189)
+collision_mask = 0
+
+[node name="RocaMusgo19" type="StaticBody3D" parent="Grandes" unique_id=1958654702 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(-2.0219154, 0, 1.3120208, 0, 2.4102988, 0, -1.3120208, 0, -2.0219154, 52.526756, 3.0425422, 130.6816)
+collision_mask = 0
+
+[node name="RocaRedonda3" type="StaticBody3D" parent="Grandes" unique_id=1165324180 instance=ExtResource("6_pjj71")]
+transform = Transform3D(1.8116373, 0, 1.2263606, 0, 2.1876905, 0, -1.2263606, 0, 1.8116373, 33.396675, 2.9920552, 97.285515)
+collision_mask = 0
+
+[node name="RocaMusgo20" type="StaticBody3D" parent="Grandes" unique_id=1020269974 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(-2.9932375, 0, 0.26547572, 0, 3.0049872, 0, -0.26547572, 0, -2.9932375, 188.44884, 4.636438, -50.84222)
+collision_mask = 0
+
+[node name="RocaGrande2" type="StaticBody3D" parent="Grandes" unique_id=985501235 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-0.31377774, 0, 1.7028466, 0, 1.7315147, 0, -1.7028466, 0, -0.31377774, -54.8074, 7.190211, 69.537285)
+collision_mask = 0
+
+[node name="RocaGrande3" type="StaticBody3D" parent="Grandes" unique_id=6129433 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(0.85824937, 0, 2.0605128, 0, 2.2321076, 0, -2.0605128, 0, 0.85824937, -135.37961, 7.4773083, 109.26309)
+collision_mask = 0
+
+[node name="RocaGrande4" type="StaticBody3D" parent="Grandes" unique_id=652638837 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-1.6151057, 0, -1.893905, 0, 2.4890647, 0, 1.893905, 0, -1.6151057, 7.1538954, 27.65108, -61.733288)
+collision_mask = 0
+
+[node name="RocaMusgo21" type="StaticBody3D" parent="Grandes" unique_id=1061367148 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(0.04927399, 0, 2.3347418, 0, 2.3352618, 0, -2.3347418, 0, 0.04927399, -31.82957, 14.882697, -222.19075)
+collision_mask = 0
+
+[node name="RocaMusgo22" type="StaticBody3D" parent="Grandes" unique_id=982530194 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(0.6869734, 0, -2.5427163, 0, 2.6338828, 0, 2.5427163, 0, 0.6869734, 67.297165, 1.8347918, 199.07991)
+collision_mask = 0
+
+[node name="RocaGrande5" type="StaticBody3D" parent="Grandes" unique_id=535865188 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-2.3755238, 0, -2.0378206, 0, 3.1298285, 0, 2.0378206, 0, -2.3755238, -3.658535, 22.177647, -40.280434)
+collision_mask = 0
+
+[node name="RocaMusgo23" type="StaticBody3D" parent="Grandes" unique_id=1900983975 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(1.0068281, 0, 1.8169836, 0, 2.0772896, 0, -1.8169836, 0, 1.0068281, 35.479248, 2.8400493, 93.33667)
+collision_mask = 0
+
+[node name="RocaRedonda4" type="StaticBody3D" parent="Grandes" unique_id=4669783 instance=ExtResource("6_pjj71")]
+transform = Transform3D(2.6491857, 0, 1.194781, 0, 2.9061463, 0, -1.194781, 0, 2.6491857, 2.4037313, -3.182186, 237.88492)
+collision_mask = 0
+
+[node name="RocaGrande6" type="StaticBody3D" parent="Grandes" unique_id=1759430599 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-0.8114428, 0, 1.5430658, 0, 1.7434137, 0, -1.5430658, 0, -0.8114428, -127.46217, 6.66588, -19.27362)
+collision_mask = 0
+
+[node name="RocaMusgo24" type="StaticBody3D" parent="Grandes" unique_id=1064440080 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(0.73256224, 0, 1.7860835, 0, 1.930477, 0, -1.7860835, 0, 0.73256224, 94.241486, 3.8487263, 121.216896)
+collision_mask = 0
+
+[node name="RocaMusgo25" type="StaticBody3D" parent="Grandes" unique_id=1672048393 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-1.1666043, 0, 2.3788192, 0, 2.6494803, 0, -2.3788192, 0, -1.1666043, 156.1862, 7.233184, -124.762245)
+collision_mask = 0
+
+[node name="RocaMusgo26" type="StaticBody3D" parent="Grandes" unique_id=218575531 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(1.1660467, 0, -0.3833597, 0, 1.2274485, 0, 0.3833597, 0, 1.1660467, -6.321984, 21.782644, -125.037834)
+collision_mask = 0
+
+[node name="RocaGrande7" type="StaticBody3D" parent="Grandes" unique_id=1454832194 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-2.4447792, 0, -1.9108404, 0, 3.1029432, 0, 1.9108404, 0, -2.4447792, -51.303448, 4.7879944, 41.777824)
+collision_mask = 0
+
+[node name="RocaGrande8" type="StaticBody3D" parent="Grandes" unique_id=498150294 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-0.86909384, 0, -1.0859069, 0, 1.3908694, 0, 1.0859069, 0, -0.86909384, 163.02023, 8.009444, -71.111435)
+collision_mask = 0
+
+[node name="RocaGrande9" type="StaticBody3D" parent="Grandes" unique_id=125036623 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-1.6416428, 0, 0.9875925, 0, 1.9158105, 0, -0.9875925, 0, -1.6416428, -44.876797, 16.37669, -128.06474)
+collision_mask = 0
+
+[node name="RocaMusgo27" type="StaticBody3D" parent="Grandes" unique_id=1807753264 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(0.95601153, 0, -1.2864602, 0, 1.6027906, 0, 1.2864602, 0, 0.95601153, -142.24927, 7.5156493, 118.63087)
+collision_mask = 0
+
+[node name="RocaMusgo28" type="StaticBody3D" parent="Grandes" unique_id=945115115 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(0.009174364, 0, -1.2526635, 0, 1.2526971, 0, 1.2526635, 0, 0.009174364, 127.35379, 8.845565, -41.899616)
+collision_mask = 0
+
+[node name="RocaMusgo29" type="StaticBody3D" parent="Grandes" unique_id=71999053 instance=ExtResource("3_q4oht")]
+transform = Transform3D(1.6157868, 0, -0.72029364, 0, 1.7690647, 0, 0.72029364, 0, 1.6157868, 158.70714, 3.9638007, 103.698616)
+collision_mask = 0
+
+[node name="RocaMusgo30" type="StaticBody3D" parent="Grandes" unique_id=2111833604 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(1.9011152, 0, 0.17471994, 0, 1.909127, 0, -0.17471994, 0, 1.9011152, -143.41313, 7.7046046, 11.926789)
+collision_mask = 0
+
+[node name="RocaMusgo31" type="StaticBody3D" parent="Grandes" unique_id=666689275 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(-1.0921602, 0, 1.345587, 0, 1.7330374, 0, -1.345587, 0, -1.0921602, -18.080738, 19.303215, -29.882977)
+collision_mask = 0
+
+[node name="RocaMusgo32" type="StaticBody3D" parent="Grandes" unique_id=124224778 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(-1.1992207, 0, -0.24976534, 0, 1.2249542, 0, 0.24976534, 0, -1.1992207, -183.7953, 7.437052, 24.169407)
+collision_mask = 0
+
+[node name="RocaGrande10" type="StaticBody3D" parent="Grandes" unique_id=1777272649 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(1.8278004, 0, -2.483014, 0, 3.0832148, 0, 2.483014, 0, 1.8278004, -87.142555, 11.173964, 103.97237)
+collision_mask = 0
+
+[node name="RocaRedonda5" type="StaticBody3D" parent="Grandes" unique_id=386491144 instance=ExtResource("6_pjj71")]
+transform = Transform3D(-0.09053834, 0, -1.847349, 0, 1.8495663, 0, 1.847349, 0, -0.09053834, 228.29288, -1.6802406, -34.877396)
+collision_mask = 0
+
+[node name="RocaMusgo33" type="StaticBody3D" parent="Grandes" unique_id=275123753 instance=ExtResource("3_q4oht")]
+transform = Transform3D(1.6424165, 0, 0.75605917, 0, 1.8080812, 0, -0.75605917, 0, 1.6424165, -78.25874, 15.480249, -181.4645)
+collision_mask = 0
+
+[node name="RocaMusgo34" type="StaticBody3D" parent="Grandes" unique_id=1549785940 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-2.5898874, 0, -0.16534516, 0, 2.59516, 0, 0.16534516, 0, -2.5898874, 47.152252, 14.786399, -219.3417)
+collision_mask = 0
+
+[node name="RocaGrande11" type="StaticBody3D" parent="Grandes" unique_id=1663621249 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(2.1544216, 0, -1.5956672, 0, 2.680986, 0, 1.5956672, 0, 2.1544216, -42.896606, 3.5073957, 0.5460843)
+collision_mask = 0
+
+[node name="RocaMusgo35" type="StaticBody3D" parent="Grandes" unique_id=2019558806 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(1.3817888, 0, -2.0697114, 0, 2.488583, 0, 2.0697114, 0, 1.3817888, -42.671555, 7.1654916, 136.35393)
+collision_mask = 0
+
+[node name="RocaMusgo36" type="StaticBody3D" parent="Grandes" unique_id=1807380950 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(2.5470617, 0, 0.73305064, 0, 2.6504502, 0, -0.73305064, 0, 2.5470617, -194.61632, 12.236272, -139.39066)
+collision_mask = 0
+
+[node name="RocaMusgo37" type="StaticBody3D" parent="Grandes" unique_id=1284489713 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(-1.8046689, 0, -1.9832652, 0, 2.6814494, 0, 1.9832652, 0, -1.8046689, -67.38938, 11.37148, 113.84484)
+collision_mask = 0
+
+[node name="RocaMusgo38" type="StaticBody3D" parent="Grandes" unique_id=1680014044 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(1.7157255, 0, -0.15778176, 0, 1.7229652, 0, 0.15778176, 0, 1.7157255, 167.22375, 3.6238472, 103.07783)
+collision_mask = 0
+
+[node name="RocaGrande12" type="StaticBody3D" parent="Grandes" unique_id=331804452 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-2.5358508, 0, 1.1654899, 0, 2.7908611, 0, -1.1654899, 0, -2.5358508, -124.78801, 15.930875, -160.30809)
+collision_mask = 0
+
+[node name="RocaMusgo39" type="StaticBody3D" parent="Grandes" unique_id=1175807985 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(-0.78499275, 0, 1.6892754, 0, 1.8627574, 0, -1.6892754, 0, -0.78499275, 136.69968, -0.52925634, -184.5802)
+collision_mask = 0
+
+[node name="RocaMusgo40" type="StaticBody3D" parent="Grandes" unique_id=524521679 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(0.24187608, 0, 2.619752, 0, 2.6308942, 0, -2.619752, 0, 0.24187608, -30.740032, -0.5071154, 222.47588)
+collision_mask = 0
+
+[node name="RocaMusgo41" type="StaticBody3D" parent="Grandes" unique_id=464404993 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(0.7668685, 0, 1.7860322, 0, 1.9437073, 0, -1.7860322, 0, 0.7668685, 140.02348, 4.1995535, 75.984436)
+collision_mask = 0
+
+[node name="RocaMusgo42" type="StaticBody3D" parent="Grandes" unique_id=1584854999 instance=ExtResource("3_q4oht")]
+transform = Transform3D(0.73139703, 0, -2.8301678, 0, 2.9231474, 0, 2.8301678, 0, 0.73139703, 171.4093, 7.1100855, 34.06172)
+collision_mask = 0
+
+[node name="RocaMusgo43" type="StaticBody3D" parent="Grandes" unique_id=872263623 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-0.0107647525, 0, -1.8862906, 0, 1.8863212, 0, 1.8862906, 0, -0.0107647525, -131.80371, 14.3341875, 59.574783)
+collision_mask = 0
+
+[node name="RocaMusgo44" type="StaticBody3D" parent="Grandes" unique_id=2070185008 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(-1.6994361, 0, 0.10242434, 0, 1.7025198, 0, -0.10242434, 0, -1.6994361, -36.97591, 16.23432, -172.12029)
+collision_mask = 0
+
+[node name="RocaMusgo45" type="StaticBody3D" parent="Grandes" unique_id=1001095261 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-1.7654792, 0, -2.2618926, 0, 2.8693335, 0, 2.2618926, 0, -1.7654792, 97.32244, 18.072767, -141.12216)
+collision_mask = 0
+
+[node name="RocaMusgo46" type="StaticBody3D" parent="Grandes" unique_id=1027746779 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(-0.7400658, 0, 1.6195378, 0, 1.780618, 0, -1.6195378, 0, -0.7400658, 82.661606, 4.611838, 171.33363)
+collision_mask = 0
+
+[node name="RocaMusgo47" type="StaticBody3D" parent="Grandes" unique_id=1965925710 instance=ExtResource("3_q4oht")]
+transform = Transform3D(1.0513805, 0, 0.71819097, 0, 1.2732632, 0, -0.71819097, 0, 1.0513805, 111.180664, 17.681435, -134.05618)
+collision_mask = 0
+
+[node name="RocaMusgo48" type="StaticBody3D" parent="Grandes" unique_id=452548051 instance=ExtResource("3_q4oht")]
+transform = Transform3D(1.5498041, 0, 1.6452659, 0, 2.260264, 0, -1.6452659, 0, 1.5498041, -25.635958, 17.999569, -120.10593)
+collision_mask = 0
+
+[node name="RocaMusgo49" type="StaticBody3D" parent="Grandes" unique_id=584687537 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(1.1453153, 0, 2.6018112, 0, 2.8427396, 0, -2.6018112, 0, 1.1453153, 88.56345, 3.07448, 107.613525)
+collision_mask = 0
+
+[node name="RocaMusgo50" type="StaticBody3D" parent="Grandes" unique_id=1836213282 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(-0.5976171, 0, 2.5114474, 0, 2.581572, 0, -2.5114474, 0, -0.5976171, -47.096325, 8.75386, 95.21942)
+collision_mask = 0
+
+[node name="RocaMusgo51" type="StaticBody3D" parent="Grandes" unique_id=82106520 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-0.3498725, 0, -1.5079195, 0, 1.5479769, 0, 1.5079195, 0, -0.3498725, -98.207, 2.4522047, 184.42505)
+collision_mask = 0
+
+[node name="RocaMusgo52" type="StaticBody3D" parent="Grandes" unique_id=87895927 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(2.2062705, 0, 1.2220327, 0, 2.522101, 0, -1.2220327, 0, 2.2062705, 173.42535, 3.9281764, 88.38747)
+collision_mask = 0
+
+[node name="RocaMusgo53" type="StaticBody3D" parent="Grandes" unique_id=890264025 instance=ExtResource("3_q4oht")]
+transform = Transform3D(0.8926214, 0, -1.9575856, 0, 2.1514912, 0, 1.9575856, 0, 0.8926214, -85.78201, 8.059712, 164.24054)
+collision_mask = 0
+
+[node name="RocaMusgo54" type="StaticBody3D" parent="Grandes" unique_id=1629237865 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(-0.6802416, 0, -1.4867492, 0, 1.6349776, 0, 1.4867492, 0, -0.6802416, -18.279684, 3.733214, 25.948492)
+collision_mask = 0
+
+[node name="RocaMusgo55" type="StaticBody3D" parent="Grandes" unique_id=1700580470 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(1.7986791, 0, -1.7317085, 0, 2.4968102, 0, 1.7317085, 0, 1.7986791, -66.696976, 4.121771, 16.545029)
+collision_mask = 0
+
+[node name="RocaMusgo56" type="StaticBody3D" parent="Grandes" unique_id=1070241750 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(0.9191772, 0, -1.6331551, 0, 1.874055, 0, 1.6331551, 0, 0.9191772, -90.96297, 13.934043, -221.8802)
+collision_mask = 0
+
+[node name="RocaMusgo57" type="StaticBody3D" parent="Grandes" unique_id=1171027813 instance=ExtResource("3_q4oht")]
+transform = Transform3D(0.518256, 0, -1.3323148, 0, 1.4295636, 0, 1.3323148, 0, 0.518256, -75.54728, -2.5611277, 223.86368)
+collision_mask = 0
+
+[node name="RocaMusgo58" type="StaticBody3D" parent="Grandes" unique_id=1229008888 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(-0.71017486, 0, 1.5531037, 0, 1.7077703, 0, -1.5531037, 0, -0.71017486, -62.567947, 10.617158, 127.83111)
+collision_mask = 0
+
+[node name="RocaMusgo59" type="StaticBody3D" parent="Grandes" unique_id=106453332 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(0.9091944, 0, -1.5759304, 0, 1.819393, 0, 1.5759304, 0, 0.9091944, -55.61116, 5.6203804, 45.11802)
+collision_mask = 0
+
+[node name="RocaRedonda6" type="StaticBody3D" parent="Grandes" unique_id=1304055860 instance=ExtResource("6_pjj71")]
+transform = Transform3D(0.659082, 0, -2.7249267, 0, 2.8035004, 0, 2.7249267, 0, 0.659082, 95.99649, 5.424115, 5.361096)
+collision_mask = 0
+
+[node name="RocaRedonda7" type="StaticBody3D" parent="Grandes" unique_id=388947090 instance=ExtResource("6_pjj71")]
+transform = Transform3D(-2.0950477, 0, -2.204108, 0, 3.04094, 0, 2.204108, 0, -2.0950477, -58.791645, 15.901425, -118.56362)
+collision_mask = 0
+
+[node name="RocaMusgo60" type="StaticBody3D" parent="Grandes" unique_id=187922805 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(-2.5712628, 0, -3.1489664e-05, 0, 2.5712628, 0, 3.1489664e-05, 0, -2.5712628, 76.025505, 0.808132, 204.43533)
+collision_mask = 0
+
+[node name="RocaMusgo61" type="StaticBody3D" parent="Grandes" unique_id=1282103168 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(-1.5384034, 0, -0.9494313, 0, 1.80779, 0, 0.9494313, 0, -1.5384034, -77.689026, -0.6650304, 212.87631)
+collision_mask = 0
+
+[node name="RocaGrande13" type="StaticBody3D" parent="Grandes" unique_id=1841191244 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-2.9180768, 0, 0.4161151, 0, 2.9475963, 0, -0.4161151, 0, -2.9180768, -72.98146, 11.091301, 132.77435)
+collision_mask = 0
+
+[node name="RocaRedonda8" type="StaticBody3D" parent="Grandes" unique_id=445025939 instance=ExtResource("6_pjj71")]
+transform = Transform3D(2.1752198, 0, -0.8434148, 0, 2.3330085, 0, 0.8434148, 0, 2.1752198, -106.20923, 14.843785, 111.80808)
+collision_mask = 0
+
+[node name="RocaGrande14" type="StaticBody3D" parent="Grandes" unique_id=1562990950 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(0.10597146, 0, -2.6713054, 0, 2.6734066, 0, 2.6713054, 0, 0.10597146, -74.09277, 5.4913406, 59.116013)
+collision_mask = 0
+
+[node name="RocaMusgo62" type="StaticBody3D" parent="Grandes" unique_id=1936550029 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(-3.8223994, 0, 0.2268012, 0, 3.829122, 0, -0.2268012, 0, -3.8223994, -126.556076, 8.484312, 107.81504)
+collision_mask = 0
+
+[node name="RocaMusgo63" type="StaticBody3D" parent="Grandes" unique_id=638423835 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(-2.2065573, 0, -2.437449, 0, 3.2878647, 0, 2.437449, 0, -2.2065573, -136.24313, 7.88788, 41.747715)
+collision_mask = 0
+
+[node name="RocaMusgo64" type="StaticBody3D" parent="Grandes" unique_id=803160377 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(3.5346928, 0, -3.284645, 0, 4.8252406, 0, 3.284645, 0, 3.5346928, -120.85514, 10.054996, 86.03788)
+collision_mask = 0
+
+[node name="RocaMusgo65" type="StaticBody3D" parent="Grandes" unique_id=1798700475 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(4.5449724, 0, 2.0479083, 0, 4.985048, 0, -2.0479083, 0, 4.5449724, -126.00545, 5.2090874, 23.875195)
+collision_mask = 0
+
+[node name="RocaMusgo66" type="StaticBody3D" parent="Grandes" unique_id=767040379 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(-3.5990248, 0, -3.8123105, 0, 5.242775, 0, 3.8123105, 0, -3.5990248, -85.452576, 4.672904, 57.135292)
+collision_mask = 0
+
+[node name="RocaGrande15" type="StaticBody3D" parent="Grandes" unique_id=865619471 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(2.084573, 0, -4.252456, 0, 4.7359085, 0, 4.252456, 0, 2.084573, -54.115772, 5.4808216, 89.01126)
+collision_mask = 0
+
+[node name="RocaMusgo67" type="StaticBody3D" parent="Grandes" unique_id=1553850563 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(1.9421005, 0, -0.70521384, 0, 2.0661755, 0, 0.70521384, 0, 1.9421005, -54.838516, 8.648133, 52.059486)
+collision_mask = 0
+
+[node name="RocaMusgo68" type="StaticBody3D" parent="Grandes" unique_id=1732009370 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(-3.1542566, 0, -2.7923136, 0, 4.2126417, 0, 2.7923136, 0, -3.1542566, -129.54723, 10.436612, 116.1114)
+collision_mask = 0
+
+[node name="RocaMusgo69" type="StaticBody3D" parent="Grandes" unique_id=931909368 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(-2.3332024, 0, -3.0687308, 0, 3.8549893, 0, 3.0687308, 0, -2.3332024, -126.37404, 13.411179, 125.899155)
+collision_mask = 0
+
+[node name="RocaMusgo70" type="StaticBody3D" parent="Grandes" unique_id=938593209 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(2.495021, 0, 0.028722338, 0, 2.4951866, 0, -0.028722338, 0, 2.495021, -104.40917, 11.843979, 106.026115)
+collision_mask = 0
+
+[node name="RocaGrande16" type="StaticBody3D" parent="Grandes" unique_id=1723777279 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-0.49620327, 0, -3.9934247, 0, 4.0241346, 0, 3.9934247, 0, -0.49620327, -105.7896, 11.451077, 32.73088)
+collision_mask = 0
+
+[node name="RocaMusgo71" type="StaticBody3D" parent="Grandes" unique_id=1452690525 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(-3.0825412, 0, 0.8299085, 0, 3.1923046, 0, -0.8299085, 0, -3.0825412, -105.88331, 10.171392, 48.186443)
+collision_mask = 0
+
+[node name="RocaMusgo72" type="StaticBody3D" parent="Grandes" unique_id=1394015476 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-2.0062282, 0, 3.42093, 0, 3.9658182, 0, -3.42093, 0, -2.0062282, -137.73059, 5.4129434, 22.270058)
+collision_mask = 0
+
+[node name="RocaMusgo73" type="StaticBody3D" parent="Grandes" unique_id=905784365 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(5.0454235, 0, 1.2951119, 0, 5.2089934, 0, -1.2951119, 0, 5.0454235, -156.5572, 10.512357, 48.50329)
+collision_mask = 0
+
+[node name="RocaMusgo74" type="StaticBody3D" parent="Grandes" unique_id=839699834 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(1.5410005, 0, -3.252341, 0, 3.598945, 0, 3.252341, 0, 1.5410005, -70.509384, 4.461398, 27.481754)
+collision_mask = 0
+
+[node name="RocaMusgo75" type="StaticBody3D" parent="Grandes" unique_id=1471441819 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(-1.8023474, 0, -2.3808122, 0, 2.9860883, 0, 2.3808122, 0, -1.8023474, -86.17084, 4.823028, 47.243767)
+collision_mask = 0
+
+[node name="RocaGrande17" type="StaticBody3D" parent="Grandes" unique_id=129614924 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(1.8223943, 0, 4.814568, 0, 5.14793, 0, -4.814568, 0, 1.8223943, -127.08969, 11.153375, 48.821945)
+collision_mask = 0
+
+[node name="RocaMusgo76" type="StaticBody3D" parent="Grandes" unique_id=1662315864 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(-2.3918338, 0, -1.2834709, 0, 2.7144365, 0, 1.2834709, 0, -2.3918338, -146.32518, 6.9762115, 130.19157)
+collision_mask = 0
+
+[node name="RocaGrande18" type="StaticBody3D" parent="Grandes" unique_id=1182396630 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-5.376653, 0, 1.1114302, 0, 5.490326, 0, -1.1114302, 0, -5.376653, -110.57126, 9.141, 103.48404)
+collision_mask = 0
+
+[node name="RocaMusgo77" type="StaticBody3D" parent="Grandes" unique_id=1451852780 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(-4.4497013, 0, 2.4045768, 0, 5.0578485, 0, -2.4045768, 0, -4.4497013, -81.20975, 9.84269, 76.29012)
+collision_mask = 0
+
+[node name="RocaMusgo78" type="StaticBody3D" parent="Grandes" unique_id=903474088 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(2.1167994, 0, -3.9026961, 0, 4.439806, 0, 3.9026961, 0, 2.1167994, -97.209625, 8.0728, 92.77656)
+collision_mask = 0
+
+[node name="RocaMusgo79" type="StaticBody3D" parent="Grandes" unique_id=1525154175 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(1.8805367, 0, 0.8016204, 0, 2.0442636, 0, -0.8016204, 0, 1.8805367, -94.67712, 5.4053893, 46.2068)
+collision_mask = 0
+
+[node name="RocaMusgo80" type="StaticBody3D" parent="Grandes" unique_id=398551553 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(1.7275075, 0, 3.0498748, 0, 3.5051417, 0, -3.0498748, 0, 1.7275075, -99.216125, 14.899994, 115.223625)
+collision_mask = 0
+
+[node name="RocaRedonda9" type="StaticBody3D" parent="Grandes" unique_id=1510354790 instance=ExtResource("6_pjj71")]
+transform = Transform3D(-0.96709615, 0, 3.3933346, 0, 3.528455, 0, -3.3933346, 0, -0.96709615, -122.89769, 16.947073, 64.662766)
+collision_mask = 0
+
+[node name="RocaRedonda10" type="StaticBody3D" parent="Grandes" unique_id=1509322524 instance=ExtResource("6_pjj71")]
+transform = Transform3D(-1.1165315, 0, 3.0716836, 0, 3.2683148, 0, -3.0716836, 0, -1.1165315, -123.17439, 8.588094, 94.88205)
+collision_mask = 0
+
+[node name="RocaMusgo81" type="StaticBody3D" parent="Grandes" unique_id=314520229 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(-2.8171623, 0, -3.478479, 0, 4.4761834, 0, 3.478479, 0, -2.8171623, -61.557697, 5.276443, 48.375572)
+collision_mask = 0
+
+[node name="RocaGrande19" type="StaticBody3D" parent="Grandes" unique_id=441215382 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-0.014841352, 0, -4.4349623, 0, 4.434987, 0, 4.4349623, 0, -0.014841352, -91.3519, 5.4369917, 59.49078)
+collision_mask = 0
+
+[node name="RocaGrande20" type="StaticBody3D" parent="Grandes" unique_id=1979090305 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-5.3052907, 0, 0.005516944, 0, 5.3052936, 0, -0.005516944, 0, -5.3052907, -115.1864, 13.491706, 121.79306)
+collision_mask = 0
+
+[node name="RocaMusgo82" type="StaticBody3D" parent="Grandes" unique_id=1308368005 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(3.381692, 0, 0.67516583, 0, 3.448433, 0, -0.67516583, 0, 3.381692, -115.48749, 13.08342, 110.112404)
+collision_mask = 0
+
+[node name="RocaGrande21" type="StaticBody3D" parent="Grandes" unique_id=1499027783 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-0.8344787, 0, -2.322703, 0, 2.4680564, 0, 2.322703, 0, -0.8344787, -130.84892, 7.1670046, 103.74802)
+collision_mask = 0
+
+[node name="RocaMusgo83" type="StaticBody3D" parent="Grandes" unique_id=1988771084 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-0.106131636, 0, -0.95175284, 0, 0.957652, 0, 0.95175284, 0, -0.106131636, 190.83101, 1.0729606, 105.030106)
+collision_mask = 0
+
+[node name="RocaMusgo84" type="StaticBody3D" parent="Grandes" unique_id=1602456958 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-0.7207019, 0, -0.77919894, 0, 1.0613964, 0, 0.77919894, 0, -0.7207019, 191.4292, 0.6995982, -112.45451)
+collision_mask = 0
+
+[node name="RocaMusgo85" type="StaticBody3D" parent="Grandes" unique_id=1751180832 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(0.20341364, 0, -0.80740035, 0, 0.83262986, 0, 0.80740035, 0, 0.20341364, 189.88098, 1.4429443, 104.19119)
+collision_mask = 0
+
+[node name="RocaPlana" type="StaticBody3D" parent="Grandes" unique_id=1093285651 instance=ExtResource("8_x60dj")]
+transform = Transform3D(-0.15091574, 0, -0.8921878, 0, 0.9048617, 0, 0.8921878, 0, -0.15091574, -213.33, 0.3407322, 64.98493)
+collision_mask = 0
+
+[node name="RocaMusgo86" type="StaticBody3D" parent="Grandes" unique_id=889512159 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(0.8665658, 0, 0.6086249, 0, 1.0589432, 0, -0.6086249, 0, 0.8665658, 25.72927, 1.2441891, 213.5971)
+collision_mask = 0
+
+[node name="RocaMusgo87" type="StaticBody3D" parent="Grandes" unique_id=294774385 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(-0.79571086, 0, -0.16097282, 0, 0.81183004, 0, 0.16097282, 0, -0.79571086, 136.69562, 1.4477317, 168.51865)
+collision_mask = 0
+
+[node name="RocaPlana2" type="StaticBody3D" parent="Grandes" unique_id=1642059820 instance=ExtResource("8_x60dj")]
+transform = Transform3D(0.53726566, 0, 0.17308609, 0, 0.5644583, 0, -0.17308609, 0, 0.53726566, 221.19482, -0.4824736, 47.710228)
+collision_mask = 0
+
+[node name="RocaRedonda11" type="StaticBody3D" parent="Grandes" unique_id=1574628294 instance=ExtResource("6_pjj71")]
+transform = Transform3D(0.645255, 0, -0.09136845, 0, 0.65169185, 0, 0.09136845, 0, 0.645255, 189.77524, 1.4398308, -110.30698)
+collision_mask = 0
+
+[node name="RocaMusgo88" type="StaticBody3D" parent="Grandes" unique_id=1063238881 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(0.33013162, 0, -0.9531209, 0, 1.0086756, 0, 0.9531209, 0, 0.33013162, -133.22525, -0.010712851, 180.7857)
+collision_mask = 0
+
+[node name="RocaMusgo89" type="StaticBody3D" parent="Grandes" unique_id=1956597883 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(0.49918285, 0, -0.66467184, 0, 0.8312473, 0, 0.66467184, 0, 0.49918285, -210.09647, 0.72755945, -71.09224)
+collision_mask = 0
+
+[node name="RocaMusgo90" type="StaticBody3D" parent="Grandes" unique_id=2027957104 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-0.67432344, 0, 0.58595204, 0, 0.89333755, 0, -0.58595204, 0, -0.67432344, -187.31746, -0.408356, 132.46506)
+collision_mask = 0
+
+[node name="RocaMusgo91" type="StaticBody3D" parent="Grandes" unique_id=1035597021 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(0.35328487, 0, 0.9816838, 0, 1.0433184, 0, -0.9816838, 0, 0.35328487, -219.2527, -0.113580935, 47.203487)
+collision_mask = 0
+
+[node name="RocaMusgo92" type="StaticBody3D" parent="Grandes" unique_id=1848137548 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-0.65859526, 0, -0.034325805, 0, 0.65948915, 0, 0.034325805, 0, -0.65859526, 156.60275, 0.70502627, 156.92352)
+collision_mask = 0
+
+[node name="RocaMusgo93" type="StaticBody3D" parent="Grandes" unique_id=2053206189 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-0.23753926, 0, 0.35006124, 0, 0.42304584, 0, -0.35006124, 0, -0.23753926, -140.704, 1.5810941, 167.02043)
+collision_mask = 0
+
+[node name="RocaMusgo94" type="StaticBody3D" parent="Grandes" unique_id=531492015 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(0.33214143, 0, -0.68922424, 0, 0.7650804, 0, 0.68922424, 0, 0.33214143, -73.13202, 0.42014253, 207.70747)
+collision_mask = 0
+
+[node name="RocaMusgo95" type="StaticBody3D" parent="Grandes" unique_id=2091444001 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(0.035567082, 0, -0.9428051, 0, 0.9434758, 0, 0.9428051, 0, 0.035567082, 50.568974, 0.12202494, 216.9955)
+collision_mask = 0
+
+[node name="RocaMusgo96" type="StaticBody3D" parent="Grandes" unique_id=1366880554 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(0.49096712, 0, -0.005982458, 0, 0.49100357, 0, 0.005982458, 0, 0.49096712, -219.34796, 0.062333595, -31.181963)
+collision_mask = 0
+
+[node name="RocaMusgo97" type="StaticBody3D" parent="Grandes" unique_id=1628610404 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-0.7112369, 0, -0.7671229, 0, 1.0461049, 0, 0.7671229, 0, -0.7112369, 164.2843, -0.42402542, -160.31602)
+collision_mask = 0
+
+[node name="RocaRedonda12" type="StaticBody3D" parent="Grandes" unique_id=1778017293 instance=ExtResource("6_pjj71")]
+transform = Transform3D(0.30802605, 0, -0.4965224, 0, 0.5843069, 0, 0.4965224, 0, 0.30802605, 5.1748285, 1.4176817, 214.35474)
+collision_mask = 0
+
+[node name="RocaPlana3" type="StaticBody3D" parent="Grandes" unique_id=329118746 instance=ExtResource("8_x60dj")]
+transform = Transform3D(0.9174173, 0, 0.5278733, 0, 1.0584445, 0, -0.5278733, 0, 0.9174173, 155.71872, 1.0782924, 152.8052)
+collision_mask = 0
+
+[node name="RocaMusgo98" type="StaticBody3D" parent="Grandes" unique_id=1588776047 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-0.6872859, 0, 0.78014225, 0, 1.0397037, 0, -0.78014225, 0, -0.6872859, -203.72612, 1.0541195, 82.55067)
+collision_mask = 0
+
+[node name="RocaMusgo99" type="StaticBody3D" parent="Grandes" unique_id=509967767 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(-0.22849034, 0, 0.53595394, 0, 0.5826272, 0, -0.53595394, 0, -0.22849034, -220.18234, 0.18115933, 37.049675)
+collision_mask = 0
+
+[node name="RocaPlana4" type="StaticBody3D" parent="Grandes" unique_id=116167864 instance=ExtResource("8_x60dj")]
+transform = Transform3D(0.5943387, 0, -0.78536993, 0, 0.98490834, 0, 0.78536993, 0, 0.5943387, 202.06789, -0.5328602, -105.112366)
+collision_mask = 0
+
+[node name="RocaRedonda13" type="StaticBody3D" parent="Grandes" unique_id=1650053700 instance=ExtResource("6_pjj71")]
+transform = Transform3D(-1.0951715, 0, -0.04118127, 0, 1.0959455, 0, 0.04118127, 0, -1.0951715, -206.94958, -0.027858585, 88.38928)
+collision_mask = 0
+
+[node name="RocaMusgo100" type="StaticBody3D" parent="Grandes" unique_id=2115179070 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(0.38608408, 0, 0.3615512, 0, 0.5289425, 0, -0.3615512, 0, 0.38608408, 222.98578, 0.1882104, 5.560585)
+collision_mask = 0
+
+[node name="Acantilado" type="Node3D" parent="." unique_id=1154117536]
+
+[node name="Pared2" type="StaticBody3D" parent="Acantilado" unique_id=1412125729 instance=ExtResource("9_vjcee")]
+transform = Transform3D(-14.451718, 0, 10.729234, 0, 17.999128, 0, -10.729234, 0, -14.451718, -82.24435, -11.615809, -257.7161)
+collision_mask = 0
+
+[node name="RocaGrande" type="StaticBody3D" parent="Acantilado" unique_id=56940992 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(15.054742, 0, -7.4017873, 0, 16.775927, 0, 7.4017873, 0, 15.054742, -66.17551, -11.794124, -260.3136)
+collision_mask = 0
+
+[node name="Pared3" type="StaticBody3D" parent="Acantilado" unique_id=505559696 instance=ExtResource("9_vjcee")]
+transform = Transform3D(-18.451544, 0, -6.715066, 0, 19.635468, 0, 6.715066, 0, -18.451544, -87.0131, -11.613858, -256.01816)
+collision_mask = 0
+
+[node name="Pared1" type="StaticBody3D" parent="Acantilado" unique_id=525021431 instance=ExtResource("10_cqqar")]
+transform = Transform3D(9.69137, 0, -19.45206, 0, 21.732586, 0, 19.45206, 0, 9.69137, -180.7538, -11.530525, -197.64662)
+collision_mask = 0
+
+[node name="Pared4" type="StaticBody3D" parent="Acantilado" unique_id=1176148779 instance=ExtResource("10_cqqar")]
+transform = Transform3D(-2.9256384, 0, 16.616013, 0, 16.87161, 0, -16.616013, 0, -2.9256384, -153.24896, -11.58858, -221.58188)
+collision_mask = 0
+
+[node name="Pared5" type="StaticBody3D" parent="Acantilado" unique_id=1213691803 instance=ExtResource("10_cqqar")]
+transform = Transform3D(8.810265, 0, -15.674628, 0, 17.980955, 0, 15.674628, 0, 8.810265, 43.802197, -11.681201, -265.17957)
+collision_mask = 0
+
+[node name="RocaGrande2" type="StaticBody3D" parent="Acantilado" unique_id=143317031 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(19.49593, 0, 6.4832716, 0, 20.545658, 0, -6.4832716, 0, 19.49593, -121.22757, -11.716917, -241.60321)
+collision_mask = 0
+
+[node name="RocaGrande3" type="StaticBody3D" parent="Acantilado" unique_id=1463533863 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(2.1295528, 0, 21.706892, 0, 21.811102, 0, -21.706892, 0, 2.1295528, -218.85645, -11.267319, -152.18542)
+collision_mask = 0
+
+[node name="Pared6" type="StaticBody3D" parent="Acantilado" unique_id=1085942197 instance=ExtResource("9_vjcee")]
+transform = Transform3D(-10.775052, 0, -13.457738, 0, 17.239851, 0, 13.457738, 0, -10.775052, 5.166787, -11.638626, -266.92148)
+collision_mask = 0
+
+[node name="RocaGrande4" type="StaticBody3D" parent="Acantilado" unique_id=606471737 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(1.0972371, 0, 20.609522, 0, 20.638708, 0, -20.609522, 0, 1.0972371, -200.62631, -11.550533, -176.93022)
+collision_mask = 0
+
+[node name="RocaGrande5" type="StaticBody3D" parent="Acantilado" unique_id=328493835 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-10.85431, 0, -10.082783, 0, 14.814809, 0, 10.082783, 0, -10.85431, 25.37371, -11.687995, -267.17578)
+collision_mask = 0
+
+[node name="Pared7" type="StaticBody3D" parent="Acantilado" unique_id=1044888699 instance=ExtResource("9_vjcee")]
+transform = Transform3D(12.225194, 0, 13.508465, 0, 18.219055, 0, -13.508465, 0, 12.225194, -209.77959, -11.704399, -167.28871)
+collision_mask = 0
+
+[node name="RocaGrande6" type="StaticBody3D" parent="Acantilado" unique_id=1200779667 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(16.246052, 0, -4.0193152, 0, 16.735863, 0, 4.0193152, 0, 16.246052, -161.68513, -11.614317, -214.41167)
+collision_mask = 0
+
+[node name="Pared8" type="StaticBody3D" parent="Acantilado" unique_id=1667912373 instance=ExtResource("10_cqqar")]
+transform = Transform3D(-15.833614, 0, -13.574698, 0, 20.856073, 0, 13.574698, 0, -15.833614, -126.83887, -11.513122, -235.97023)
+collision_mask = 0
+
+[node name="RocaGrande7" type="StaticBody3D" parent="Acantilado" unique_id=1686087536 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(16.432514, 0, -8.236298, 0, 18.38108, 0, 8.236298, 0, 16.432514, -30.879044, -11.598285, -267.00687)
+collision_mask = 0
+
+[node name="RocaGrande8" type="StaticBody3D" parent="Acantilado" unique_id=1677375016 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-12.3937845, 0, -11.197578, 0, 16.703043, 0, 11.197578, 0, -12.3937845, -34.955574, -11.4404125, -268.08252)
+collision_mask = 0
+
+[node name="RocaGrande9" type="StaticBody3D" parent="Acantilado" unique_id=1945778195 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-3.1083367, 0, 17.289974, 0, 17.567156, 0, -17.289974, 0, -3.1083367, -34.774345, -11.430356, -267.42038)
+collision_mask = 0
+
+[node name="Pared9" type="StaticBody3D" parent="Acantilado" unique_id=1408496184 instance=ExtResource("10_cqqar")]
+transform = Transform3D(14.230985, 0, 15.285958, 0, 20.884956, 0, -15.285958, 0, 14.230985, -141.07031, -11.560264, -228.54407)
+collision_mask = 0
+
+[node name="Pared10" type="StaticBody3D" parent="Acantilado" unique_id=1907085325 instance=ExtResource("9_vjcee")]
+transform = Transform3D(8.784667, 0, -20.097801, 0, 21.93381, 0, 20.097801, 0, 8.784667, 72.17356, -11.148302, -257.93173)
+collision_mask = 0
+
+[node name="RocaGrande10" type="StaticBody3D" parent="Acantilado" unique_id=1215148113 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(9.1771555, 0, 12.900375, 0, 15.83161, 0, -12.900375, 0, 9.1771555, -183.69273, -11.301743, -193.99117)
+collision_mask = 0
+
+[node name="Pared11" type="StaticBody3D" parent="Acantilado" unique_id=1822692865 instance=ExtResource("9_vjcee")]
+transform = Transform3D(-8.210136, 0, -20.932528, 0, 22.48504, 0, 20.932528, 0, -8.210136, -28.404472, -11.73246, -268.4656)
+collision_mask = 0
+
+[node name="RocaGrande11" type="StaticBody3D" parent="Acantilado" unique_id=2020773195 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-0.82382053, 0, 21.051529, 0, 21.067642, 0, -21.051529, 0, -0.82382053, -38.735363, -11.397745, -265.70193)
+collision_mask = 0
+
+[node name="RocaGrande12" type="StaticBody3D" parent="Acantilado" unique_id=345590640 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(22.303, 0, -2.2845063, 0, 22.419697, 0, 2.2845063, 0, 22.303, -203.89095, -11.661098, -174.50282)
+collision_mask = 0
+
+[node name="Pared12" type="StaticBody3D" parent="Acantilado" unique_id=1264234094 instance=ExtResource("10_cqqar")]
+transform = Transform3D(-6.5512357, 0, 14.293606, 0, 15.723417, 0, -14.293606, 0, -6.5512357, -100.04609, -11.675755, -250.28145)
+collision_mask = 0
+
+[node name="Pared13" type="StaticBody3D" parent="Acantilado" unique_id=903485062 instance=ExtResource("10_cqqar")]
+transform = Transform3D(11.686026, 0, 9.624334, 0, 15.139056, 0, -9.624334, 0, 11.686026, 6.486964, -9.79909, -266.18814)
+collision_mask = 0
+
+[node name="RocaGrande13" type="StaticBody3D" parent="Acantilado" unique_id=1291421238 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-13.266178, 0, 7.348092, 0, 15.165288, 0, -7.348092, 0, -13.266178, 78.30919, -10.891831, -259.34247)
+collision_mask = 0
+
+[node name="Pared14" type="StaticBody3D" parent="Acantilado" unique_id=602350931 instance=ExtResource("9_vjcee")]
+transform = Transform3D(-15.195284, 0, 5.1534615, 0, 16.045399, 0, -5.1534615, 0, -15.195284, -6.9317694, -9.815926, -266.09415)
+collision_mask = 0
+
+[node name="Pared15" type="StaticBody3D" parent="Acantilado" unique_id=1594676673 instance=ExtResource("10_cqqar")]
+transform = Transform3D(-4.001972, 0, -20.39928, 0, 20.788132, 0, 20.39928, 0, -4.001972, 72.72757, -11.32542, -259.228)
+collision_mask = 0
+
+[node name="RocaGrande14" type="StaticBody3D" parent="Acantilado" unique_id=1018514040 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(13.119681, 0, 14.788377, 0, 19.769222, 0, -14.788377, 0, 13.119681, -190.45709, -11.563344, -193.32127)
+collision_mask = 0
+
+[node name="Pared16" type="StaticBody3D" parent="Acantilado" unique_id=541379616 instance=ExtResource("10_cqqar")]
+transform = Transform3D(10.595735, 0, 14.426775, 0, 17.899761, 0, -14.426775, 0, 10.595735, -17.689465, -11.687431, -269.2638)
+collision_mask = 0
+
+[node name="RocaGrande15" type="StaticBody3D" parent="Acantilado" unique_id=1817379742 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(3.5977478, 0, -18.268583, 0, 18.619476, 0, 18.268583, 0, 3.5977478, -50.315895, -11.748496, -263.7419)
+collision_mask = 0
+
+[node name="Pared17" type="StaticBody3D" parent="Acantilado" unique_id=37145442 instance=ExtResource("10_cqqar")]
+transform = Transform3D(-15.546238, 0, -9.074033, 0, 18.000654, 0, 9.074033, 0, -15.546238, -146.01457, -11.573756, -225.76407)
+collision_mask = 0
+
+[node name="RocaGrande16" type="StaticBody3D" parent="Acantilado" unique_id=1581363686 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(0.78892565, 0, 17.90569, 0, 17.923061, 0, -17.90569, 0, 0.78892565, -180.121, -11.500796, -197.25658)
+collision_mask = 0
+
+[node name="Pared18" type="StaticBody3D" parent="Acantilado" unique_id=1649572927 instance=ExtResource("10_cqqar")]
+transform = Transform3D(-15.985254, 0, 5.553931, 0, 16.922604, 0, -5.553931, 0, -15.985254, 36.501263, -11.236381, -265.78967)
+collision_mask = 0
+
+[node name="RocaGrande17" type="StaticBody3D" parent="Acantilado" unique_id=1070730303 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(15.808488, 0, 2.9859176, 0, 16.088007, 0, -2.9859176, 0, 15.808488, 52.09402, -11.531977, -261.58868)
+collision_mask = 0
+
+[node name="Pared19" type="StaticBody3D" parent="Acantilado" unique_id=1251610328 instance=ExtResource("10_cqqar")]
+transform = Transform3D(13.592233, 0, 12.513689, 0, 18.475422, 0, -12.513689, 0, 13.592233, -62.272427, -11.429496, -259.36954)
+collision_mask = 0
+
+[node name="RocaGrande18" type="StaticBody3D" parent="Acantilado" unique_id=1420445239 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(10.792, 0, -14.75152, 0, 18.277708, 0, 14.75152, 0, 10.792, -170.32208, -10.297988, -204.67654)
+collision_mask = 0
+
+[node name="Pared20" type="StaticBody3D" parent="Acantilado" unique_id=781137060 instance=ExtResource("9_vjcee")]
+transform = Transform3D(-13.12569, 0, 9.850231, 0, 16.410692, 0, -9.850231, 0, -13.12569, -24.293192, -11.710693, -269.31976)
+collision_mask = 0
+
+[node name="Pared21" type="StaticBody3D" parent="Acantilado" unique_id=1515877829 instance=ExtResource("9_vjcee")]
+transform = Transform3D(2.3896496, 0, -18.63116, 0, 18.783785, 0, 18.63116, 0, 2.3896496, 32.02266, -11.065224, -265.65338)
+collision_mask = 0
+
+[node name="Pared22" type="StaticBody3D" parent="Acantilado" unique_id=2053688359 instance=ExtResource("9_vjcee")]
+transform = Transform3D(18.312014, 0, 10.122696, 0, 20.923643, 0, -10.122696, 0, 18.312014, -155.1992, -11.533843, -220.93193)
+collision_mask = 0
+
+[node name="RocaGrande19" type="StaticBody3D" parent="Acantilado" unique_id=1106273318 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-1.2222018, 0, 14.807008, 0, 14.857364, 0, -14.807008, 0, -1.2222018, -141.64598, -9.539581, -226.37418)
+collision_mask = 0
+
+[node name="Pared23" type="StaticBody3D" parent="Acantilado" unique_id=576182686 instance=ExtResource("9_vjcee")]
+transform = Transform3D(16.77089, 0, -13.81785, 0, 21.730064, 0, 13.81785, 0, 16.77089, -142.2368, -11.612981, -226.79968)
+collision_mask = 0
+
+[node name="Pared24" type="StaticBody3D" parent="Acantilado" unique_id=514099225 instance=ExtResource("9_vjcee")]
+transform = Transform3D(11.775974, 0, 12.966183, 0, 17.515577, 0, -12.966183, 0, 11.775974, 29.681818, -11.742622, -268.4306)
+collision_mask = 0
+
+[node name="RocaGrande20" type="StaticBody3D" parent="Acantilado" unique_id=1118603744 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-20.044382, 0, -9.310313, 0, 22.101112, 0, 9.310313, 0, -20.044382, -108.55911, -11.71795, -246.5603)
+collision_mask = 0
+
+[node name="Pared25" type="StaticBody3D" parent="Acantilado" unique_id=106670833 instance=ExtResource("9_vjcee")]
+transform = Transform3D(-4.6389294, 0, -19.445189, 0, 19.990873, 0, 19.445189, 0, -4.6389294, -1.4930196, -11.465277, -268.9601)
+collision_mask = 0
+
+[node name="Pared26" type="StaticBody3D" parent="Acantilado" unique_id=411542623 instance=ExtResource("9_vjcee")]
+transform = Transform3D(-4.1590295, 0, -18.137636, 0, 18.608368, 0, 18.137636, 0, -4.1590295, -221.01999, -11.322532, -153.55241)
+collision_mask = 0
+
+[node name="Pared27" type="StaticBody3D" parent="Acantilado" unique_id=818849445 instance=ExtResource("9_vjcee")]
+transform = Transform3D(-20.828268, 0, -3.720823, 0, 21.158007, 0, 3.720823, 0, -20.828268, -208.51288, -11.724895, -171.12915)
+collision_mask = 0
+
+[node name="Pared28" type="StaticBody3D" parent="Acantilado" unique_id=724783831 instance=ExtResource("10_cqqar")]
+transform = Transform3D(17.3403, 0, -6.2169194, 0, 18.421078, 0, 6.2169194, 0, 17.3403, -28.144796, -11.720218, -269.53366)
+collision_mask = 0
+
+[node name="Pared29" type="StaticBody3D" parent="Acantilado" unique_id=1386801285 instance=ExtResource("9_vjcee")]
+transform = Transform3D(12.826072, 0, 9.158963, 0, 15.760543, 0, -9.158963, 0, 12.826072, -163.15797, -11.652388, -213.80498)
+collision_mask = 0
+
+[node name="RocaGrande21" type="StaticBody3D" parent="Acantilado" unique_id=1177066509 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(1.3993658, 0, 19.506104, 0, 19.556234, 0, -19.506104, 0, 1.3993658, 55.51372, -11.501318, -262.00635)
+collision_mask = 0
+
+[node name="Pared30" type="StaticBody3D" parent="Acantilado" unique_id=703419886 instance=ExtResource("9_vjcee")]
+transform = Transform3D(11.19816, 0, -16.11945, 0, 19.627415, 0, 16.11945, 0, 11.19816, 70.28463, -11.334985, -258.26978)
+collision_mask = 0
+
+[node name="Pared31" type="StaticBody3D" parent="Acantilado" unique_id=2005208389 instance=ExtResource("10_cqqar")]
+transform = Transform3D(7.806727, 0, 16.195063, 0, 17.97846, 0, -16.195063, 0, 7.806727, -56.888, -11.528806, -262.82394)
+collision_mask = 0
+
+[node name="RocaGrande22" type="StaticBody3D" parent="Acantilado" unique_id=95625589 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-2.7104874, 0, -15.872109, 0, 16.101881, 0, 15.872109, 0, -2.7104874, -208.66116, -11.733739, -167.42146)
+collision_mask = 0
+
+[node name="RocaGrande23" type="StaticBody3D" parent="Acantilado" unique_id=972118465 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-13.30496, 0, -12.354265, 0, 18.156261, 0, 12.354265, 0, -13.30496, -206.3796, -11.703792, -174.03941)
+collision_mask = 0
+
+[node name="Pared32" type="StaticBody3D" parent="Acantilado" unique_id=951010989 instance=ExtResource("10_cqqar")]
+transform = Transform3D(-7.2736254, 0, 18.848413, 0, 20.203176, 0, -18.848413, 0, -7.2736254, 43.629795, -11.676379, -264.05026)
+collision_mask = 0
+
+[node name="Pared33" type="StaticBody3D" parent="Acantilado" unique_id=732428417 instance=ExtResource("10_cqqar")]
+transform = Transform3D(-8.151967, 0, -17.412104, 0, 19.225918, 0, 17.412104, 0, -8.151967, -89.75871, -11.508252, -253.79254)
+collision_mask = 0
+
+[node name="RocaGrande24" type="StaticBody3D" parent="Acantilado" unique_id=1332045208 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-10.079031, 0, -18.959167, 0, 21.47177, 0, 18.959167, 0, -10.079031, 30.935558, -11.729965, -268.88852)
+collision_mask = 0
+
+[node name="Pared34" type="StaticBody3D" parent="Acantilado" unique_id=314574645 instance=ExtResource("10_cqqar")]
+transform = Transform3D(15.620007, 0, 4.5233154, 0, 16.261765, 0, -4.5233154, 0, 15.620007, -23.546934, -11.50766, -266.86963)
+collision_mask = 0
+
+[node name="Pared35" type="StaticBody3D" parent="Acantilado" unique_id=1007721908 instance=ExtResource("9_vjcee")]
+transform = Transform3D(18.600574, 0, 6.2884216, 0, 19.634806, 0, -6.2884216, 0, 18.600574, -205.82446, -11.719422, -171.04257)
+collision_mask = 0
+
+[node name="Pared36" type="StaticBody3D" parent="Acantilado" unique_id=1848293627 instance=ExtResource("9_vjcee")]
+transform = Transform3D(9.007428, 0, -17.93782, 0, 20.072348, 0, 17.93782, 0, 9.007428, 12.277093, -11.803317, -268.35788)
+collision_mask = 0
+
+[node name="RocaGrande25" type="StaticBody3D" parent="Acantilado" unique_id=471768031 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(14.784431, 0, -8.134771, 0, 16.874653, 0, 8.134771, 0, 14.784431, -0.5564058, -10.26619, -266.21982)
+collision_mask = 0
+
+[node name="Pared37" type="StaticBody3D" parent="Acantilado" unique_id=2125826854 instance=ExtResource("10_cqqar")]
+transform = Transform3D(-2.1512222, 0, 18.851124, 0, 18.973473, 0, -18.851124, 0, -2.1512222, -95.98495, -11.4274435, -251.3157)
+collision_mask = 0
+
+[node name="Pared38" type="StaticBody3D" parent="Acantilado" unique_id=258030569 instance=ExtResource("9_vjcee")]
+transform = Transform3D(-20.46928, 0, 4.94585, 0, 21.058321, 0, -4.94585, 0, -20.46928, -210.6396, -11.676147, -167.79575)
+collision_mask = 0
+
+[node name="RocaGrande26" type="StaticBody3D" parent="Acantilado" unique_id=687686959 instance=ExtResource("5_mvg7l")]
+transform = Transform3D(-14.270969, 0, 8.666493, 0, 16.696367, 0, -8.666493, 0, -14.270969, -167.3678, -10.964434, -207.50328)
+collision_mask = 0
+
+[node name="Pared39" type="StaticBody3D" parent="Acantilado" unique_id=483550497 instance=ExtResource("9_vjcee")]
+transform = Transform3D(0.1799513, 0, 18.03634, 0, 18.03724, 0, -18.03634, 0, 0.1799513, -106.86994, -11.791469, -247.2392)
+collision_mask = 0
+
+[node name="Pared40" type="StaticBody3D" parent="Acantilado" unique_id=1208556337 instance=ExtResource("9_vjcee")]
+transform = Transform3D(-0.33284304, 0, 19.189627, 0, 19.192513, 0, -19.189627, 0, -0.33284304, -69.198326, -11.804005, -261.92328)
+collision_mask = 0
+
+[node name="Pared41" type="StaticBody3D" parent="Acantilado" unique_id=1727501758 instance=ExtResource("10_cqqar")]
+transform = Transform3D(-6.378697, 0, -15.385169, 0, 16.655066, 0, 15.385169, 0, -6.378697, -14.728333, -10.078514, -265.05286)
+collision_mask = 0
+
+[node name="Pared42" type="StaticBody3D" parent="Acantilado" unique_id=2104970098 instance=ExtResource("9_vjcee")]
+transform = Transform3D(21.256567, 0, -0.97762537, 0, 21.279037, 0, 0.97762537, 0, 21.256567, -70.45893, -11.799334, -259.86322)
+collision_mask = 0
+
+[node name="Pared43" type="StaticBody3D" parent="Acantilado" unique_id=1858016671 instance=ExtResource("9_vjcee")]
+transform = Transform3D(-11.748894, 0, 14.646818, 0, 18.776735, 0, -14.646818, 0, -11.748894, -213.4651, -11.514078, -164.00327)
+collision_mask = 0
+
+[node name="Pared44" type="StaticBody3D" parent="Acantilado" unique_id=161009992 instance=ExtResource("10_cqqar")]
+transform = Transform3D(7.737305, 0, 13.678715, 0, 15.715379, 0, -13.678715, 0, 7.737305, -49.334743, -11.498672, -261.83478)
+collision_mask = 0
+
+[node name="Rio" type="Node3D" parent="." unique_id=694910574]
+
+[node name="RocaRedonda" type="StaticBody3D" parent="Rio" unique_id=274102245 instance=ExtResource("6_pjj71")]
+transform = Transform3D(1.2942927, 0, 1.1546483, 0, 1.7344759, 0, -1.1546483, 0, 1.2942927, -204.47148, -0.35602406, -54.09867)
+collision_mask = 0
+
+[node name="RocaMusgo4" type="StaticBody3D" parent="Rio" unique_id=631162327 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(1.5578681, 0, -0.27362242, 0, 1.581715, 0, 0.27362242, 0, 1.5578681, -158.72108, 3.8334973, -60.60941)
+collision_mask = 0
+
+[node name="RocaPlana" type="StaticBody3D" parent="Rio" unique_id=1395113362 instance=ExtResource("8_x60dj")]
+transform = Transform3D(-1.3482807, 0, -0.96202314, 0, 1.6563059, 0, 0.96202314, 0, -1.3482807, -111.90971, 5.5982075, -52.415127)
+collision_mask = 0
+
+[node name="RocaMusgo3" type="StaticBody3D" parent="Rio" unique_id=592730923 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-0.33269823, 0, -1.6328027, 0, 1.6663531, 0, 1.6328027, 0, -0.33269823, -166.32372, 3.693011, -45.203682)
+collision_mask = 0
+
+[node name="RocaMusgo5" type="StaticBody3D" parent="Rio" unique_id=1781844559 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(-0.94718266, 0, 0.23695563, 0, 0.97637236, 0, -0.23695563, 0, -0.94718266, -115.85377, 5.563339, -52.39933)
+collision_mask = 0
+
+[node name="RocaMusgo6" type="StaticBody3D" parent="Rio" unique_id=210234600 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(1.2694403, 0, 1.0259513, 0, 1.6321932, 0, -1.0259513, 0, 1.2694403, -100.26133, 6.101014, -43.558823)
+collision_mask = 0
+
+[node name="RocaMusgo2" type="StaticBody3D" parent="Rio" unique_id=1313851102 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(-0.5289021, 0, 0.97089314, 0, 1.1056088, 0, -0.97089314, 0, -0.5289021, -88.69876, 6.5998197, -37.174957)
+collision_mask = 0
+
+[node name="RocaRedonda2" type="StaticBody3D" parent="Rio" unique_id=1637946291 instance=ExtResource("6_pjj71")]
+transform = Transform3D(0.43082342, 0, -1.1436934, 0, 1.2221471, 0, 1.1436934, 0, 0.43082342, -125.160126, 4.4723167, -46.99725)
+collision_mask = 0
+
+[node name="RocaRedonda3" type="StaticBody3D" parent="Rio" unique_id=913505893 instance=ExtResource("6_pjj71")]
+transform = Transform3D(-0.18817782, 0, 0.58364123, 0, 0.6132275, 0, -0.58364123, 0, -0.18817782, -173.87915, 4.2398276, -56.951263)
+collision_mask = 0
+
+[node name="RocaMusgo7" type="StaticBody3D" parent="Rio" unique_id=1527444299 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(-0.62737256, 0, 1.0750253, 0, 1.2446991, 0, -1.0750253, 0, -0.62737256, -222.09126, -1.2093863, -47.73017)
+collision_mask = 0
+
+[node name="RocaMusgo8" type="StaticBody3D" parent="Rio" unique_id=1227879500 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(1.477879, 0, 0.31715584, 0, 1.5115272, 0, -0.31715584, 0, 1.477879, -112.17342, 4.9133286, -41.632805)
+collision_mask = 0
+
+[node name="RocaMusgo9" type="StaticBody3D" parent="Rio" unique_id=754270953 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(0.036421973, 0, 0.7063921, 0, 0.70733047, 0, -0.7063921, 0, 0.036421973, -117.117836, 5.968814, -39.558872)
+collision_mask = 0
+
+[node name="RocaPlana2" type="StaticBody3D" parent="Rio" unique_id=647564437 instance=ExtResource("8_x60dj")]
+transform = Transform3D(0.65781355, 0, 1.02198, 0, 1.2153854, 0, -1.02198, 0, 0.65781355, -88.19635, 6.169757, -35.315178)
+collision_mask = 0
+
+[node name="RocaRedonda4" type="StaticBody3D" parent="Rio" unique_id=1916057439 instance=ExtResource("6_pjj71")]
+transform = Transform3D(0.14797518, 0, -0.7314539, 0, 0.7462717, 0, 0.7314539, 0, 0.14797518, -93.06212, 6.544901, -38.554142)
+collision_mask = 0
+
+[node name="RocaMusgo10" type="StaticBody3D" parent="Rio" unique_id=381512432 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(1.3513429, 0, 0.17602116, 0, 1.3627586, 0, -0.17602116, 0, 1.3513429, -202.73116, 0.03867931, -53.31762)
+collision_mask = 0
+
+[node name="RocaMusgo11" type="StaticBody3D" parent="Rio" unique_id=2028163311 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(0.23337671, 0, -1.1107227, 0, 1.1349756, 0, 1.1107227, 0, 0.23337671, -101.891495, 5.986732, -43.76015)
+collision_mask = 0
+
+[node name="RocaRedonda5" type="StaticBody3D" parent="Rio" unique_id=1645458940 instance=ExtResource("6_pjj71")]
+transform = Transform3D(-0.9269951, 0, -0.49012986, 0, 1.0485929, 0, 0.49012986, 0, -0.9269951, -130.53328, 5.520004, -42.7031)
+collision_mask = 0
+
+[node name="RocaPlana3" type="StaticBody3D" parent="Rio" unique_id=638613618 instance=ExtResource("8_x60dj")]
+transform = Transform3D(-0.7072355, 0, -0.87742954, 0, 1.1269715, 0, 0.87742954, 0, -0.7072355, -97.034065, 5.5732484, -30.114422)
+collision_mask = 0
+
+[node name="RocaMusgo1" type="StaticBody3D" parent="Rio" unique_id=638271652 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(0.06815438, 0, -0.91769856, 0, 0.92022586, 0, 0.91769856, 0, 0.06815438, -147.8869, 4.947002, -60.374252)
+collision_mask = 0
+
+[node name="RocaMusgo12" type="StaticBody3D" parent="Rio" unique_id=1621806487 instance=ExtResource("3_q4oht")]
+transform = Transform3D(0.9411038, 0, -0.28110847, 0, 0.9821906, 0, 0.28110847, 0, 0.9411038, -137.69873, 5.3672633, -58.377354)
+collision_mask = 0
+
+[node name="RocaPlana4" type="StaticBody3D" parent="Rio" unique_id=108400038 instance=ExtResource("8_x60dj")]
+transform = Transform3D(0.9771361, 0, -1.0423628, 0, 1.428746, 0, 1.0423628, 0, 0.9771361, -144.04883, 3.6838348, -49.975704)
+collision_mask = 0
+
+[node name="RocaMusgo13" type="StaticBody3D" parent="Rio" unique_id=902616338 instance=ExtResource("3_q4oht")]
+transform = Transform3D(0.68830866, 0, -0.31170398, 0, 0.7555979, 0, 0.31170398, 0, 0.68830866, -130.67464, 4.4912643, -48.692158)
+collision_mask = 0
+
+[node name="RocaMusgo14" type="StaticBody3D" parent="Rio" unique_id=1359842426 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-1.0963048, 0, -0.9035277, 0, 1.42065, 0, 0.9035277, 0, -1.0963048, -93.557785, 5.7916846, -24.832077)
+collision_mask = 0
+
+[node name="RocaMusgo15" type="StaticBody3D" parent="Rio" unique_id=1140477944 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-0.78890616, 0, -0.622832, 0, 1.0051332, 0, 0.622832, 0, -0.78890616, -179.75046, 2.527171, -45.967415)
+collision_mask = 0
+
+[node name="RocaMusgo16" type="StaticBody3D" parent="Rio" unique_id=2015125513 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(0.4619915, 0, 1.3533202, 0, 1.4300041, 0, -1.3533202, 0, 0.4619915, -216.47781, -1.4319189, -53.976746)
+collision_mask = 0
+
+[node name="RocaMusgo17" type="StaticBody3D" parent="Rio" unique_id=1088810219 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(-0.8735484, 0, -0.51154053, 0, 1.0123045, 0, 0.51154053, 0, -0.8735484, -139.23961, 5.525914, -44.10918)
+collision_mask = 0
+
+[node name="RocaMusgo18" type="StaticBody3D" parent="Rio" unique_id=1604846647 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(-0.09150494, 0, -1.3629638, 0, 1.366032, 0, 1.3629638, 0, -0.09150494, -172.7362, 4.0942073, -42.827354)
+collision_mask = 0
+
+[node name="RocaRedonda6" type="StaticBody3D" parent="Rio" unique_id=1727248082 instance=ExtResource("6_pjj71")]
+transform = Transform3D(-0.63790584, 0, -0.15751117, 0, 0.6570644, 0, 0.15751117, 0, -0.63790584, -117.285706, 6.100686, -39.312008)
+collision_mask = 0
+
+[node name="RocaMusgo19" type="StaticBody3D" parent="Rio" unique_id=868073737 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(-0.5241858, 0, 1.1843724, 0, 1.2951868, 0, -1.1843724, 0, -0.5241858, -116.02666, 4.7530966, -48.998566)
+collision_mask = 0
+
+[node name="RocaMusgo20" type="StaticBody3D" parent="Rio" unique_id=1183249925 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(-0.28274247, 0, -1.5700915, 0, 1.5953466, 0, 1.5700915, 0, -0.28274247, -213.16374, -0.55237883, -42.794357)
+collision_mask = 0
+
+[node name="RocaMusgo21" type="StaticBody3D" parent="Rio" unique_id=2055123233 instance=ExtResource("3_q4oht")]
+transform = Transform3D(0.92985463, 0, -1.0118145, 0, 1.37419, 0, 1.0118145, 0, 0.92985463, -124.215645, 4.999124, -42.404076)
+collision_mask = 0
+
+[node name="RocaMusgo22" type="StaticBody3D" parent="Rio" unique_id=131312300 instance=ExtResource("3_q4oht")]
+transform = Transform3D(0.337369, 0, 0.59058523, 0, 0.6801535, 0, -0.59058523, 0, 0.337369, -116.780396, 6.6260705, -54.293148)
+collision_mask = 0
+
+[node name="RocaMusgo23" type="StaticBody3D" parent="Rio" unique_id=942841057 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(-1.6273377, 0, 0.38904944, 0, 1.6731968, 0, -0.38904944, 0, -1.6273377, -115.60241, 5.2965636, -52.843075)
+collision_mask = 0
+
+[node name="RocaRedonda7" type="StaticBody3D" parent="Rio" unique_id=712973504 instance=ExtResource("6_pjj71")]
+transform = Transform3D(0.40746054, 0, 0.56400144, 0, 0.69578856, 0, -0.56400144, 0, 0.40746054, -95.1042, 6.70441, -22.557945)
+collision_mask = 0
+
+[node name="RocaMusgo24" type="StaticBody3D" parent="Rio" unique_id=99997953 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(1.2810265, 0, -0.9087725, 0, 1.5706357, 0, 0.9087725, 0, 1.2810265, -178.36131, 2.4114835, -51.54554)
+collision_mask = 0
+
+[node name="RocaMusgo25" type="StaticBody3D" parent="Rio" unique_id=647373241 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-0.31186193, 0, 1.315087, 0, 1.3515589, 0, -1.315087, 0, -0.31186193, -98.51567, 6.5267944, -25.33696)
+collision_mask = 0
+
+[node name="RocaRedonda8" type="StaticBody3D" parent="Rio" unique_id=1096860827 instance=ExtResource("6_pjj71")]
+transform = Transform3D(-1.7640646, 0, 0.10010936, 0, 1.7669028, 0, -0.10010936, 0, -1.7640646, -162.17674, 4.2221036, -45.715816)
+collision_mask = 0
+
+[node name="RocaRedonda9" type="StaticBody3D" parent="Rio" unique_id=1911511585 instance=ExtResource("6_pjj71")]
+transform = Transform3D(0.6341819, 0, 1.2472261, 0, 1.3991996, 0, -1.2472261, 0, 0.6341819, -158.38396, 3.1593263, -52.282825)
+collision_mask = 0
+
+[node name="RocaMusgo26" type="StaticBody3D" parent="Rio" unique_id=1318676497 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-1.0046225, 0, -0.34417027, 0, 1.0619414, 0, 0.34417027, 0, -1.0046225, -179.67651, 3.9245746, -40.584587)
+collision_mask = 0
+
+[node name="RocaMusgo27" type="StaticBody3D" parent="Rio" unique_id=1145507160 instance=ExtResource("3_q4oht")]
+transform = Transform3D(-0.73197633, 0, 0.8931931, 0, 1.1548088, 0, -0.8931931, 0, -0.73197633, -180.54749, 3.0387053, -53.790596)
+collision_mask = 0
+
+[node name="RocaMusgo28" type="StaticBody3D" parent="Rio" unique_id=897241723 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(0.9942558, 0, 0.63786656, 0, 1.1812782, 0, -0.63786656, 0, 0.9942558, -215.55331, -1.2007715, -48.50098)
+collision_mask = 0
+
+[node name="RocaMusgo29" type="StaticBody3D" parent="Rio" unique_id=1991826916 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(-0.6684458, 0, -0.15942398, 0, 0.68719417, 0, 0.15942398, 0, -0.6684458, -214.34291, -0.37157634, -59.314003)
+collision_mask = 0
+
+[node name="RocaMusgo30" type="StaticBody3D" parent="Rio" unique_id=1945179231 instance=ExtResource("4_0ps8r")]
+transform = Transform3D(-0.4225323, 0, -0.52311385, 0, 0.6724445, 0, 0.52311385, 0, -0.4225323, -98.29467, 6.805695, -25.66196)
+collision_mask = 0
+
+[node name="RocaMusgo31" type="StaticBody3D" parent="Rio" unique_id=1909380601 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(-1.2593839, 0, 0.22262578, 0, 1.2789097, 0, -0.22262578, 0, -1.2593839, -109.58794, 6.6437, -32.441856)
+collision_mask = 0
+
+[node name="RocaRedonda10" type="StaticBody3D" parent="Rio" unique_id=91738723 instance=ExtResource("6_pjj71")]
+transform = Transform3D(-0.8669814, 0, 1.3152295, 0, 1.5752732, 0, -1.3152295, 0, -0.8669814, -104.07201, 6.186671, -30.159012)
+collision_mask = 0
+
+[node name="RocaMusgo32" type="StaticBody3D" parent="Rio" unique_id=2132917456 instance=ExtResource("1_ilmsy")]
+transform = Transform3D(-0.60500824, 0, 1.1101942, 0, 1.2643442, 0, -1.1101942, 0, -0.60500824, -97.24025, 6.7357407, -42.80434)
+collision_mask = 0
+
+[node name="Lago" type="Node3D" parent="." unique_id=343374348]
+
+[node name="RocaPlana" type="StaticBody3D" parent="Lago" unique_id=1823492385 instance=ExtResource("8_x60dj")]
+transform = Transform3D(-0.5498914, 0, 0.3771647, 0, 0.66680866, 0, -0.3771647, 0, -0.5498914, -76.828545, 6.561958, -35.973244)
+collision_mask = 0
+
+[node name="RocaMusgo1" type="StaticBody3D" parent="Lago" unique_id=537245662 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(0.82202286, 0, -0.029779548, 0, 0.8225621, 0, 0.029779548, 0, 0.82202286, -85.48591, 6.584177, -10.674183)
+collision_mask = 0
+
+[node name="RocaPlana2" type="StaticBody3D" parent="Lago" unique_id=2108888849 instance=ExtResource("8_x60dj")]
+transform = Transform3D(0.027243467, 0, 1.1132691, 0, 1.1136024, 0, -1.1132691, 0, 0.027243467, -69.796036, 6.2002387, -29.973984)
+collision_mask = 0
+
+[node name="RocaMusgo2" type="StaticBody3D" parent="Lago" unique_id=302658384 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(-0.6563915, 0, -1.0601137, 0, 1.2468724, 0, 1.0601137, 0, -0.6563915, -71.23148, 5.8326693, -29.10611)
+collision_mask = 0
+
+[node name="RocaMusgo3" type="StaticBody3D" parent="Lago" unique_id=1197854327 instance=ExtResource("3_q4oht")]
+transform = Transform3D(0.36947995, 0, 1.0091329, 0, 1.0746462, 0, -1.0091329, 0, 0.36947995, -88.20293, 6.243781, -13.120335)
+collision_mask = 0
+
+[node name="RocaPlana3" type="StaticBody3D" parent="Lago" unique_id=33754768 instance=ExtResource("8_x60dj")]
+transform = Transform3D(-0.8932751, 0, 0.3230872, 0, 0.94990826, 0, -0.3230872, 0, -0.8932751, -70.971436, 6.291234, -30.305807)
+collision_mask = 0
+
+[node name="RocaPlana4" type="StaticBody3D" parent="Lago" unique_id=520872995 instance=ExtResource("8_x60dj")]
+transform = Transform3D(-0.6432013, 0, -1.0907094, 0, 1.2662365, 0, 1.0907094, 0, -0.6432013, -67.41243, 6.0616784, -23.694605)
+collision_mask = 0
+
+[node name="RocaRedonda" type="StaticBody3D" parent="Lago" unique_id=369920916 instance=ExtResource("6_pjj71")]
+transform = Transform3D(0.5470197, 0, 0.5180548, 0, 0.75339985, 0, -0.5180548, 0, 0.5470197, -71.640686, 6.221439, -18.16095)
+collision_mask = 0
+
+[node name="RocaRedonda2" type="StaticBody3D" parent="Lago" unique_id=2084793116 instance=ExtResource("6_pjj71")]
+transform = Transform3D(0.91440403, 0, -0.05567741, 0, 0.9160976, 0, 0.05567741, 0, 0.91440403, -66.83124, 6.4483056, -27.849249)
+collision_mask = 0
+
+[node name="RocaPlana5" type="StaticBody3D" parent="Lago" unique_id=654746981 instance=ExtResource("8_x60dj")]
+transform = Transform3D(0.40878925, 0, -0.87715054, 0, 0.96773016, 0, 0.87715054, 0, 0.40878925, -81.69281, 6.2230425, -34.287407)
+collision_mask = 0
+
+[node name="RocaRedonda3" type="StaticBody3D" parent="Lago" unique_id=1184502495 instance=ExtResource("6_pjj71")]
+transform = Transform3D(-0.57903105, 0, 0.79620725, 0, 0.9844912, 0, -0.79620725, 0, -0.57903105, -75.98749, 6.2022543, -34.11983)
+collision_mask = 0
+
+[node name="RocaMusgo4" type="StaticBody3D" parent="Lago" unique_id=287845516 instance=ExtResource("7_vhmfv")]
+transform = Transform3D(0.48383152, 0, -0.6189858, 0, 0.78564394, 0, 0.6189858, 0, 0.48383152, -89.08448, 5.749025, -28.525116)
+collision_mask = 0
+
+[node name="RocaMusgo5" type="StaticBody3D" parent="Lago" unique_id=464651744 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(-0.42662096, 0, 0.6320937, 0, 0.7625929, 0, -0.6320937, 0, -0.42662096, -90.67794, 5.800364, -25.418911)
+collision_mask = 0
+
+[node name="RocaMusgo6" type="StaticBody3D" parent="Lago" unique_id=531779930 instance=ExtResource("2_oi4i8")]
+transform = Transform3D(0.69878066, 0, 0.6562648, 0, 0.9586333, 0, -0.6562648, 0, 0.69878066, -82.89936, 6.1718388, -33.104416)
+collision_mask = 0
+
+[node name="Nenufar" type="MeshInstance3D" parent="Lago" unique_id=2069422116]
+transform = Transform3D(1.1883789, 0, 0, 0, 1, 0, 0, 0, 0.8034912, -76.435905, 6.585, -14.289451)
+visibility_range_end = 60.0
+mesh = SubResource("CylinderMesh_6ftvp")
+
+[node name="Nenufar2" type="MeshInstance3D" parent="Lago" unique_id=30878852]
+transform = Transform3D(0.9382518, 0, 0, 0, 1, 0, 0, 0, 1.0394242, -86.7136, 6.585, -31.060406)
+visibility_range_end = 60.0
+mesh = SubResource("CylinderMesh_6ftvp")
+
+[node name="Nenufar3" type="MeshInstance3D" parent="Lago" unique_id=1726837151]
+transform = Transform3D(1.3620737, 0, 0, 0, 1, 0, 0, 0, 1.2199087, -80.16924, 6.585, -29.51405)
+visibility_range_end = 60.0
+mesh = SubResource("CylinderMesh_6ftvp")
+
+[node name="Nenufar4" type="MeshInstance3D" parent="Lago" unique_id=894589465]
+transform = Transform3D(1.1936361, 0, 0, 0, 1, 0, 0, 0, 1.3907702, -83.843956, 6.585, -14.774029)
+visibility_range_end = 60.0
+mesh = SubResource("CylinderMesh_6ftvp")
+
+[node name="Nenufar5" type="MeshInstance3D" parent="Lago" unique_id=948638062]
+transform = Transform3D(1.3123143, 0, 0, 0, 1, 0, 0, 0, 1.0553945, -83.64383, 6.585, -20.502665)
+visibility_range_end = 60.0
+mesh = SubResource("CylinderMesh_6ftvp")
+
+[node name="Nenufar6" type="MeshInstance3D" parent="Lago" unique_id=2011820858]
+transform = Transform3D(0.87548697, 0, 0, 0, 1, 0, 0, 0, 1.1155623, -73.62364, 6.585, -26.706377)
+visibility_range_end = 60.0
+mesh = SubResource("CylinderMesh_6ftvp")
+
+[node name="Nenufar7" type="MeshInstance3D" parent="Lago" unique_id=710802439]
+transform = Transform3D(1.0329884, 0, 0, 0, 1, 0, 0, 0, 1.4449728, -86.95293, 6.585, -22.551846)
+visibility_range_end = 60.0
+mesh = SubResource("CylinderMesh_6ftvp")
+
+[node name="Nenufar8" type="MeshInstance3D" parent="Lago" unique_id=33355519]
+transform = Transform3D(1.289082, 0, 0, 0, 1, 0, 0, 0, 0.87587035, -78.70437, 6.585, -19.7923)
+visibility_range_end = 60.0
+mesh = SubResource("CylinderMesh_6ftvp")
+
+[node name="Nenufar9" type="MeshInstance3D" parent="Lago" unique_id=457496667]
+transform = Transform3D(1.0118892, 0, 0, 0, 1, 0, 0, 0, 1.3010857, -84.11349, 6.585, -15.264343)
+visibility_range_end = 60.0
+mesh = SubResource("CylinderMesh_6ftvp")
+
+[node name="Nenufar10" type="MeshInstance3D" parent="Lago" unique_id=746672739]
+transform = Transform3D(1.429122, 0, 0, 0, 1, 0, 0, 0, 0.84031695, -82.01885, 6.585, -19.826456)
+visibility_range_end = 60.0
+mesh = SubResource("CylinderMesh_6ftvp")
+
+[node name="Nenufar11" type="MeshInstance3D" parent="Lago" unique_id=880616165]
+transform = Transform3D(1.0503949, 0, 0, 0, 1, 0, 0, 0, 1.050456, -72.57697, 6.585, -22.828493)
+visibility_range_end = 60.0
+mesh = SubResource("CylinderMesh_6ftvp")
+
+[node name="Nenufar12" type="MeshInstance3D" parent="Lago" unique_id=653385510]
+transform = Transform3D(1.39641, 0, 0, 0, 1, 0, 0, 0, 1.0425227, -74.398254, 6.585, -17.572063)
+visibility_range_end = 60.0
+mesh = SubResource("CylinderMesh_6ftvp")
+
+[node name="Nenufar13" type="MeshInstance3D" parent="Lago" unique_id=427311620]
+transform = Transform3D(0.8916682, 0, 0, 0, 1, 0, 0, 0, 1.4372244, -81.42957, 6.585, -19.109192)
+visibility_range_end = 60.0
+mesh = SubResource("CylinderMesh_6ftvp")
+
+[node name="Nenufar14" type="MeshInstance3D" parent="Lago" unique_id=1591164348]
+transform = Transform3D(0.8263426, 0, 0, 0, 1, 0, 0, 0, 0.815789, -81.0075, 6.585, -17.8711)
+visibility_range_end = 60.0
+mesh = SubResource("CylinderMesh_6ftvp")

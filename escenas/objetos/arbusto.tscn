@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/recogible.gd" id="1_tjblc"]
+[ext_resource type="ArrayMesh" path="res://modelos/objetos/arbusto.res" id="2_w684h"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a433q"]
+size = Vector3(0.9, 1, 0.9)
+
+[node name="Arbusto" type="Area3D" unique_id=1065151147]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_tjblc")
+tipo = "fibra"
+cantidad = 2
+se_queda = true
+alimento = 8.0
+texto = "Arrancar fibra y bayas"
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=1859642381]
+mesh = ExtResource("2_w684h")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=1728526485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_a433q")

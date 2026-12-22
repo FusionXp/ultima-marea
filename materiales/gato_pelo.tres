@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://materiales/gato_pelo.gdshader" id="1_avuer"]
+
+[resource]
+render_priority = -10
+shader = ExtResource("1_avuer")
+shader_parameter/naranja = null
+shader_parameter/oscuro = null
+shader_parameter/crema = null
+shader_parameter/rosa = null
+shader_parameter/hebras = null

@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/old_military_crate_color.jpg" id="1_16cn7"]
+[ext_resource type="Texture2D" path="res://texturas/isla/old_military_crate_normal.jpg" id="2_gidbi"]
+[ext_resource type="Texture2D" path="res://texturas/isla/old_military_crate_orm.jpg" id="3_wbqe6"]
+
+[resource]
+resource_name = "old_military_crate"
+albedo_texture = ExtResource("1_16cn7")
+orm_texture = ExtResource("3_wbqe6")
+normal_enabled = true
+normal_texture = ExtResource("2_gidbi")

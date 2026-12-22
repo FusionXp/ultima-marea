@@ -1,0 +1,544 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://escenas/isla/piezas/raices.tscn" id="1_u6umu"]
+[ext_resource type="PackedScene" path="res://escenas/arboles/pachira.tscn" id="2_ec4nr"]
+[ext_resource type="Script" path="res://scripts/arbol.gd" id="3_8cw80"]
+
+[node name="Manglar" type="Node3D" unique_id=199414707]
+
+[node name="RaicesManglar" type="StaticBody3D" parent="." unique_id=973619652 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.6555965, 0, 1.282936, 0, 2.0944986, 0, -1.282936, 0, 1.6555965, -222.33731, -0.46652964, -28.11436)
+collision_mask = 0
+
+[node name="Pachira" type="StaticBody3D" parent="." unique_id=482729889 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(1.4279124, 0, 0.450924, 0, 1.4974198, 0, -0.450924, 0, 1.4279124, -222.09589, -0.13805376, -28.552216)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar2" type="StaticBody3D" parent="." unique_id=2144576134 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.5537635, 0, 0.8091443, 0, 1.7518264, 0, -0.8091443, 0, 1.5537635, -216.31699, 0.9859343, -26.786505)
+collision_mask = 0
+
+[node name="Pachira2" type="StaticBody3D" parent="." unique_id=689661646 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(-0.92863613, 0, 0.63120496, 0, 1.1228467, 0, -0.63120496, 0, -0.92863613, -216.08994, 1.3206059, -26.341032)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar3" type="StaticBody3D" parent="." unique_id=1133208643 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.06984847, 0, -1.7611703, 0, 1.7625548, 0, 1.7611703, 0, 0.06984847, -209.63947, 0.30402905, -61.950783)
+collision_mask = 0
+
+[node name="Pachira3" type="StaticBody3D" parent="." unique_id=373773532 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(1.36606, 0, -0.21356027, 0, 1.3826525, 0, 0.21356027, 0, 1.36606, -209.97888, 0.47198218, -61.58363)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar4" type="StaticBody3D" parent="." unique_id=1859300430 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-1.2181664, 0, 1.2886701, 0, 1.773302, 0, -1.2886701, 0, -1.2181664, -219.26973, -0.7662647, -66.65466)
+collision_mask = 0
+
+[node name="Pachira4" type="StaticBody3D" parent="." unique_id=1179472527 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(0.46212524, 0, -1.2398119, 0, 1.3231376, 0, 1.2398119, 0, 0.46212524, -219.21489, -0.609319, -67.15165)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar5" type="StaticBody3D" parent="." unique_id=717086545 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.570562, 0, 0.998895, 0, 1.1503618, 0, -0.998895, 0, 0.570562, -214.17549, 1.1107671, -29.957542)
+collision_mask = 0
+
+[node name="RaicesManglar6" type="StaticBody3D" parent="." unique_id=2117701904 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.89644414, 0, -0.7945749, 0, 1.1978987, 0, 0.7945749, 0, 0.89644414, -213.54218, 0.76124024, -78.40114)
+collision_mask = 0
+
+[node name="Pachira5" type="StaticBody3D" parent="." unique_id=571577067 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(1.1058164, 0, -0.12662981, 0, 1.1130431, 0, 0.12662981, 0, 1.1058164, -213.38571, 0.9045502, -77.92625)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar7" type="StaticBody3D" parent="." unique_id=1981985240 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.3651623, 0, 1.1250372, 0, 1.7690045, 0, -1.1250372, 0, 1.3651623, -213.29572, 0.7766526, -79.83543)
+collision_mask = 0
+
+[node name="Pachira6" type="StaticBody3D" parent="." unique_id=483848978 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(0.8944023, 0, 0.21090166, 0, 0.9189315, 0, -0.21090166, 0, 0.8944023, -212.8307, 1.1532103, -80.01919)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="RaicesManglar8" type="StaticBody3D" parent="." unique_id=878830164 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-0.5641461, 0, 0.8896955, 0, 1.0534794, 0, -0.8896955, 0, -0.5641461, -217.48003, -0.57918453, -73.76623)
+collision_mask = 0
+
+[node name="RaicesManglar9" type="StaticBody3D" parent="." unique_id=296335544 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-0.7880758, 0, 0.8326269, 0, 1.1464428, 0, -0.8326269, 0, -0.7880758, -195.6862, 1.1098207, -45.282707)
+collision_mask = 0
+
+[node name="RaicesManglar10" type="StaticBody3D" parent="." unique_id=1749120244 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.2156605, 0, -1.0262274, 0, 1.048643, 0, 1.0262274, 0, 0.2156605, -210.3024, 0.7478658, -71.55391)
+collision_mask = 0
+
+[node name="RaicesManglar11" type="StaticBody3D" parent="." unique_id=561077048 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-0.8949519, 0, 1.0580829, 0, 1.3858132, 0, -1.0580829, 0, -0.8949519, -217.48799, -0.52574855, -65.67423)
+collision_mask = 0
+
+[node name="RaicesManglar12" type="StaticBody3D" parent="." unique_id=1985349077 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.33835846, 0, -1.1811659, 0, 1.2286738, 0, 1.1811659, 0, 0.33835846, -214.40186, -0.26387247, -64.93584)
+collision_mask = 0
+
+[node name="Pachira7" type="StaticBody3D" parent="." unique_id=657760926 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(-0.07161855, 0, -0.9232021, 0, 0.9259759, 0, 0.9232021, 0, -0.07161855, -213.91393, -0.09186043, -65.045)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="RaicesManglar13" type="StaticBody3D" parent="." unique_id=1284372478 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.2348296, 0, 1.0290087, 0, 1.0554638, 0, -1.0290087, 0, 0.2348296, -223.81638, -0.38509026, -44.553104)
+collision_mask = 0
+
+[node name="Pachira8" type="StaticBody3D" parent="." unique_id=210166697 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(0.6183749, 0, 0.90797234, 0, 1.0985451, 0, -0.90797234, 0, 0.6183749, -224.27203, -0.32979357, -44.758965)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar14" type="StaticBody3D" parent="." unique_id=861289179 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.2294338, 0, 1.5649103, 0, 1.9900883, 0, -1.5649103, 0, 1.2294338, -222.76157, -0.98643064, -32.412746)
+collision_mask = 0
+
+[node name="Pachira9" type="StaticBody3D" parent="." unique_id=1928114841 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(1.4341748, 0, -0.25563857, 0, 1.4567802, 0, 0.25563857, 0, 1.4341748, -222.72789, -0.6705017, -31.913881)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar15" type="StaticBody3D" parent="." unique_id=461186747 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-1.1631489, 0, -1.0709541, 0, 1.5810939, 0, 1.0709541, 0, -1.1631489, -220.1471, -0.54351187, -38.011093)
+collision_mask = 0
+
+[node name="RaicesManglar16" type="StaticBody3D" parent="." unique_id=1362961962 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.023052132, 0, 1.5946625, 0, 1.5948292, 0, -1.5946625, 0, 0.023052132, -224.58406, -1.0857699, -50.551903)
+collision_mask = 0
+
+[node name="Pachira10" type="StaticBody3D" parent="." unique_id=16429701 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(0.15323894, 0, -0.7817609, 0, 0.7966381, 0, 0.7817609, 0, 0.15323894, -225.01257, -0.95104384, -50.80955)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="RaicesManglar17" type="StaticBody3D" parent="." unique_id=1157281720 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.6872717, 0, -0.8508556, 0, 1.0937539, 0, 0.8508556, 0, 0.6872717, -211.64172, -0.69157076, -55.27946)
+collision_mask = 0
+
+[node name="RaicesManglar18" type="StaticBody3D" parent="." unique_id=125163516 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-0.9324851, 0, -0.61972916, 0, 1.1196395, 0, 0.61972916, 0, -0.9324851, -217.99477, 0.14068359, -31.761349)
+collision_mask = 0
+
+[node name="RaicesManglar19" type="StaticBody3D" parent="." unique_id=152156622 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.51613945, 0, -0.8596133, 0, 1.002664, 0, 0.8596133, 0, 0.51613945, -207.87126, 0.87547123, -67.36862)
+collision_mask = 0
+
+[node name="Pachira11" type="StaticBody3D" parent="." unique_id=2132398624 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(-1.4078783, 0, 0.49826184, 0, 1.4934478, 0, -0.49826184, 0, -1.4078783, -207.76344, 0.91932243, -66.88039)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar20" type="StaticBody3D" parent="." unique_id=2032238084 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.285885, 0, -0.49956116, 0, 1.3795149, 0, 0.49956116, 0, 1.285885, -217.01147, -1.0293571, -55.166958)
+collision_mask = 0
+
+[node name="RaicesManglar21" type="StaticBody3D" parent="." unique_id=1758379557 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.6412836, 0, 0.9489829, 0, 1.8958851, 0, -0.9489829, 0, 1.6412836, -198.49603, 0.61260664, -46.050232)
+collision_mask = 0
+
+[node name="Pachira12" type="StaticBody3D" parent="." unique_id=1582869410 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(-0.67804706, 0, 0.88169336, 0, 1.1122639, 0, -0.88169336, 0, -0.67804706, -198.99185, 0.79084224, -46.114746)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar22" type="StaticBody3D" parent="." unique_id=400879612 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-1.1910485, 0, 0.4911828, 0, 1.2883544, 0, -0.4911828, 0, -1.1910485, -217.4827, -0.23155488, -76.92544)
+collision_mask = 0
+
+[node name="RaicesManglar23" type="StaticBody3D" parent="." unique_id=208659283 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-0.6158174, 0, 1.3869547, 0, 1.5175225, 0, -1.3869547, 0, -0.6158174, -201.08034, 0.22602446, -50.334167)
+collision_mask = 0
+
+[node name="Pachira13" type="StaticBody3D" parent="." unique_id=1609505757 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(0.3766113, 0, 1.1252888, 0, 1.1866386, 0, -1.1252888, 0, 0.3766113, -201.10753, 0.42911476, -50.833427)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar24" type="StaticBody3D" parent="." unique_id=970051882 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.2895169, 0, -1.5376295, 0, 2.006778, 0, 1.5376295, 0, 1.2895169, -224.22543, -1.4131987, -66.22826)
+collision_mask = 0
+
+[node name="Pachira14" type="StaticBody3D" parent="." unique_id=1260727922 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(-0.51663196, 0, 1.4256597, 0, 1.5163819, 0, -1.4256597, 0, -0.51663196, -224.15149, -1.043673, -65.73376)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar25" type="StaticBody3D" parent="." unique_id=1986426576 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.4082949, 0, 1.4540375, 0, 2.024233, 0, -1.4540375, 0, 1.4082949, -224.0153, -0.4900928, -23.979904)
+collision_mask = 0
+
+[node name="RaicesManglar26" type="StaticBody3D" parent="." unique_id=110670466 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.96517706, 0, -0.7623952, 0, 1.2299647, 0, 0.7623952, 0, 0.96517706, -223.92072, -1.0411862, -33.53019)
+collision_mask = 0
+
+[node name="Pachira15" type="StaticBody3D" parent="." unique_id=361410384 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(1.0897431, 0, 0.06556923, 0, 1.091714, 0, -0.06556923, 0, 1.0897431, -223.96782, -0.93760157, -34.027966)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar27" type="StaticBody3D" parent="." unique_id=1033876574 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.1017756, 0, 0.040240824, 0, 1.1025102, 0, -0.040240824, 0, 1.1017756, -217.58275, 0.033728395, -39.609333)
+collision_mask = 0
+
+[node name="Pachira16" type="StaticBody3D" parent="." unique_id=2008354633 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(-0.8541054, 0, -0.39728245, 0, 0.9419816, 0, 0.39728245, 0, -0.8541054, -217.9322, 0.11815249, -39.96693)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="RaicesManglar28" type="StaticBody3D" parent="." unique_id=1517226324 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.2801221, 0, -1.2757634, 0, 1.3061548, 0, 1.2757634, 0, 0.2801221, -220.55849, -0.9886565, -68.8311)
+collision_mask = 0
+
+[node name="RaicesManglar29" type="StaticBody3D" parent="." unique_id=2017099184 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.66381556, 0, 1.5113425, 0, 1.650699, 0, -1.5113425, 0, 0.66381556, -227.36584, -1.1869849, -24.392376)
+collision_mask = 0
+
+[node name="Pachira17" type="StaticBody3D" parent="." unique_id=851473996 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(0.28818336, 0, -1.1572716, 0, 1.1926136, 0, 1.1572716, 0, 0.28818336, -227.00029, -0.88458997, -24.733501)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar30" type="StaticBody3D" parent="." unique_id=603862355 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-1.0192225, 0, 1.1874534, 0, 1.5648834, 0, -1.1874534, 0, -1.0192225, -211.3295, -0.5725981, -56.710484)
+collision_mask = 0
+
+[node name="RaicesManglar31" type="StaticBody3D" parent="." unique_id=1050647483 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-0.56979847, 0, -2.0738034, 0, 2.1506584, 0, 2.0738034, 0, -0.56979847, -207.7044, 0.66645926, -39.64989)
+collision_mask = 0
+
+[node name="Pachira18" type="StaticBody3D" parent="." unique_id=318327866 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(0.80604297, 0, 1.1730618, 0, 1.4232987, 0, -1.1730618, 0, 0.80604297, -207.49725, 1.3544189, -39.19482)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar32" type="StaticBody3D" parent="." unique_id=1846423999 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-0.43444458, 0, -0.9636416, 0, 1.0570464, 0, 0.9636416, 0, -0.43444458, -203.53601, 0.03928427, -49.71221)
+collision_mask = 0
+
+[node name="RaicesManglar33" type="StaticBody3D" parent="." unique_id=537583194 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.113088, 0, 0.2430123, 0, 1.1393068, 0, -0.2430123, 0, 1.113088, -208.80109, -0.45993596, -49.84947)
+collision_mask = 0
+
+[node name="RaicesManglar34" type="StaticBody3D" parent="." unique_id=886280012 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.5492115, 0, -0.5999223, 0, 1.6613137, 0, 0.5999223, 0, 1.5492115, -220.38133, -0.3784875, -41.015854)
+collision_mask = 0
+
+[node name="Pachira19" type="StaticBody3D" parent="." unique_id=868541617 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(-0.024055926, 0, 0.9202261, 0, 0.9205405, 0, -0.9202261, 0, -0.024055926, -219.99377, -0.12586673, -40.69995)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="RaicesManglar35" type="StaticBody3D" parent="." unique_id=1089430396 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-1.0415199, 0, -0.23245811, 0, 1.067146, 0, 0.23245811, 0, -1.0415199, -201.55232, 0.392981, -46.346184)
+collision_mask = 0
+
+[node name="RaicesManglar36" type="StaticBody3D" parent="." unique_id=1503812454 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-0.8375956, 0, 1.1465472, 0, 1.4199073, 0, -1.1465472, 0, -0.8375956, -205.39226, 1.1087422, -63.624813)
+collision_mask = 0
+
+[node name="RaicesManglar37" type="StaticBody3D" parent="." unique_id=1663378653 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.1599512, 0, 1.4467242, 0, 1.8543187, 0, -1.4467242, 0, 1.1599512, -210.81342, 1.0796126, -35.62063)
+collision_mask = 0
+
+[node name="RaicesManglar38" type="StaticBody3D" parent="." unique_id=1626263490 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.5434827, 0, 0.44315305, 0, 1.6058403, 0, -0.44315305, 0, 1.5434827, -217.90485, -0.73936003, -59.89728)
+collision_mask = 0
+
+[node name="Pachira20" type="StaticBody3D" parent="." unique_id=1857984233 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(-0.83849764, 0, 1.0444007, 0, 1.3393472, 0, -1.0444007, 0, -0.83849764, -217.48567, -0.5377038, -59.62471)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar39" type="StaticBody3D" parent="." unique_id=1532017063 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.2425643, 0, 1.5759993, 0, 2.006923, 0, -1.5759993, 0, 1.2425643, -205.60434, -0.34373382, -50.540672)
+collision_mask = 0
+
+[node name="RaicesManglar40" type="StaticBody3D" parent="." unique_id=1453077494 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.39338198, 0, -1.8564724, 0, 1.897693, 0, 1.8564724, 0, 0.39338198, -220.97014, -1.1146468, -76.36847)
+collision_mask = 0
+
+[node name="RaicesManglar41" type="StaticBody3D" parent="." unique_id=1092802600 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-1.6799833, 0, 0.27778247, 0, 1.7027938, 0, -0.27778247, 0, -1.6799833, -221.64809, -0.8558356, -34.23054)
+collision_mask = 0
+
+[node name="Pachira21" type="StaticBody3D" parent="." unique_id=1561860639 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(0.79012954, 0, 0.13056305, 0, 0.80084413, 0, -0.13056305, 0, 0.79012954, -221.59254, -0.5645648, -33.733635)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="RaicesManglar42" type="StaticBody3D" parent="." unique_id=538260077 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-0.73868877, 0, 1.9767039, 0, 2.1102178, 0, -1.9767039, 0, -0.73868877, -197.13426, 0.6435922, -48.01198)
+collision_mask = 0
+
+[node name="RaicesManglar43" type="StaticBody3D" parent="." unique_id=1004608442 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.36062875, 0, -0.95043606, 0, 1.0165539, 0, 0.95043606, 0, 0.36062875, -197.17532, 0.9689346, -45.00602)
+collision_mask = 0
+
+[node name="RaicesManglar44" type="StaticBody3D" parent="." unique_id=640949561 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.3550597, 0, -0.6176562, 0, 1.4891897, 0, 0.6176562, 0, 1.3550597, -217.63649, 0.75049716, -27.366156)
+collision_mask = 0
+
+[node name="RaicesManglar45" type="StaticBody3D" parent="." unique_id=1345622331 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-0.7771874, 0, 1.4112393, 0, 1.6110917, 0, -1.4112393, 0, -0.7771874, -226.38641, -1.0434885, -48.95315)
+collision_mask = 0
+
+[node name="RaicesManglar46" type="StaticBody3D" parent="." unique_id=1212149909 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-1.1912738, 0, 0.8122467, 0, 1.4418315, 0, -0.8122467, 0, -1.1912738, -215.34604, 0.44177535, -79.23915)
+collision_mask = 0
+
+[node name="RaicesManglar47" type="StaticBody3D" parent="." unique_id=20537098 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-0.34060484, 0, -1.2202227, 0, 1.2668682, 0, 1.2202227, 0, -0.34060484, -221.83554, -0.80072546, -65.973366)
+collision_mask = 0
+
+[node name="Pachira22" type="StaticBody3D" parent="." unique_id=111726007 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(-0.040618647, 0, 1.2738479, 0, 1.2744954, 0, -1.2738479, 0, -0.040618647, -222.32384, -0.73848546, -66.08091)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar48" type="StaticBody3D" parent="." unique_id=1604814205 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-1.1603416, 0, 0.9723197, 0, 1.5138687, 0, -0.9723197, 0, -1.1603416, -215.7896, -0.99099356, -56.460014)
+collision_mask = 0
+
+[node name="RaicesManglar49" type="StaticBody3D" parent="." unique_id=1439663070 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.0230032, 0, -1.2143095, 0, 1.5877918, 0, 1.2143095, 0, 1.0230032, -214.92868, -0.8741857, -47.926624)
+collision_mask = 0
+
+[node name="RaicesManglar50" type="StaticBody3D" parent="." unique_id=1510221218 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-1.2322598, 0, 0.10253596, 0, 1.2365184, 0, -0.10253596, 0, -1.2322598, -207.77295, -0.14803378, -43.899136)
+collision_mask = 0
+
+[node name="Pachira23" type="StaticBody3D" parent="." unique_id=600193537 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(0.6256007, 0, -0.98599416, 0, 1.167716, 0, 0.98599416, 0, 0.6256007, -207.49837, 0.027049458, -43.48128)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar51" type="StaticBody3D" parent="." unique_id=1205254227 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-1.4569734, 0, 0.7570981, 0, 1.6419407, 0, -0.7570981, 0, -1.4569734, -197.31425, 0.72762007, -49.552887)
+collision_mask = 0
+
+[node name="RaicesManglar52" type="StaticBody3D" parent="." unique_id=1927776621 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-0.5662539, 0, -1.9487493, 0, 2.0293515, 0, 1.9487493, 0, -0.5662539, -199.50453, 0.580402, -43.72684)
+collision_mask = 0
+
+[node name="RaicesManglar53" type="StaticBody3D" parent="." unique_id=311036828 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.0325851, 0, -0.8473389, 0, 1.3357452, 0, 0.8473389, 0, 1.0325851, -206.09813, -0.11112656, -45.948383)
+collision_mask = 0
+
+[node name="RaicesManglar54" type="StaticBody3D" parent="." unique_id=439374796 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.9727783, 0, 0.8454226, 0, 1.2888123, 0, -0.8454226, 0, 0.9727783, -212.0655, -0.6509202, -47.382114)
+collision_mask = 0
+
+[node name="Pachira24" type="StaticBody3D" parent="." unique_id=963443319 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(0.6221595, 0, -1.1579392, 0, 1.3144983, 0, 1.1579392, 0, 0.6221595, -211.92503, -0.5135751, -46.902252)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar55" type="StaticBody3D" parent="." unique_id=1256961005 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-1.0567052, 0, 0.1991928, 0, 1.0753156, 0, -0.1991928, 0, -1.0567052, -210.5862, 0.11942859, -58.58374)
+collision_mask = 0
+
+[node name="RaicesManglar56" type="StaticBody3D" parent="." unique_id=671723197 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.33098647, 0, -1.0378473, 0, 1.089348, 0, 1.0378473, 0, 0.33098647, -217.96892, -0.0051874304, -33.380135)
+collision_mask = 0
+
+[node name="RaicesManglar57" type="StaticBody3D" parent="." unique_id=909316793 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.1067005, 0, 0.31550974, 0, 1.1507964, 0, -0.31550974, 0, 1.1067005, -219.57031, -0.6857085, -76.54524)
+collision_mask = 0
+
+[node name="Pachira25" type="StaticBody3D" parent="." unique_id=912726302 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(-0.8152581, 0, -0.89894646, 0, 1.2135693, 0, 0.89894646, 0, -0.8152581, -219.32002, -0.5636589, -76.112404)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar58" type="StaticBody3D" parent="." unique_id=1964604347 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.27726126, 0, -1.0369067, 0, 1.0733356, 0, 1.0369067, 0, 0.27726126, -204.64453, 0.09899644, -45.42461)
+collision_mask = 0
+
+[node name="Pachira26" type="StaticBody3D" parent="." unique_id=1036316120 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(-1.1740217, 0, 0.32721767, 0, 1.2187692, 0, -0.32721767, 0, -1.1740217, -204.22623, 0.24414589, -45.150715)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar59" type="StaticBody3D" parent="." unique_id=2107694307 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-1.4658444, 0, 1.00909, 0, 1.7795961, 0, -1.00909, 0, -1.4658444, -203.106, 0.1701533, -53.458042)
+collision_mask = 0
+
+[node name="RaicesManglar60" type="StaticBody3D" parent="." unique_id=1794283306 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-1.2218127, 0, 1.3991936, 0, 1.8575708, 0, -1.3991936, 0, -1.2218127, -211.40665, 0.93729883, -37.02365)
+collision_mask = 0
+
+[node name="Pachira27" type="StaticBody3D" parent="." unique_id=1136927027 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(0.86194885, 0, -0.10002541, 0, 0.86773324, 0, 0.10002541, 0, 0.86194885, -211.87231, 1.1430914, -37.20574)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="RaicesManglar61" type="StaticBody3D" parent="." unique_id=661340807 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.5829532, 0, 1.4283208, 0, 2.1320977, 0, -1.4283208, 0, 1.5829532, -226.43488, -1.2343634, -41.814323)
+collision_mask = 0
+
+[node name="RaicesManglar62" type="StaticBody3D" parent="." unique_id=346144950 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.5330756, 0, 0.273723, 0, 1.5573198, 0, -0.273723, 0, 1.5330756, -214.38916, 0.41111836, -39.45317)
+collision_mask = 0
+
+[node name="Pachira28" type="StaticBody3D" parent="." unique_id=1375403635 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(1.2351408, 0, -0.13278374, 0, 1.2422577, 0, 0.13278374, 0, 1.2351408, -214.85033, 0.53571975, -39.25996)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar63" type="StaticBody3D" parent="." unique_id=738015021 instance=ExtResource("1_u6umu")]
+transform = Transform3D(0.19056848, 0, 2.157601, 0, 2.1660008, 0, -2.157601, 0, 0.19056848, -225.79788, -0.97810376, -43.308758)
+collision_mask = 0
+
+[node name="Pachira29" type="StaticBody3D" parent="." unique_id=1188033636 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(-0.54914683, 0, 0.76187724, 0, 0.9391588, 0, -0.76187724, 0, -0.54914683, -226.2051, -0.7134579, -43.01863)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 1
+nombre = "árbol"
+
+[node name="RaicesManglar64" type="StaticBody3D" parent="." unique_id=655541403 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-1.4987029, 0, -0.39414465, 0, 1.5496645, 0, 0.39414465, 0, -1.4987029, -201.19823, 0.7437771, -40.030838)
+collision_mask = 0
+
+[node name="Pachira30" type="StaticBody3D" parent="." unique_id=1005122923 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(-0.18801932, 0, 1.0728736, 0, 1.089224, 0, -1.0728736, 0, -0.18801932, -201.69774, 0.96599644, -40.00861)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+golpes_para_caer = 2
+madera = 2
+nombre = "árbol"
+
+[node name="RaicesManglar65" type="StaticBody3D" parent="." unique_id=1078551515 instance=ExtResource("1_u6umu")]
+transform = Transform3D(1.0661205, 0, -1.4147962, 0, 1.7715138, 0, 1.4147962, 0, 1.0661205, -221.4376, -1.1071306, -52.393734)
+collision_mask = 0
+
+[node name="RaicesManglar66" type="StaticBody3D" parent="." unique_id=240126209 instance=ExtResource("1_u6umu")]
+transform = Transform3D(-1.2686906, 0, 1.0697014, 0, 1.6594689, 0, -1.0697014, 0, -1.2686906, -215.7828, -0.8244009, -58.332687)
+collision_mask = 0
+
+[node name="Pachira31" type="StaticBody3D" parent="." unique_id=1507085787 instance=ExtResource("2_ec4nr")]
+transform = Transform3D(-0.9549374, 0, -1.1102256, 0, 1.4644133, 0, 1.1102256, 0, -0.9549374, -215.49843, -0.6648957, -57.921436)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_8cw80")
+madera = 2
+nombre = "árbol"

@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/rusty_painted_metal_color.jpg" id="1_egkcu"]
+[ext_resource type="Texture2D" path="res://texturas/isla/rusty_painted_metal_normal.jpg" id="2_txhfx"]
+[ext_resource type="Texture2D" path="res://texturas/isla/rusty_painted_metal_orm.jpg" id="3_rrw7v"]
+
+[resource]
+resource_name = "rusty_painted_metal"
+albedo_texture = ExtResource("1_egkcu")
+orm_texture = ExtResource("3_rrw7v")
+normal_enabled = true
+normal_texture = ExtResource("2_txhfx")

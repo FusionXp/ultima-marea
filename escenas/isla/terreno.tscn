@@ -1,0 +1,395 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/terreno.gd" id="1_g52ey"]
+[ext_resource type="Shape3D" path="res://modelos/isla/terreno_choque.res" id="2_7imba"]
+[ext_resource type="Image" path="res://modelos/isla/agua_dulce.res" id="3_i1iwm"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_0_3.res" id="4_sf0wy"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_0_4.res" id="5_qfo8p"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_0_5.res" id="6_3xpg6"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_0_6.res" id="7_ba2ci"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_1_2.res" id="8_daa08"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_1_3.res" id="9_elhv8"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_1_4.res" id="10_mr5ac"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_1_5.res" id="11_m6oug"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_1_6.res" id="12_g4ggv"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_1_7.res" id="13_ft1dj"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_2_1.res" id="14_mkomy"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_2_2.res" id="15_a8j5i"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_2_3.res" id="16_i2u0c"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_2_4.res" id="17_3lax8"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_2_5.res" id="18_vfrkf"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_2_6.res" id="19_8qo4y"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_2_7.res" id="20_qwgun"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_2_8.res" id="21_mqe27"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_3_0.res" id="22_7ir2r"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_3_1.res" id="23_0kmov"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_3_2.res" id="24_p41ue"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_3_3.res" id="25_oaoej"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_3_4.res" id="26_gbxlk"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_3_5.res" id="27_aesrj"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_3_6.res" id="28_yo26c"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_3_7.res" id="29_b71el"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_3_8.res" id="30_faij5"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_3_9.res" id="31_1loty"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_4_0.res" id="32_27ab7"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_4_1.res" id="33_jg7oh"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_4_2.res" id="34_o6yro"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_4_3.res" id="35_escc6"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_4_4.res" id="36_ped5u"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_4_5.res" id="37_w3i31"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_4_6.res" id="38_pnm45"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_4_7.res" id="39_qbcv3"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_4_8.res" id="40_0p5pv"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_4_9.res" id="41_bmhje"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_5_0.res" id="42_7huq8"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_5_1.res" id="43_p17qr"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_5_2.res" id="44_rsey5"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_5_3.res" id="45_iq61w"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_5_4.res" id="46_rq0uy"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_5_5.res" id="47_b3tio"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_5_6.res" id="48_0mhk3"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_5_7.res" id="49_4njip"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_5_8.res" id="50_v6tob"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_5_9.res" id="51_gxor3"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_6_0.res" id="52_wbwum"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_6_1.res" id="53_f5i8u"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_6_2.res" id="54_du7il"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_6_3.res" id="55_byxc1"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_6_4.res" id="56_p36gj"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_6_5.res" id="57_pjrou"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_6_6.res" id="58_40qlr"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_6_7.res" id="59_5oe0v"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_6_8.res" id="60_abpv3"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_6_9.res" id="61_0qx5n"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_7_1.res" id="62_62ejr"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_7_2.res" id="63_rb47s"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_7_3.res" id="64_7xq6s"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_7_4.res" id="65_51vfk"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_7_5.res" id="66_758nj"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_7_6.res" id="67_k77b3"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_7_7.res" id="68_akatn"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_7_8.res" id="69_vbojn"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_8_2.res" id="70_sgdu2"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_8_3.res" id="71_3j3h3"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_8_4.res" id="72_0lrra"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_8_5.res" id="73_3mue5"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_8_6.res" id="74_vvo27"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_8_7.res" id="75_y2wg6"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_9_3.res" id="76_14o8a"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_9_4.res" id="77_mcr4b"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_9_5.res" id="78_7qoak"]
+[ext_resource type="ArrayMesh" path="res://modelos/isla/terreno/t_9_6.res" id="79_url3g"]
+
+[node name="Terreno" type="StaticBody3D" unique_id=1561987597]
+collision_mask = 0
+script = ExtResource("1_g52ey")
+forma = ExtResource("2_7imba")
+agua_dulce = ExtResource("3_i1iwm")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=266037755]
+shape = ExtResource("2_7imba")
+
+[node name="Trozos" type="Node3D" parent="." unique_id=581081535]
+
+[node name="Trozo_0_3" type="MeshInstance3D" parent="Trozos" unique_id=2099013064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -340, 0, -136)
+mesh = ExtResource("4_sf0wy")
+
+[node name="Trozo_0_4" type="MeshInstance3D" parent="Trozos" unique_id=1827207567]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -340, 0, -68)
+mesh = ExtResource("5_qfo8p")
+
+[node name="Trozo_0_5" type="MeshInstance3D" parent="Trozos" unique_id=252959271]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -340, 0, 0)
+mesh = ExtResource("6_3xpg6")
+
+[node name="Trozo_0_6" type="MeshInstance3D" parent="Trozos" unique_id=1401532748]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -340, 0, 68)
+mesh = ExtResource("7_ba2ci")
+
+[node name="Trozo_1_2" type="MeshInstance3D" parent="Trozos" unique_id=697112549]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -272, 0, -204)
+mesh = ExtResource("8_daa08")
+
+[node name="Trozo_1_3" type="MeshInstance3D" parent="Trozos" unique_id=728947407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -272, 0, -136)
+mesh = ExtResource("9_elhv8")
+
+[node name="Trozo_1_4" type="MeshInstance3D" parent="Trozos" unique_id=275172283]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -272, 0, -68)
+mesh = ExtResource("10_mr5ac")
+
+[node name="Trozo_1_5" type="MeshInstance3D" parent="Trozos" unique_id=1511185495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -272, 0, 0)
+mesh = ExtResource("11_m6oug")
+
+[node name="Trozo_1_6" type="MeshInstance3D" parent="Trozos" unique_id=378997554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -272, 0, 68)
+mesh = ExtResource("12_g4ggv")
+
+[node name="Trozo_1_7" type="MeshInstance3D" parent="Trozos" unique_id=1753663745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -272, 0, 136)
+mesh = ExtResource("13_ft1dj")
+
+[node name="Trozo_2_1" type="MeshInstance3D" parent="Trozos" unique_id=198237680]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -204, 0, -272)
+mesh = ExtResource("14_mkomy")
+
+[node name="Trozo_2_2" type="MeshInstance3D" parent="Trozos" unique_id=1332952300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -204, 0, -204)
+mesh = ExtResource("15_a8j5i")
+
+[node name="Trozo_2_3" type="MeshInstance3D" parent="Trozos" unique_id=1180689435]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -204, 0, -136)
+mesh = ExtResource("16_i2u0c")
+
+[node name="Trozo_2_4" type="MeshInstance3D" parent="Trozos" unique_id=854956010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -204, 0, -68)
+mesh = ExtResource("17_3lax8")
+
+[node name="Trozo_2_5" type="MeshInstance3D" parent="Trozos" unique_id=1406482766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -204, 0, 0)
+mesh = ExtResource("18_vfrkf")
+
+[node name="Trozo_2_6" type="MeshInstance3D" parent="Trozos" unique_id=163172717]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -204, 0, 68)
+mesh = ExtResource("19_8qo4y")
+
+[node name="Trozo_2_7" type="MeshInstance3D" parent="Trozos" unique_id=1236803317]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -204, 0, 136)
+mesh = ExtResource("20_qwgun")
+
+[node name="Trozo_2_8" type="MeshInstance3D" parent="Trozos" unique_id=663230432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -204, 0, 204)
+mesh = ExtResource("21_mqe27")
+
+[node name="Trozo_3_0" type="MeshInstance3D" parent="Trozos" unique_id=1422875094]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -340)
+mesh = ExtResource("22_7ir2r")
+
+[node name="Trozo_3_1" type="MeshInstance3D" parent="Trozos" unique_id=1479295693]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -272)
+mesh = ExtResource("23_0kmov")
+
+[node name="Trozo_3_2" type="MeshInstance3D" parent="Trozos" unique_id=1873418082]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -204)
+mesh = ExtResource("24_p41ue")
+
+[node name="Trozo_3_3" type="MeshInstance3D" parent="Trozos" unique_id=700487192]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -136)
+mesh = ExtResource("25_oaoej")
+
+[node name="Trozo_3_4" type="MeshInstance3D" parent="Trozos" unique_id=368183041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -68)
+mesh = ExtResource("26_gbxlk")
+
+[node name="Trozo_3_5" type="MeshInstance3D" parent="Trozos" unique_id=1642586936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, 0)
+mesh = ExtResource("27_aesrj")
+
+[node name="Trozo_3_6" type="MeshInstance3D" parent="Trozos" unique_id=49556557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, 68)
+mesh = ExtResource("28_yo26c")
+
+[node name="Trozo_3_7" type="MeshInstance3D" parent="Trozos" unique_id=1343727517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, 136)
+mesh = ExtResource("29_b71el")
+
+[node name="Trozo_3_8" type="MeshInstance3D" parent="Trozos" unique_id=1266904302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, 204)
+mesh = ExtResource("30_faij5")
+
+[node name="Trozo_3_9" type="MeshInstance3D" parent="Trozos" unique_id=1526489498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, 272)
+mesh = ExtResource("31_1loty")
+
+[node name="Trozo_4_0" type="MeshInstance3D" parent="Trozos" unique_id=1567685673]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -68, 0, -340)
+mesh = ExtResource("32_27ab7")
+
+[node name="Trozo_4_1" type="MeshInstance3D" parent="Trozos" unique_id=245049715]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -68, 0, -272)
+mesh = ExtResource("33_jg7oh")
+
+[node name="Trozo_4_2" type="MeshInstance3D" parent="Trozos" unique_id=1754384388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -68, 0, -204)
+mesh = ExtResource("34_o6yro")
+
+[node name="Trozo_4_3" type="MeshInstance3D" parent="Trozos" unique_id=1732492786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -68, 0, -136)
+mesh = ExtResource("35_escc6")
+
+[node name="Trozo_4_4" type="MeshInstance3D" parent="Trozos" unique_id=180264205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -68, 0, -68)
+mesh = ExtResource("36_ped5u")
+
+[node name="Trozo_4_5" type="MeshInstance3D" parent="Trozos" unique_id=451323850]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -68, 0, 0)
+mesh = ExtResource("37_w3i31")
+
+[node name="Trozo_4_6" type="MeshInstance3D" parent="Trozos" unique_id=1595746254]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -68, 0, 68)
+mesh = ExtResource("38_pnm45")
+
+[node name="Trozo_4_7" type="MeshInstance3D" parent="Trozos" unique_id=968778202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -68, 0, 136)
+mesh = ExtResource("39_qbcv3")
+
+[node name="Trozo_4_8" type="MeshInstance3D" parent="Trozos" unique_id=1447970364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -68, 0, 204)
+mesh = ExtResource("40_0p5pv")
+
+[node name="Trozo_4_9" type="MeshInstance3D" parent="Trozos" unique_id=1849020577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -68, 0, 272)
+mesh = ExtResource("41_bmhje")
+
+[node name="Trozo_5_0" type="MeshInstance3D" parent="Trozos" unique_id=366176701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -340)
+mesh = ExtResource("42_7huq8")
+
+[node name="Trozo_5_1" type="MeshInstance3D" parent="Trozos" unique_id=1153528545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -272)
+mesh = ExtResource("43_p17qr")
+
+[node name="Trozo_5_2" type="MeshInstance3D" parent="Trozos" unique_id=671733279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -204)
+mesh = ExtResource("44_rsey5")
+
+[node name="Trozo_5_3" type="MeshInstance3D" parent="Trozos" unique_id=1185871283]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -136)
+mesh = ExtResource("45_iq61w")
+
+[node name="Trozo_5_4" type="MeshInstance3D" parent="Trozos" unique_id=1444080718]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -68)
+mesh = ExtResource("46_rq0uy")
+
+[node name="Trozo_5_5" type="MeshInstance3D" parent="Trozos" unique_id=842799323]
+mesh = ExtResource("47_b3tio")
+
+[node name="Trozo_5_6" type="MeshInstance3D" parent="Trozos" unique_id=1229294908]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 68)
+mesh = ExtResource("48_0mhk3")
+
+[node name="Trozo_5_7" type="MeshInstance3D" parent="Trozos" unique_id=1002133662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 136)
+mesh = ExtResource("49_4njip")
+
+[node name="Trozo_5_8" type="MeshInstance3D" parent="Trozos" unique_id=1630303273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 204)
+mesh = ExtResource("50_v6tob")
+
+[node name="Trozo_5_9" type="MeshInstance3D" parent="Trozos" unique_id=928227858]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 272)
+mesh = ExtResource("51_gxor3")
+
+[node name="Trozo_6_0" type="MeshInstance3D" parent="Trozos" unique_id=1892213505]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68, 0, -340)
+mesh = ExtResource("52_wbwum")
+
+[node name="Trozo_6_1" type="MeshInstance3D" parent="Trozos" unique_id=2005577487]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68, 0, -272)
+mesh = ExtResource("53_f5i8u")
+
+[node name="Trozo_6_2" type="MeshInstance3D" parent="Trozos" unique_id=2033690955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68, 0, -204)
+mesh = ExtResource("54_du7il")
+
+[node name="Trozo_6_3" type="MeshInstance3D" parent="Trozos" unique_id=306464188]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68, 0, -136)
+mesh = ExtResource("55_byxc1")
+
+[node name="Trozo_6_4" type="MeshInstance3D" parent="Trozos" unique_id=214944107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68, 0, -68)
+mesh = ExtResource("56_p36gj")
+
+[node name="Trozo_6_5" type="MeshInstance3D" parent="Trozos" unique_id=777472122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68, 0, 0)
+mesh = ExtResource("57_pjrou")
+
+[node name="Trozo_6_6" type="MeshInstance3D" parent="Trozos" unique_id=2075670292]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68, 0, 68)
+mesh = ExtResource("58_40qlr")
+
+[node name="Trozo_6_7" type="MeshInstance3D" parent="Trozos" unique_id=1431730627]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68, 0, 136)
+mesh = ExtResource("59_5oe0v")
+
+[node name="Trozo_6_8" type="MeshInstance3D" parent="Trozos" unique_id=499566135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68, 0, 204)
+mesh = ExtResource("60_abpv3")
+
+[node name="Trozo_6_9" type="MeshInstance3D" parent="Trozos" unique_id=375827756]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68, 0, 272)
+mesh = ExtResource("61_0qx5n")
+
+[node name="Trozo_7_1" type="MeshInstance3D" parent="Trozos" unique_id=1587018534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136, 0, -272)
+mesh = ExtResource("62_62ejr")
+
+[node name="Trozo_7_2" type="MeshInstance3D" parent="Trozos" unique_id=1545968243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136, 0, -204)
+mesh = ExtResource("63_rb47s")
+
+[node name="Trozo_7_3" type="MeshInstance3D" parent="Trozos" unique_id=1798916073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136, 0, -136)
+mesh = ExtResource("64_7xq6s")
+
+[node name="Trozo_7_4" type="MeshInstance3D" parent="Trozos" unique_id=413175252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136, 0, -68)
+mesh = ExtResource("65_51vfk")
+
+[node name="Trozo_7_5" type="MeshInstance3D" parent="Trozos" unique_id=1575665655]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136, 0, 0)
+mesh = ExtResource("66_758nj")
+
+[node name="Trozo_7_6" type="MeshInstance3D" parent="Trozos" unique_id=708514416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136, 0, 68)
+mesh = ExtResource("67_k77b3")
+
+[node name="Trozo_7_7" type="MeshInstance3D" parent="Trozos" unique_id=1890868153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136, 0, 136)
+mesh = ExtResource("68_akatn")
+
+[node name="Trozo_7_8" type="MeshInstance3D" parent="Trozos" unique_id=492514004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136, 0, 204)
+mesh = ExtResource("69_vbojn")
+
+[node name="Trozo_8_2" type="MeshInstance3D" parent="Trozos" unique_id=355528162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 204, 0, -204)
+mesh = ExtResource("70_sgdu2")
+
+[node name="Trozo_8_3" type="MeshInstance3D" parent="Trozos" unique_id=152853448]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 204, 0, -136)
+mesh = ExtResource("71_3j3h3")
+
+[node name="Trozo_8_4" type="MeshInstance3D" parent="Trozos" unique_id=1957418126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 204, 0, -68)
+mesh = ExtResource("72_0lrra")
+
+[node name="Trozo_8_5" type="MeshInstance3D" parent="Trozos" unique_id=2050865489]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 204, 0, 0)
+mesh = ExtResource("73_3mue5")
+
+[node name="Trozo_8_6" type="MeshInstance3D" parent="Trozos" unique_id=1268222775]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 204, 0, 68)
+mesh = ExtResource("74_vvo27")
+
+[node name="Trozo_8_7" type="MeshInstance3D" parent="Trozos" unique_id=1659205279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 204, 0, 136)
+mesh = ExtResource("75_y2wg6")
+
+[node name="Trozo_9_3" type="MeshInstance3D" parent="Trozos" unique_id=2116800642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 272, 0, -136)
+mesh = ExtResource("76_14o8a")
+
+[node name="Trozo_9_4" type="MeshInstance3D" parent="Trozos" unique_id=1852342226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 272, 0, -68)
+mesh = ExtResource("77_mcr4b")
+
+[node name="Trozo_9_5" type="MeshInstance3D" parent="Trozos" unique_id=1797723457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 272, 0, 0)
+mesh = ExtResource("78_7qoak")
+
+[node name="Trozo_9_6" type="MeshInstance3D" parent="Trozos" unique_id=934661432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 272, 0, 68)
+mesh = ExtResource("79_url3g")

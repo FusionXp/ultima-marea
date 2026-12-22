@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/rama_color.jpg" id="1_m6ufr"]
+[ext_resource type="Texture2D" path="res://texturas/rama_normal.jpg" id="2_tjag8"]
+[ext_resource type="Texture2D" path="res://texturas/rama_orm.jpg" id="3_n8dxp"]
+
+[resource]
+resource_name = "rama"
+albedo_texture = ExtResource("1_m6ufr")
+orm_texture = ExtResource("3_n8dxp")
+normal_enabled = true
+normal_texture = ExtResource("2_tjag8")

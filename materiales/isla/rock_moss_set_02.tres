@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/rock_moss_set_02_color.jpg" id="1_xhcur"]
+[ext_resource type="Texture2D" path="res://texturas/isla/rock_moss_set_02_normal.jpg" id="2_kmg8d"]
+[ext_resource type="Texture2D" path="res://texturas/isla/rock_moss_set_02_orm.jpg" id="3_5tgjk"]
+
+[resource]
+resource_name = "rock_moss_set_02"
+albedo_texture = ExtResource("1_xhcur")
+orm_texture = ExtResource("3_5tgjk")
+normal_enabled = true
+normal_texture = ExtResource("2_kmg8d")

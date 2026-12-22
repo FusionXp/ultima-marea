@@ -1,0 +1,35 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://escenas/ventana.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/ventana_confirmar.gd" id="2"]
+
+[node name="Confirmar" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Papel" parent="." index="1"]
+offset_left = -390.0
+offset_top = -190.0
+offset_right = 390.0
+offset_bottom = 190.0
+
+[node name="Titulo" parent="Papel/Margen/Columna" index="0"]
+text = "¿Seguro?"
+
+[node name="Texto" type="Label" parent="Papel/Margen/Columna"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_type_variation = &"Tinta"
+autowrap_mode = 3
+
+[node name="Botones" type="HBoxContainer" parent="Papel/Margen/Columna"]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 2
+
+[node name="No" type="Button" parent="Papel/Margen/Columna/Botones"]
+layout_mode = 2
+text = "Volver"
+
+[node name="Si" type="Button" parent="Papel/Margen/Columna/Botones"]
+layout_mode = 2
+text = "Sí"

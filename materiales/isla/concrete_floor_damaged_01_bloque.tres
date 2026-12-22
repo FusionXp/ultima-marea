@@ -1,0 +1,14 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/concrete_floor_damaged_01_color.jpg" id="1_ngcwr"]
+[ext_resource type="Texture2D" path="res://texturas/isla/concrete_floor_damaged_01_normal.jpg" id="2_w0ck2"]
+[ext_resource type="Texture2D" path="res://texturas/isla/concrete_floor_damaged_01_orm.jpg" id="3_f28dy"]
+
+[resource]
+albedo_color = Color(0.8, 0.8, 0.8, 1)
+albedo_texture = ExtResource("1_ngcwr")
+orm_texture = ExtResource("3_f28dy")
+normal_enabled = true
+normal_texture = ExtResource("2_w0ck2")
+uv1_scale = Vector3(0.4, 0.4, 0.4)
+uv1_triplanar = true

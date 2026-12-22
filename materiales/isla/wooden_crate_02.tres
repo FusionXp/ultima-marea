@@ -1,0 +1,12 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/wooden_crate_02_color.jpg" id="1_odahj"]
+[ext_resource type="Texture2D" path="res://texturas/isla/wooden_crate_02_normal.jpg" id="2_tuu5w"]
+[ext_resource type="Texture2D" path="res://texturas/isla/wooden_crate_02_orm.jpg" id="3_8bp05"]
+
+[resource]
+resource_name = "wooden_crate_02"
+albedo_texture = ExtResource("1_odahj")
+orm_texture = ExtResource("3_8bp05")
+normal_enabled = true
+normal_texture = ExtResource("2_tuu5w")

@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://materiales/hojas.gdshader" id="1_ox06f"]
+[ext_resource type="Texture2D" path="res://texturas/isla/shrub_sorrel_01_color.png" id="2_dwpm7"]
+[ext_resource type="Texture2D" path="res://texturas/isla/shrub_sorrel_01_normal.jpg" id="3_27ok2"]
+
+[resource]
+resource_name = "shrub_sorrel_01"
+render_priority = 0
+shader = ExtResource("1_ox06f")
+shader_parameter/dibujo = ExtResource("2_dwpm7")
+shader_parameter/relieve = ExtResource("3_27ok2")
+shader_parameter/tinte = Color(1, 1, 1, 1)
+shader_parameter/fuerza_relieve = null
+shader_parameter/corte = null
+shader_parameter/viento = 0.12

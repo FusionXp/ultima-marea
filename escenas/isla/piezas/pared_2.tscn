@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://modelos/isla/pared_2.res" id="1_eu0wt"]
+[ext_resource type="Shape3D" path="res://modelos/isla/pared_2_choque.res" id="2_vfgab"]
+
+[node name="Pared2" type="StaticBody3D" unique_id=1412125729]
+collision_mask = 0
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=754913413]
+mesh = ExtResource("1_eu0wt")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=1806106851]
+shape = ExtResource("2_vfgab")

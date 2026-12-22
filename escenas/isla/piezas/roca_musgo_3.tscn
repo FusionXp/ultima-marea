@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://modelos/isla/roca_musgo_3.res" id="1_ysbq1"]
+[ext_resource type="Shape3D" path="res://modelos/isla/roca_musgo_3_choque.res" id="2_lji2j"]
+
+[node name="RocaMusgo3" type="StaticBody3D" unique_id=81353255]
+collision_mask = 0
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=1626494901]
+mesh = ExtResource("1_ysbq1")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=1729735359]
+shape = ExtResource("2_lji2j")

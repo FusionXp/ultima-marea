@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://modelos/isla/roca_redonda.res" id="1_quvl8"]
+[ext_resource type="Shape3D" path="res://modelos/isla/roca_redonda_choque.res" id="2_qbvm3"]
+
+[node name="RocaRedonda" type="StaticBody3D" unique_id=187333010]
+collision_mask = 0
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=1199144012]
+mesh = ExtResource("1_quvl8")
+
+[node name="Choque" type="CollisionShape3D" parent="." unique_id=1606658077]
+shape = ExtResource("2_qbvm3")

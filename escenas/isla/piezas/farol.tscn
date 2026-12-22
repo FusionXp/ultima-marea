@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://modelos/isla/farol.res" id="1_4yh62"]
+
+[node name="Farol" type="Node3D" unique_id=1955464918]
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=823048970]
+visibility_range_end = 60.0
+mesh = ExtResource("1_4yh62")

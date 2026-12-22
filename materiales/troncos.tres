@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/isla/island_tree_02_color.jpg" id="1_w6hwa"]
+[ext_resource type="Texture2D" path="res://texturas/isla/island_tree_02_normal.jpg" id="2_a6ap8"]
+
+[resource]
+albedo_color = Color(0.92, 0.8, 0.66, 1)
+albedo_texture = ExtResource("1_w6hwa")
+roughness = 0.85
+normal_enabled = true
+normal_texture = ExtResource("2_a6ap8")

@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://modelos/isla/faro_lampara.res" id="1_5w86m"]
+
+[node name="FaroLampara" type="Node3D" unique_id=1679540198]
+
+[node name="Malla" type="MeshInstance3D" parent="." unique_id=508802823]
+mesh = ExtResource("1_5w86m")

@@ -1,0 +1,11 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://texturas/supervivencia/cofre_color.jpg" id="1_t4mpg"]
+[ext_resource type="Texture2D" path="res://texturas/supervivencia/cofre_normal.jpg" id="2_sn1q8"]
+[ext_resource type="Texture2D" path="res://texturas/supervivencia/cofre_orm.jpg" id="3_6roa0"]
+
+[resource]
+albedo_texture = ExtResource("1_t4mpg")
+orm_texture = ExtResource("3_6roa0")
+normal_enabled = true
+normal_texture = ExtResource("2_sn1q8")
