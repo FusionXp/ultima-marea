@@ -6,7 +6,7 @@ Juego de supervivencia en primera persona, con historia, hecho en Godot 4.
 
 Nico naufraga con su gato Bigotes cuando su barco, *El Gaviota*, se hunde en una tormenta. Despierta en una isla donde la marea sube cada vez más. Tiene que sobrevivir, descubrir qué pasó ahí y pedir ayuda desde el faro.
 
-**[Descargar la demo para Windows](https://github.com/FusionXp/ultima-marea/releases/tag/v0.1-demo)**
+**[Página del juego](https://fusionxp.github.io/ultima-marea/)** · **[Descargar la demo para Windows](https://github.com/FusionXp/ultima-marea/releases/tag/v0.1-demo)**
 
 ## Estado
 
